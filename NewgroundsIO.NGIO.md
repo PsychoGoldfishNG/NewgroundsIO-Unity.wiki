@@ -1,65 +1,44 @@
 # Constants
 
-### **PERIOD_ALL_TIME** _(string)_  
-
-_Value: "A"_  
-### **PERIOD_CURRENT_MONTH** _(string)_  
-
-_Value: "M"_  
-### **PERIOD_CURRENT_WEEK** _(string)_  
-
-_Value: "W"_  
-### **PERIOD_CURRENT_YEAR** _(string)_  
-
-_Value: "Y"_  
-### **PERIOD_TODAY** _(string)_  
-
-_Value: "D"_  
-### **STATUS_CHECKING_LOCAL_VERSION** _(string)_  
-
-_Value: "checking-local-version"_  
-### **STATUS_EXCEEDED_MAX_ATTEMPTS** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.EXCEEDED_MAX_ATTEMPTS](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#EXCEEDED_MAX_ATTEMPTS)_  
-### **STATUS_INITIALIZED** _(string)_  
-
-_Value: "initialized"_  
-### **STATUS_ITEMS_PRELOADED** _(string)_  
-
-_Value: "items-preloaded"_  
-### **STATUS_LOCAL_VERSION_CHECKED** _(string)_  
-
-_Value: "local-version-checked"_  
-### **STATUS_LOGIN_CANCELLED** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#LOGIN_CANCELLED)_  
-### **STATUS_LOGIN_FAILED** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.LOGIN_FAILED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#LOGIN_FAILED)_  
-### **STATUS_LOGIN_REQUIRED** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.LOGIN_REQUIRED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#LOGIN_REQUIRED)_  
-### **STATUS_LOGIN_SUCCESSFUL** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.LOGIN_SUCCESSFUL](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#LOGIN_SUCCESSFUL)_  
-### **STATUS_PRELOADING_ITEMS** _(string)_  
-
-_Value: "preloading-items"_  
-### **STATUS_READY** _(string)_  
-
-_Value: "ready"_  
-### **STATUS_SERVER_UNAVAILABLE** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.SERVER_UNAVAILABLE](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#SERVER_UNAVAILABLE)_  
-### **STATUS_SESSION_UNINITIALIZED** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.SESSION_UNINITIALIZED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#SESSION_UNINITIALIZED)_  
-### **STATUS_USER_LOGGED_OUT** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.USER_LOGGED_OUT](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#USER_LOGGED_OUT)_  
-### **STATUS_WAITING_FOR_SERVER** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.WAITING_FOR_SERVER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#WAITING_FOR_SERVER)_  
-### **STATUS_WAITING_FOR_USER** _(string)_  
-
-_Value: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#WAITING_FOR_USER)_  
+### **PERIOD_ALL_TIME**
+_Value: "A" (string)_
+### **PERIOD_CURRENT_MONTH**
+_Value: "M" (string)_
+### **PERIOD_CURRENT_WEEK**
+_Value: "W" (string)_
+### **PERIOD_CURRENT_YEAR**
+_Value: "Y" (string)_
+### **PERIOD_TODAY**
+_Value: "D" (string)_
+### **STATUS_CHECKING_LOCAL_VERSION**
+_Value: "checking-local-version" (string)_
+### **STATUS_EXCEEDED_MAX_ATTEMPTS**
+_Value: [NewgroundsIO.SessionState.EXCEEDED_MAX_ATTEMPTS](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#exceeded_max_attempts) (string)_
+### **STATUS_INITIALIZED**
+_Value: "initialized" (string)_
+### **STATUS_ITEMS_PRELOADED**
+_Value: "items-preloaded" (string)_
+### **STATUS_LOCAL_VERSION_CHECKED**
+_Value: "local-version-checked" (string)_
+### **STATUS_LOGIN_CANCELLED**
+_Value: [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_cancelled) (string)_
+### **STATUS_LOGIN_FAILED**
+_Value: [NewgroundsIO.SessionState.LOGIN_FAILED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_failed) (string)_
+### **STATUS_LOGIN_REQUIRED**
+_Value: [NewgroundsIO.SessionState.LOGIN_REQUIRED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_required) (string)_
+### **STATUS_LOGIN_SUCCESSFUL**
+_Value: [NewgroundsIO.SessionState.LOGIN_SUCCESSFUL](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_successful) (string)_
+### **STATUS_PRELOADING_ITEMS**
+_Value: "preloading-items" (string)_
+### **STATUS_READY**
+_Value: "ready" (string)_
+### **STATUS_SERVER_UNAVAILABLE**
+_Value: [NewgroundsIO.SessionState.SERVER_UNAVAILABLE](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#server_unavailable) (string)_
+### **STATUS_SESSION_UNINITIALIZED**
+_Value: [NewgroundsIO.SessionState.SESSION_UNINITIALIZED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#session_uninitialized) (string)_
+### **STATUS_USER_LOGGED_OUT**
+_Value: [NewgroundsIO.SessionState.USER_LOGGED_OUT](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#user_logged_out) (string)_
+### **STATUS_WAITING_FOR_SERVER**
+_Value: [NewgroundsIO.SessionState.WAITING_FOR_SERVER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_server) (string)_
+### **STATUS_WAITING_FOR_USER**
+_Value: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_user) (string)_
