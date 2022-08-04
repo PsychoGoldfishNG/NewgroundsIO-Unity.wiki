@@ -72,6 +72,14 @@ _string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/Newgroun
 A reference to the NewgroundsIO.Core instance created in Init().  
 ### **GatewayVersion** _(string)_  
 The current version of the Newgrounds.io gateway.  
+### **MedalScore** _(int)_  
+The user's overall Newgrounds medal score  
+### **Medals** _(Dictionary<int, [NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_  
+A dictionary of any preloaded medals, keyed on medal ids  
+### **SaveSlots** _(Dictionary<int, [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_  
+A dictionary of any preloaded medals, keyed on the save slot number  
+### **ScoreBoards** _(Dictionary<int, [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)>)_  
+A dictionary of any preloaded medals, keyed on scoreboard ids  
 ### **connectionIsReady** _(bool)_  
 Will be true if we've finished logging in and preloading data.  
 ### **hasSession** _(bool)_  
@@ -88,6 +96,8 @@ Stores the last scoreboard that was posted to.
 Contains the last connection status. Value will be one of the STATUS_XXXXX constants.  
 ### **lastDateTime** _(string)_  
 Stores the last DateTime that was loaded from the API.  
+### **lastExecution** _(DateTime)_  
+The last time a component or queue was executed  
 ### **lastGetScoresResult** _([NewgroundsIO.results.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.getScores))_  
 Stores the last scores that were loaded.  
 ### **lastLoggedEvent** _(string)_  
@@ -116,11 +126,3 @@ Contains all information about the current user session.
 Will be null unless there was an error in our session.  
 ### **user** _([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User))_  
 Contains user information if the user is logged in. Otherwise null.  
-# Public Static Variables  
-
-### **MedalScore** _(int)_  
-The user's overall Newgrounds medal score  
-### **Medals** _(Dictionary<int, [NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_  
-### **SaveSlots** _(Dictionary<int, [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_  
-### **ScoreBoards** _(Dictionary<int, [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)>)_  
-### **lastExecution** _(DateTime)_  
