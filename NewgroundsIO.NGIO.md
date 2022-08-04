@@ -86,7 +86,7 @@ Returns true if we currently have a valid session ID.
 Will be set to true if this is an out-of-date copy of the game.  
 ### **isReady** _(bool)_  
 Will be true if we've called Init().  
-### **lastBoardPosted** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score))_  
+### **lastBoardPosted** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard))_  
 Stores the last scoreboard that was posted to.  
 ### **lastConnectionStatus** _(string)_  
 Contains the last connection status. Value will be one of the STATUS_XXXXX constants.  
