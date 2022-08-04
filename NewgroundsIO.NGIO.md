@@ -1,3 +1,5 @@
+_NGIO.cs_  
+A static wrapper for the NewgroundsIO library.  
 # Constants
 
 <a name="period_all_time"></a>**PERIOD_ALL_TIME**  
