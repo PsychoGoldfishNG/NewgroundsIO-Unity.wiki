@@ -1,4 +1,5 @@
-_NGIO.cs_  
+**File:** _NGIO.cs_  
+**Extends:** _NewgroundsIO.LOOOL.poop_  
 A static wrapper for the NewgroundsIO library.  
 # Constants
 
