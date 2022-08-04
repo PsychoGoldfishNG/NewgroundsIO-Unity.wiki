@@ -1,5 +1,5 @@
 **File:** _[NGIO.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NGIO.cs)_  
-***Static Class*** 
+***Static Class***  
 A static wrapper for the NewgroundsIO library.  
 # Constants
 
