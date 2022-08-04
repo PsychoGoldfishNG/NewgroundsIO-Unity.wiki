@@ -5,65 +5,65 @@ A static wrapper for the NewgroundsIO library.
 # Constants
 
 ### PERIOD_ALL_TIME  
-_Value: "A"_ (string)  
+_string: "A"_  
 
 ### PERIOD_CURRENT_MONTH  
-_Value: "M"_ (string)  
+_string: "M"_  
 
 ### PERIOD_CURRENT_WEEK  
-_Value: "W"_ (string)  
+_string: "W"_  
 
 ### PERIOD_CURRENT_YEAR  
-_Value: "Y"_ (string)  
+_string: "Y"_  
 
 ### PERIOD_TODAY  
-_Value: "D"_ (string)  
+_string: "D"_  
 
 ### STATUS_CHECKING_LOCAL_VERSION  
-_Value: "checking-local-version"_ (string)  
+_string: "checking-local-version"_  
 
 ### STATUS_EXCEEDED_MAX_ATTEMPTS  
-_Value: [NewgroundsIO.SessionState.EXCEEDED_MAX_ATTEMPTS](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#exceeded_max_attempts)_ (string)  
+_string: [NewgroundsIO.SessionState.EXCEEDED_MAX_ATTEMPTS](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#exceeded_max_attempts)_  
 
 ### STATUS_INITIALIZED  
-_Value: "initialized"_ (string)  
+_string: "initialized"_  
 
 ### STATUS_ITEMS_PRELOADED  
-_Value: "items-preloaded"_ (string)  
+_string: "items-preloaded"_  
 
 ### STATUS_LOCAL_VERSION_CHECKED  
-_Value: "local-version-checked"_ (string)  
+_string: "local-version-checked"_  
 
 ### STATUS_LOGIN_CANCELLED  
-_Value: [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_cancelled)_ (string)  
+_string: [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_cancelled)_  
 
 ### STATUS_LOGIN_FAILED  
-_Value: [NewgroundsIO.SessionState.LOGIN_FAILED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_failed)_ (string)  
+_string: [NewgroundsIO.SessionState.LOGIN_FAILED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_failed)_  
 
 ### STATUS_LOGIN_REQUIRED  
-_Value: [NewgroundsIO.SessionState.LOGIN_REQUIRED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_required)_ (string)  
+_string: [NewgroundsIO.SessionState.LOGIN_REQUIRED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_required)_  
 
 ### STATUS_LOGIN_SUCCESSFUL  
-_Value: [NewgroundsIO.SessionState.LOGIN_SUCCESSFUL](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_successful)_ (string)  
+_string: [NewgroundsIO.SessionState.LOGIN_SUCCESSFUL](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_successful)_  
 
 ### STATUS_PRELOADING_ITEMS  
-_Value: "preloading-items"_ (string)  
+_string: "preloading-items"_  
 
 ### STATUS_READY  
-_Value: "ready"_ (string)  
+_string: "ready"_  
 
 ### STATUS_SERVER_UNAVAILABLE  
-_Value: [NewgroundsIO.SessionState.SERVER_UNAVAILABLE](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#server_unavailable)_ (string)  
+_string: [NewgroundsIO.SessionState.SERVER_UNAVAILABLE](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#server_unavailable)_  
 
 ### STATUS_SESSION_UNINITIALIZED  
-_Value: [NewgroundsIO.SessionState.SESSION_UNINITIALIZED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#session_uninitialized)_ (string)  
+_string: [NewgroundsIO.SessionState.SESSION_UNINITIALIZED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#session_uninitialized)_  
 
 ### STATUS_USER_LOGGED_OUT  
-_Value: [NewgroundsIO.SessionState.USER_LOGGED_OUT](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#user_logged_out)_ (string)  
+_string: [NewgroundsIO.SessionState.USER_LOGGED_OUT](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#user_logged_out)_  
 
 ### STATUS_WAITING_FOR_SERVER  
-_Value: [NewgroundsIO.SessionState.WAITING_FOR_SERVER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_server)_ (string)  
+_string: [NewgroundsIO.SessionState.WAITING_FOR_SERVER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_server)_  
 
 ### STATUS_WAITING_FOR_USER  
-_Value: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_user)_ (string)  
+_string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_user)_  
 
