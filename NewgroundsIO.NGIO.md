@@ -1,5 +1,5 @@
 **File:** _NGIO.cs_  
-**Extends:** _[NewgroundsIO.LOOOL.poop]_  
+**Extends:** _[NewgroundsIO.LOOOL.poop](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.LOOOL.poop)_  
 A static wrapper for the NewgroundsIO library.  
 # Constants
 
