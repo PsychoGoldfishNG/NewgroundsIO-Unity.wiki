@@ -70,18 +70,10 @@ _string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/Newgroun
 
 ### **Core** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 A reference to the NewgroundsIO.Core instance created in Init().  
-### **GatewayVersion** _(string)_  
-The current version of the Newgrounds.io gateway.  
-### **MedalScore** _(int)_  
-The user's overall Newgrounds medal score  
-### **Medals** _(Dictionary<int, [NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_  
-A dictionary of any preloaded medals, keyed on medal ids  
-### **SaveSlots** _(Dictionary<int, [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_  
-A dictionary of any preloaded medals, keyed on the save slot number  
-### **ScoreBoards** _(Dictionary<int, [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)>)_  
-A dictionary of any preloaded medals, keyed on scoreboard ids  
 ### **connectionIsReady** _(bool)_  
 Will be true if we've finished logging in and preloading data.  
+### **gatewayVersion** _(string)_  
+The current version of the Newgrounds.io gateway.  
 ### **hasSession** _(bool)_  
 Returns true if we currently have a valid session ID.  
 ### **hasUser** _(bool)_  
@@ -118,8 +110,16 @@ Stores the last unix timestamp that was loaded API.
 Will be set to false if the local copy of the game is being hosted illegally.  
 ### **loginPageOpen** _(bool)_  
 Will be true if the user opened the login page via OpenLoginPage().  
+### **medalScore** _(int)_  
+The user's overall Newgrounds medal score  
+### **medals** _(Dictionary<int, [NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_  
+A dictionary of any preloaded medals, keyed on medal ids  
 ### **newestVersion** _(string)_  
 This is the version number(string) of the newest available copy of the game.  
+### **saveSlots** _(Dictionary<int, [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_  
+A dictionary of any preloaded medals, keyed on the save slot number  
+### **scoreBoards** _(Dictionary<int, [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)>)_  
+A dictionary of any preloaded medals, keyed on scoreboard ids  
 ### **session** _([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session))_  
 Contains all information about the current user session.  
 ### **sessionError** _([NewgroundsIO.objects.Error](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Error))_  
