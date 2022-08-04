@@ -4,120 +4,120 @@ A static wrapper for the NewgroundsIO library.
 # Public Constants
 
 ### PERIOD_ALL_TIME  
-_string: "A"_  
+_string: undefined_  
 
 ### PERIOD_CURRENT_MONTH  
-_string: "M"_  
+_string: undefined_  
 
 ### PERIOD_CURRENT_WEEK  
-_string: "W"_  
+_string: undefined_  
 
 ### PERIOD_CURRENT_YEAR  
-_string: "Y"_  
+_string: undefined_  
 
 ### PERIOD_TODAY  
-_string: "D"_  
+_string: undefined_  
 
 ### STATUS_CHECKING_LOCAL_VERSION  
-_string: "checking-local-version"_  
+_string: undefined_  
 
 ### STATUS_EXCEEDED_MAX_ATTEMPTS  
-_string: [NewgroundsIO.SessionState.EXCEEDED_MAX_ATTEMPTS](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#exceeded_max_attempts)_  
+_string: undefined_  
 
 ### STATUS_INITIALIZED  
-_string: "initialized"_  
+_string: undefined_  
 
 ### STATUS_ITEMS_PRELOADED  
-_string: "items-preloaded"_  
+_string: undefined_  
 
 ### STATUS_LOCAL_VERSION_CHECKED  
-_string: "local-version-checked"_  
+_string: undefined_  
 
 ### STATUS_LOGIN_CANCELLED  
-_string: [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_cancelled)_  
+_string: undefined_  
 
 ### STATUS_LOGIN_FAILED  
-_string: [NewgroundsIO.SessionState.LOGIN_FAILED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_failed)_  
+_string: undefined_  
 
 ### STATUS_LOGIN_REQUIRED  
-_string: [NewgroundsIO.SessionState.LOGIN_REQUIRED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_required)_  
+_string: undefined_  
 
 ### STATUS_LOGIN_SUCCESSFUL  
-_string: [NewgroundsIO.SessionState.LOGIN_SUCCESSFUL](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_successful)_  
+_string: undefined_  
 
 ### STATUS_PRELOADING_ITEMS  
-_string: "preloading-items"_  
+_string: undefined_  
 
 ### STATUS_READY  
-_string: "ready"_  
+_string: undefined_  
 
 ### STATUS_SERVER_UNAVAILABLE  
-_string: [NewgroundsIO.SessionState.SERVER_UNAVAILABLE](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#server_unavailable)_  
+_string: undefined_  
 
 ### STATUS_SESSION_UNINITIALIZED  
-_string: [NewgroundsIO.SessionState.SESSION_UNINITIALIZED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#session_uninitialized)_  
+_string: undefined_  
 
 ### STATUS_USER_LOGGED_OUT  
-_string: [NewgroundsIO.SessionState.USER_LOGGED_OUT](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#user_logged_out)_  
+_string: undefined_  
 
 ### STATUS_WAITING_FOR_SERVER  
-_string: [NewgroundsIO.SessionState.WAITING_FOR_SERVER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_server)_  
+_string: undefined_  
 
 ### STATUS_WAITING_FOR_USER  
-_string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_user)_  
+_string: undefined_  
 
 # Public Static Variables  
 
-### **Core** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
+### **Core** _(undefined)_  
 A reference to the NewgroundsIO.Core instance created in Init().  
-### **GatewayVersion** _(string)_  
+### **GatewayVersion** _(undefined)_  
 The current version of the Newgrounds.io gateway.  
-### **MedalScore** _(int)_  
-### **Medals** _(Dictionary<int, NewgroundsIO.objects.Medal>)_  
-### **SaveSlots** _(Dictionary<int, NewgroundsIO.objects.SaveSlot>)_  
-### **ScoreBoards** _(Dictionary<int, NewgroundsIO.objects.ScoreBoard>)_  
-### **connectionIsReady** _(bool)_  
+### **MedalScore** _(undefined)_  
+### **Medals** _(Dictionary<, >)_  
+### **SaveSlots** _(Dictionary<, >)_  
+### **ScoreBoards** _(Dictionary<, >)_  
+### **connectionIsReady** _(undefined)_  
 Will be true if we've finished logging in and preloading data.  
-### **hasSession** _(bool)_  
+### **hasSession** _(undefined)_  
 Returns true if we currently have a valid session ID.  
-### **hasUser** _(bool)_  
+### **hasUser** _(undefined)_  
 Returns true if we currently have a valid session ID.  
-### **isDeprecated** _(bool)_  
+### **isDeprecated** _(undefined)_  
 Will be set to true if this is an out-of-date copy of the game.  
-### **isReady** _(bool)_  
+### **isReady** _(undefined)_  
 Will be true if we've called Init().  
-### **lastBoardPosted** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard))_  
+### **lastBoardPosted** _(undefined)_  
 Stores the last scoreboard that was posted to.  
-### **lastConnectionStatus** _(string)_  
+### **lastConnectionStatus** _(undefined)_  
 Contains the last connection status. Value will be one of the STATUS_XXXXX constants.  
-### **lastDateTime** _(string)_  
+### **lastDateTime** _(undefined)_  
 Stores the last DateTime that was loaded from the API.  
-### **lastExecution** _(DateTime)_  
-### **lastGetScoresResult** _([NewgroundsIO.results.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.getScores))_  
+### **lastExecution** _(undefined)_  
+### **lastGetScoresResult** _(undefined)_  
 Stores the last scores that were loaded.  
-### **lastLoggedEvent** _(string)_  
+### **lastLoggedEvent** _(undefined)_  
 Stores the last event that was logged  
-### **lastMedalUnlocked** _([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal))_  
+### **lastMedalUnlocked** _(undefined)_  
 Stores the last medal that was unlocked.  
-### **lastPingSuccess** _(bool)_  
+### **lastPingSuccess** _(undefined)_  
 Stores wether the last server ping succeeded.  
-### **lastSaveSlotLoaded** _([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot))_  
+### **lastSaveSlotLoaded** _(undefined)_  
 Stores the last saveSlot that had data loaded.  
-### **lastSaveSlotSaved** _([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot))_  
+### **lastSaveSlotSaved** _(undefined)_  
 Stores the last saveSlot that had data saved.  
-### **lastScorePosted** _([NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score))_  
+### **lastScorePosted** _(undefined)_  
 Stores the last score that was posted to.  
-### **lastTimeStamp** _(int)_  
+### **lastTimeStamp** _(undefined)_  
 Stores the last unix timestamp that was loaded API.  
-### **legalHost** _(bool)_  
+### **legalHost** _(undefined)_  
 Will be set to false if the local copy of the game is being hosted illegally.  
-### **loginPageOpen** _(bool)_  
+### **loginPageOpen** _(undefined)_  
 Will be true if the user opened the login page via OpenLoginPage().  
-### **newestVersion** _(string)_  
+### **newestVersion** _(undefined)_  
 This is the version number(string) of the newest available copy of the game.  
-### **session** _([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session))_  
+### **session** _(undefined)_  
 Contains all information about the current user session.  
-### **sessionError** _([NewgroundsIO.objects.Error](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Error))_  
+### **sessionError** _(undefined)_  
 Will be null unless there was an error in our session.  
-### **user** _([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User))_  
+### **user** _(undefined)_  
 Contains user information if the user is logged in. Otherwise null.  
