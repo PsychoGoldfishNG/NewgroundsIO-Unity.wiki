@@ -1,2 +1,2 @@
-[Home](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki)
-[Index](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/Index)
+* [Home](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki)
+* [Index](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/Index)
