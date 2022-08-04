@@ -73,9 +73,9 @@ A reference to the NewgroundsIO.Core instance created in Init().
 ### **GatewayVersion** _(string)_  
 The current version of the Newgrounds.io gateway.  
 ### **MedalScore** _(int)_  
-### **NewgroundsIO.objects.Medal> Medals** _(Dictionary<int,)_  
-### **NewgroundsIO.objects.SaveSlot> SaveSlots** _(Dictionary<int,)_  
-### **NewgroundsIO.objects.ScoreBoard> ScoreBoards** _(Dictionary<int,)_  
+### **Medals** _(Dictionary<int, NewgroundsIO.objects.Medal>)_  
+### **SaveSlots** _(Dictionary<int, NewgroundsIO.objects.SaveSlot>)_  
+### **ScoreBoards** _(Dictionary<int, NewgroundsIO.objects.ScoreBoard>)_  
 ### **connectionIsReady** _(bool)_  
 Will be true if we've finished logging in and preloading data.  
 ### **hasSession** _(bool)_  
