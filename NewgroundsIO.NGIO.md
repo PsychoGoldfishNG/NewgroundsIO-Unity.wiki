@@ -68,8 +68,6 @@ _string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/Newgroun
 
 # Public Static Properties  
 
-### **Core** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
-A reference to the NewgroundsIO.Core instance created in Init().  
 ### **connectionIsReady** _(bool)_  
 Will be true if we've finished logging in and preloading data.  
 ### **gatewayVersion** _(string)_  
@@ -116,6 +114,8 @@ The user's overall Newgrounds medal score
 A dictionary of any preloaded medals, keyed on medal ids  
 ### **newestVersion** _(string)_  
 This is the version number(string) of the newest available copy of the game.  
+### **ngioCore** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
+A reference to the NewgroundsIO.Core instance created in Init().  
 ### **saveSlots** _(Dictionary<int, [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_  
 A dictionary of any preloaded medals, keyed on the save slot number  
 ### **scoreBoards** _(Dictionary<int, [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)>)_  
