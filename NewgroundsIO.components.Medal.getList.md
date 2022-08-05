@@ -8,7 +8,6 @@ constructor **getList**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Medal.getList **clone**_([NewgroundsIO.components.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getList) **cloneTo** = null)_  
   

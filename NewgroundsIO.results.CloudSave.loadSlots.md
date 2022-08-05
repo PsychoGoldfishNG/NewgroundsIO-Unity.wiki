@@ -12,7 +12,6 @@ constructor **loadSlots**_()_
   
 Constructor
 
-**Returns constructor**  
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   

@@ -16,7 +16,6 @@ constructor **ScoreBoard**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.ScoreBoard **clone**_([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard) **cloneTo** = null)_  
   

@@ -5,7 +5,6 @@
 ## getSlots  
 constructor **getSlots**_()_  
   
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.CloudSave.getSlots **clone**_()_  
   

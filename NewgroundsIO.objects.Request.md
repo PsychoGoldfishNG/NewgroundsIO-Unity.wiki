@@ -31,7 +31,6 @@ constructor **Request**_()_
   
 Constructor
 
-**Returns constructor**  
 ## RequiresSession  
 void **RequiresSession**_(bool **require**)_  
   

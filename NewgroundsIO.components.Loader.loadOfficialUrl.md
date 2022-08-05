@@ -16,7 +16,6 @@ constructor **loadOfficialUrl**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Loader.loadOfficialUrl **clone**_([NewgroundsIO.components.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadOfficialUrl) **cloneTo** = null)_  
   

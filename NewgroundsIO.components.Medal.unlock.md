@@ -13,7 +13,6 @@ constructor **unlock**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Medal.unlock **clone**_([NewgroundsIO.components.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.unlock) **cloneTo** = null)_  
   

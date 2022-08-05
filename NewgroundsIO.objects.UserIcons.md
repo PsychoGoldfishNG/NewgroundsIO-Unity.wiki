@@ -19,7 +19,6 @@ constructor **UserIcons**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.UserIcons **clone**_([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons) **cloneTo** = null)_  
   

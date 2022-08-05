@@ -12,7 +12,6 @@ constructor **startSession**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.startSession **clone**_([NewgroundsIO.components.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.startSession) **cloneTo** = null)_  
   

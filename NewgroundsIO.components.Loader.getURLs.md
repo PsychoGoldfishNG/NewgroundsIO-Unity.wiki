@@ -5,7 +5,6 @@
 ## getURLs  
 constructor **getURLs**_()_  
   
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Loader.getURLs **clone**_()_  
   

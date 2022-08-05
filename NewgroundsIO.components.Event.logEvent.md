@@ -12,7 +12,6 @@ constructor **logEvent**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Event.logEvent **clone**_([NewgroundsIO.components.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent) **cloneTo** = null)_  
   

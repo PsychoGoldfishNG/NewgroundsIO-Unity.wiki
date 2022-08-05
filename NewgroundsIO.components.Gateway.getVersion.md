@@ -8,7 +8,6 @@ constructor **getVersion**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Gateway.getVersion **clone**_([NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion) **cloneTo** = null)_  
   

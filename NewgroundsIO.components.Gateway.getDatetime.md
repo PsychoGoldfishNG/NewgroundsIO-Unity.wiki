@@ -8,7 +8,6 @@ constructor **getDatetime**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Gateway.getDatetime **clone**_([NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime) **cloneTo** = null)_  
   

@@ -16,7 +16,6 @@ constructor **Debug**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.Debug **clone**_([NewgroundsIO.objects.Debug](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug) **cloneTo** = null)_  
   

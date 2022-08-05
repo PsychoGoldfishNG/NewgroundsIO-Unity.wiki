@@ -16,4 +16,3 @@ constructor **BaseComponent**_()_
   
 Constructor
 
-**Returns constructor**  

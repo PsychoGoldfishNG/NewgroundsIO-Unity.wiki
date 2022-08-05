@@ -8,7 +8,6 @@ constructor **getBoards**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.ScoreBoard.getBoards **clone**_([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards) **cloneTo** = null)_  
   

@@ -39,7 +39,6 @@ constructor **Response**_()_
   
 Constructor
 
-**Returns constructor**  
 ## SetCoreOnLists  
 void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   

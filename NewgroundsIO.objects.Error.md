@@ -15,7 +15,6 @@ constructor **Error**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.Error **clone**_([NewgroundsIO.objects.Error](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Error) **cloneTo** = null)_  
   

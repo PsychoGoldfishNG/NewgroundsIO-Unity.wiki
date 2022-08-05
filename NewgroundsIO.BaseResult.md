@@ -22,4 +22,3 @@ constructor **BaseResult**_()_
   
 Constructor
 
-**Returns constructor**  

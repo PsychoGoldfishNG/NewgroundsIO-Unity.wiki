@@ -11,4 +11,3 @@ The component object we're wrapping
 ## ExecuteWrapper  
 constructor **ExecuteWrapper**_()_  
   
-**Returns constructor**  

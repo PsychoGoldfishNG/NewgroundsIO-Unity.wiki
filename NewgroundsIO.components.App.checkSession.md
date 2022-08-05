@@ -8,7 +8,6 @@ constructor **checkSession**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.checkSession **clone**_([NewgroundsIO.components.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.checkSession) **cloneTo** = null)_  
   

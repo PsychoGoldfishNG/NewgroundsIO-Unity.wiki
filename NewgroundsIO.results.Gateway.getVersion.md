@@ -12,7 +12,6 @@ constructor **getVersion**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.results.Gateway.getVersion **clone**_([NewgroundsIO.results.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getVersion) **cloneTo** = null)_  
   

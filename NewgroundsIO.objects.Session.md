@@ -31,7 +31,6 @@ constructor **Session**_()_
   
 Constructor
 
-**Returns constructor**  
 ## CancelLogin  
 void **CancelLogin**_(string **newStatus** = [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState))_  
   

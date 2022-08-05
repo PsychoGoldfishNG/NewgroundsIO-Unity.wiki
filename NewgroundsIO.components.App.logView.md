@@ -8,7 +8,6 @@ constructor **logView**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.logView **clone**_([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView) **cloneTo** = null)_  
   

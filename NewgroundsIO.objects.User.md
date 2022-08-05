@@ -22,7 +22,6 @@ constructor **User**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.User **clone**_([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User) **cloneTo** = null)_  
   

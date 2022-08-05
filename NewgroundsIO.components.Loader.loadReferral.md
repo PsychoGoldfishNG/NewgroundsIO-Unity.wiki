@@ -17,7 +17,6 @@ constructor **loadReferral**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Loader.loadReferral **clone**_([NewgroundsIO.components.Loader.loadReferral](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadReferral) **cloneTo** = null)_  
   

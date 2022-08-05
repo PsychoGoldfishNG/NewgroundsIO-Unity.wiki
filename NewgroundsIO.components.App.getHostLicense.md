@@ -8,7 +8,6 @@ constructor **getHostLicense**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.getHostLicense **clone**_([NewgroundsIO.components.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getHostLicense) **cloneTo** = null)_  
   

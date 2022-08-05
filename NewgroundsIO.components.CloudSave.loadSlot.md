@@ -13,7 +13,6 @@ constructor **loadSlot**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.CloudSave.loadSlot **clone**_([NewgroundsIO.components.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.loadSlot) **cloneTo** = null)_  
   

@@ -16,7 +16,6 @@ constructor **loadNewgrounds**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Loader.loadNewgrounds **clone**_([NewgroundsIO.components.Loader.loadNewgrounds](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadNewgrounds) **cloneTo** = null)_  
   

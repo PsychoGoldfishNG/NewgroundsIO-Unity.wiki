@@ -11,7 +11,6 @@ constructor **setData**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.results.CloudSave.setData **clone**_([NewgroundsIO.results.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.setData) **cloneTo** = null)_  
   

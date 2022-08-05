@@ -11,7 +11,6 @@ constructor **loadAuthorUrl**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.results.Loader.loadAuthorUrl **clone**_([NewgroundsIO.results.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadAuthorUrl) **cloneTo** = null)_  
   

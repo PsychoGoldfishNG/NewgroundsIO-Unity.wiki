@@ -28,7 +28,6 @@ constructor **SaveSlot**_()_
   
 Constructor
 
-**Returns constructor**  
 ## GetDateTime  
 DateTime **GetDateTime**_()_  
   

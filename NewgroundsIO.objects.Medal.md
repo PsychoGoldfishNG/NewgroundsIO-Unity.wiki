@@ -33,7 +33,6 @@ constructor **Medal**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.Medal **clone**_([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal) **cloneTo** = null)_  
   

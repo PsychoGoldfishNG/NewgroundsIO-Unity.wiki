@@ -13,7 +13,6 @@ constructor **getCurrentVersion**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.getCurrentVersion **clone**_([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion) **cloneTo** = null)_  
   

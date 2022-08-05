@@ -16,7 +16,6 @@ constructor **loadMoreGames**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Loader.loadMoreGames **clone**_([NewgroundsIO.components.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadMoreGames) **cloneTo** = null)_  
   

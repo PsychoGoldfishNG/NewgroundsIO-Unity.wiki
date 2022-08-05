@@ -51,7 +51,6 @@ The App ID from your Newgrounds project App Settings page.
 * **aesKey** _(string)_\
 The AES-128 encryption key from your Newgrounds project App Settings page.  
 
-**Returns constructor**  
 ## Encrypt  
 string **Encrypt**_(string **jsonString**)_  
   

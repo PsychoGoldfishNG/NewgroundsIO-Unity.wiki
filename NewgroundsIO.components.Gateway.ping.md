@@ -8,7 +8,6 @@ constructor **ping**_()_
   
 Constructor
 
-**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Gateway.ping **clone**_([NewgroundsIO.components.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.ping) **cloneTo** = null)_  
   
