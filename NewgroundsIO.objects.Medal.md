@@ -1,4 +1,4 @@
-**File:** _[objects\Medal.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects\Medal.cs)_  
+**File:** _[\objects\Medal.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\objects\Medal.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about a medal.  
 # Public Properties  

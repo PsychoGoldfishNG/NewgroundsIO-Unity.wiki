@@ -1,4 +1,4 @@
-**File:** _[components\CloudSave\clearSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\CloudSave\clearSlot.cs)_  
+**File:** _[\components\CloudSave\clearSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\components\CloudSave\clearSlot.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Deletes all data from a save slot.  
 # Public Properties  

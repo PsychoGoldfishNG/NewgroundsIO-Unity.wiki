@@ -1,4 +1,4 @@
-**File:** _[objects\SaveSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects\SaveSlot.cs)_  
+**File:** _[\objects\SaveSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\objects\SaveSlot.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about a CloudSave slot.  
 # Public Properties  

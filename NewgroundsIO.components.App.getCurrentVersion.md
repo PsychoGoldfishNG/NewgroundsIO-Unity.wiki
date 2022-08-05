@@ -1,4 +1,4 @@
-**File:** _[components\App\getCurrentVersion.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\App\getCurrentVersion.cs)_  
+**File:** _[\components\App\getCurrentVersion.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\components\App\getCurrentVersion.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Gets the version number of the app as defined in your "Version Control" settings.  
 # Public Properties  

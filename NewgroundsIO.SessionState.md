@@ -1,4 +1,4 @@
-**File:** _[Core.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/Core.cs)_  
+**File:** _[\Core.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\Core.cs)_  
 ***Static Class***  
 Contains a bunch of constants representing the different states a user session can be in.This is used by the NewgroundsIO.objects.Session object  
 # Public Constants
