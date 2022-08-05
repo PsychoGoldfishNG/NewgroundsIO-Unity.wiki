@@ -40,7 +40,7 @@ NewgroundsIO.objects.Medal **clone**_([NewgroundsIO.objects.Medal](/PsychoGoldfi
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal))_\
+* **cloneTo** _([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)**  
@@ -53,5 +53,5 @@ IEnumerator **Unlock**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG
 Unlocks this medal, then fires a callback.
 
 **Parameters:**  
-* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_  
+* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> = null)_  
 

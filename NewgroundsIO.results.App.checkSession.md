@@ -18,7 +18,7 @@ NewgroundsIO.results.App.checkSession **clone**_([NewgroundsIO.results.App.check
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession))_\
+* **cloneTo** _([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession)**  

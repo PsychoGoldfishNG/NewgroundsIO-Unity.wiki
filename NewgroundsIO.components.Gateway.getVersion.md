@@ -9,7 +9,7 @@ NewgroundsIO.components.Gateway.getVersion **clone**_([NewgroundsIO.components.G
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion))_\
+* **cloneTo** _([NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion)**  

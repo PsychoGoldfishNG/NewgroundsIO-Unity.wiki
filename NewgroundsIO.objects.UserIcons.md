@@ -26,7 +26,7 @@ NewgroundsIO.objects.UserIcons **clone**_([NewgroundsIO.objects.UserIcons](/Psyc
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons))_\
+* **cloneTo** _([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons)**  

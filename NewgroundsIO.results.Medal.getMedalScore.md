@@ -13,7 +13,7 @@ NewgroundsIO.results.Medal.getMedalScore **clone**_([NewgroundsIO.results.Medal.
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore))_\
+* **cloneTo** _([NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore)**  

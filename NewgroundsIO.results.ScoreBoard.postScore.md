@@ -16,7 +16,7 @@ NewgroundsIO.results.ScoreBoard.postScore **clone**_([NewgroundsIO.results.Score
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore))_\
+* **cloneTo** _([NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore)**  

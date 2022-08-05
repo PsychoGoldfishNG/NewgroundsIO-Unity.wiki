@@ -9,7 +9,7 @@ NewgroundsIO.components.App.endSession **clone**_([NewgroundsIO.components.App.e
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession))_\
+* **cloneTo** _([NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession)**  

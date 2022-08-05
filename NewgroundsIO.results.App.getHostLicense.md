@@ -12,7 +12,7 @@ NewgroundsIO.results.App.getHostLicense **clone**_([NewgroundsIO.results.App.get
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense))_\
+* **cloneTo** _([NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense)**  

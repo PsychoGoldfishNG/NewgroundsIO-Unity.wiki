@@ -23,7 +23,7 @@ NewgroundsIO.objects.ScoreBoard **clone**_([NewgroundsIO.objects.ScoreBoard](/Ps
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard))_\
+* **cloneTo** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)**  
@@ -36,22 +36,22 @@ IEnumerator **GetScores**_(string **period**, string **tag**, bool **social**, i
 Gets a list of scores from his board.
 
 **Parameters:**  
-* **period** _(string)_\
+* **period** _(string = "D")_\
 The overall period to retrieve from. Can be D, W, M, Y or A  
 
-* **tag** _(string)_\
+* **tag** _(string = null)_\
 An optional tag to filter on. Use null to skip filtering.  
 
-* **social** _(bool)_\
+* **social** _(bool = false)_\
 Set to true to only see scores from friends.  
 
-* **skip** _(int)_\
+* **skip** _(int = 0)_\
 The number of scores to skip.  
 
-* **limit** _(int)_\
+* **limit** _(int = 10)_\
 The total number of scores to load.  
 
-* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> = null)_\
 A function to call once the scores have loaded.  
 
 ## PostScore  
@@ -63,9 +63,9 @@ Posts a score to this board.
 * **value** _(int)_\
 The score value to post.  
 
-* **tag** _(string)_\
+* **tag** _(string = null)_\
 An optional tag to filter on. Use null to skip filtering.  
 
-* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> = null)_\
 A function to call once the score has posted.  
 

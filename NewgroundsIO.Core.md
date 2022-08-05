@@ -109,7 +109,7 @@ Executes a component on the server, then passes the response to a callback funct
 * **component** _([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent))_\
 The component object you want to execute.  
 
-* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> = null)_\
 The function to call when the server responds.  
 
 ## ExecuteQueue  
@@ -118,6 +118,6 @@ IEnumerator **ExecuteQueue**_(Action<[NewgroundsIO.objects.Response](/PsychoGold
 Executes a list of queued component objects, then passes the response to a callback function.
 
 **Parameters:**  
-* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> = null)_\
 The function to call when the server responds.  
 

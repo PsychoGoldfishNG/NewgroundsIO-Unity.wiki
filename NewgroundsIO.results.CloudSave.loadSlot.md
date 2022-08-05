@@ -13,7 +13,7 @@ NewgroundsIO.results.CloudSave.loadSlot **clone**_([NewgroundsIO.results.CloudSa
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot))_\
+* **cloneTo** _([NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot)**  

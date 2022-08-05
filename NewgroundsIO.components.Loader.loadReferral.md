@@ -18,7 +18,7 @@ NewgroundsIO.components.Loader.loadReferral **clone**_([NewgroundsIO.components.
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.Loader.loadReferral](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadReferral))_\
+* **cloneTo** _([NewgroundsIO.components.Loader.loadReferral](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadReferral) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.Loader.loadReferral](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadReferral)**  

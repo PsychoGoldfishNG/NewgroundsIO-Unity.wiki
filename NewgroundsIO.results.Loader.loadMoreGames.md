@@ -12,7 +12,7 @@ NewgroundsIO.results.Loader.loadMoreGames **clone**_([NewgroundsIO.results.Loade
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadMoreGames))_\
+* **cloneTo** _([NewgroundsIO.results.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadMoreGames) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadMoreGames)**  

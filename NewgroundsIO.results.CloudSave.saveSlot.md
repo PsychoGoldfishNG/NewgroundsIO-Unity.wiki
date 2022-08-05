@@ -10,7 +10,7 @@
 NewgroundsIO.results.CloudSave.saveSlot **clone**_([NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot) **cloneTo**)_  
   
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot))_  
+* **cloneTo** _([NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot) = null)_  
 
 **Returns [NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot)**  
 ## saveSlot  

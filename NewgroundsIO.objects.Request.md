@@ -56,7 +56,7 @@ NewgroundsIO.objects.Request **clone**_([NewgroundsIO.objects.Request](/PsychoGo
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.objects.Request](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Request))_\
+* **cloneTo** _([NewgroundsIO.objects.Request](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Request) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.objects.Request](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Request)**  

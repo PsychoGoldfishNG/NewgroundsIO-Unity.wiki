@@ -16,7 +16,7 @@ NewgroundsIO.results.App.getCurrentVersion **clone**_([NewgroundsIO.results.App.
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion))_\
+* **cloneTo** _([NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion)**  

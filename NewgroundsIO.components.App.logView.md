@@ -9,7 +9,7 @@ NewgroundsIO.components.App.logView **clone**_([NewgroundsIO.components.App.logV
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView))_\
+* **cloneTo** _([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView) = null)_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView)**  

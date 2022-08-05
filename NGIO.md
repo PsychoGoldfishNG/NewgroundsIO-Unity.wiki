@@ -210,7 +210,7 @@ The App ID from your Newgrounds Project's "API Tools" page.
 * **aesKey** _(string)_\
 The AES-128 encryption key from your Newgrounds Project's "API Tools" page.  
 
-* **options** _(Dictionary<string, object>)_\
+* **options** _(Dictionary<string, object> = null)_\
 A dictionary of option names and values. Options are:
   * "debugMode"      - Set to true to run in debug mode.
   * "version"       - A string in "X.X.X" format indicating the current version of this game.
@@ -296,7 +296,7 @@ The slot number to save to.
 * **data** _(string)_\
 The (serialized) data you want to save.  
 
-* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> = null)_\
 A function to run when the file finished saving.  
 
 ## LogEvent  
@@ -308,7 +308,7 @@ Logs a custom event and returns the eventName to an optional callback function w
 * **eventName** _(string)_\
 The name of the event to log.  
 
-* **callback** _(Action<string>)_\
+* **callback** _(Action<string> = null)_\
 A function to run when the event has logged.  
 
 ## GetDateTime  
@@ -317,7 +317,7 @@ IEnumerator **GetDateTime**_(Action<string, int> **callback**)_
 Loads the current DateTime from the server and returns it to an optional callback function.
 
 **Parameters:**  
-* **callback** _(Action<string, int>)_\
+* **callback** _(Action<string, int> = null)_\
 A function to run when the medal has unlocked.  
 
 ## UnlockMedal  
@@ -329,7 +329,7 @@ Attempts to unlock a medal and returns the medal to an optional callback functio
 * **medalID** _(int)_\
 The id of the medal you are unlocking.  
 
-* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> = null)_\
 A function to run when the medal has unlocked.  
 
 ## PostScore  
@@ -344,10 +344,10 @@ The id of the scoreboard you are posting to.
 * **value** _(int)_\
 The integer value of your score.  
 
-* **tag** _(string)_\
+* **tag** _(string = null)_\
 An optional tag to attach to the score (use null for no tag).  
 
-* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>)_\
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> = null)_\
 A function to run when the score has posted.  
 
 ## GetScores  
@@ -359,15 +359,15 @@ Gets the best scores for a board and returns the board, score list, period, tag 
 * **boardID** _(int)_\
 The id of the scoreboard you loading from.  
 
-* **period** _(string)_\
+* **period** _(string = "D")_\
 The time period to get scores from. Will match one of the PERIOD_XXXX constants.  
 
-* **tag** _(string)_\
+* **tag** _(string = null)_\
 An optional tag to filter results by (use null for no tag).  
 
-* **social** _(bool)_\
+* **social** _(bool = false)_\
 Set to true to only get scores from the user's friends.  
 
-* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool>)_\
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> = null)_\
 A function to run when the scores have been loaded.  
 
