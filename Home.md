@@ -244,7 +244,7 @@ To only load saved data if it exists:
     // get the preloaded slot instance
     NewgroundsIO.objects.SaveSlot slot = NGIO.GetSaveSlot(slot_number);
 
-    // see if it has ant saved data
+    // see if it has any saved data
     if (slot.hasData) {
         /**
          * It sure does! You can even see when it was last updated via:
