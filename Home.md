@@ -324,6 +324,9 @@ public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
 
 Want to show the user's overall medal score? Use **NGIO.medalScore**
 
+**Note:** Because Newgrounds uses .webp files for most icons, it is recommended that you put any 
+medal icons you want to display directly in your game.
+
 # Using Scoreboards
 
 To post a score:
