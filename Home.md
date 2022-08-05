@@ -1,4 +1,4 @@
-The simplest way to use this library is through the static NGIO class.  This class acts as a wrapper for all the major features of Newgrounds.io.
+The simplest way to use this library is through the static **[NGIO](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NGIO)** class.  This class acts as a wrapper for all the major features of [Newgrounds.io](https://www.newgrounds.io).
 
 # Initializing
 
