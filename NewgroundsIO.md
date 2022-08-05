@@ -7,7 +7,7 @@
 # Delegates  
 
 ## ServerResponseDelegate  
-_*ServerResponseDelegate*([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) *response*)  
+_**ServerResponseDelegate**([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **response**)  
 # Classes  
 
 * **[Core](NewgroundsIO.Core)**
