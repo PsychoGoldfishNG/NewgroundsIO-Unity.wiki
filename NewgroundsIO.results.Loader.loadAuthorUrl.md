@@ -7,12 +7,12 @@
 # Public Methods  
 
 ## clone  
-NewgroundsIO.results.Loader.loadAuthorUrl **clone**_([NewgroundsIO.results.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadAuthorUrl) **cloneTo**)_  
+NewgroundsIO.results.Loader.loadAuthorUrl **clone**_([NewgroundsIO.results.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadAuthorUrl) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadAuthorUrl) = null)_\
+* **cloneTo** _([NewgroundsIO.results.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadAuthorUrl))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadAuthorUrl)**  

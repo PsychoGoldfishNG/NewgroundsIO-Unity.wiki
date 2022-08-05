@@ -12,12 +12,12 @@ Set this to false to get a JSON response containing the URL instead of doing an 
 # Public Methods  
 
 ## clone  
-NewgroundsIO.components.Loader.loadOfficialUrl **clone**_([NewgroundsIO.components.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadOfficialUrl) **cloneTo**)_  
+NewgroundsIO.components.Loader.loadOfficialUrl **clone**_([NewgroundsIO.components.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadOfficialUrl) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadOfficialUrl) = null)_\
+* **cloneTo** _([NewgroundsIO.components.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadOfficialUrl))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadOfficialUrl)**  

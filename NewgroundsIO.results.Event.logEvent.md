@@ -7,12 +7,12 @@
 # Public Methods  
 
 ## clone  
-NewgroundsIO.results.Event.logEvent **clone**_([NewgroundsIO.results.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Event.logEvent) **cloneTo**)_  
+NewgroundsIO.results.Event.logEvent **clone**_([NewgroundsIO.results.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Event.logEvent) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Event.logEvent) = null)_\
+* **cloneTo** _([NewgroundsIO.results.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Event.logEvent))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Event.logEvent)**  

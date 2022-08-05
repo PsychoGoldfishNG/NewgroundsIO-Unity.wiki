@@ -199,7 +199,7 @@ Gets the number of non-empty save slots.
 
 **Returns short**  
 ## Init  
-void **Init**_(string **appID**, string **aesKey**, Dictionary<string, object> **options**)_  
+void **Init**_(string **appID**, string **aesKey**, Dictionary<string, object> **options** = null)_  
   
 Initializes the NGIO wrapper. You must call this BEFORE using any other methods!
 
@@ -210,7 +210,7 @@ The App ID from your Newgrounds Project's "API Tools" page.
 * **aesKey** _(string)_\
 The AES-128 encryption key from your Newgrounds Project's "API Tools" page.  
 
-* **options** _(Dictionary<string, object> = null)_\
+* **options** _(Dictionary<string, object>)_\
 A dictionary of option names and values. Options are:
   * "debugMode"      - Set to true to run in debug mode.
   * "version"       - A string in "X.X.X" format indicating the current version of this game.
@@ -285,7 +285,7 @@ The slot number to load from
 A function to run when the file has been loaded  
 
 ## SetSaveSlotData  
-IEnumerator **SetSaveSlotData**_(int **slotID**, string **data**, Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> **callback**)_  
+IEnumerator **SetSaveSlotData**_(int **slotID**, string **data**, Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> **callback** = null)_  
   
 Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
 
@@ -296,11 +296,11 @@ The slot number to save to.
 * **data** _(string)_\
 The (serialized) data you want to save.  
 
-* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> = null)_\
+* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
 A function to run when the file finished saving.  
 
 ## LogEvent  
-IEnumerator **LogEvent**_(string **eventName**, Action<string> **callback**)_  
+IEnumerator **LogEvent**_(string **eventName**, Action<string> **callback** = null)_  
   
 Logs a custom event and returns the eventName to an optional callback function when complete.
 
@@ -308,20 +308,20 @@ Logs a custom event and returns the eventName to an optional callback function w
 * **eventName** _(string)_\
 The name of the event to log.  
 
-* **callback** _(Action<string> = null)_\
+* **callback** _(Action<string>)_\
 A function to run when the event has logged.  
 
 ## GetDateTime  
-IEnumerator **GetDateTime**_(Action<string, int> **callback**)_  
+IEnumerator **GetDateTime**_(Action<string, int> **callback** = null)_  
   
 Loads the current DateTime from the server and returns it to an optional callback function.
 
 **Parameters:**  
-* **callback** _(Action<string, int> = null)_\
+* **callback** _(Action<string, int>)_\
 A function to run when the medal has unlocked.  
 
 ## UnlockMedal  
-IEnumerator **UnlockMedal**_(int **medalID**, Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> **callback**)_  
+IEnumerator **UnlockMedal**_(int **medalID**, Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> **callback** = null)_  
   
 Attempts to unlock a medal and returns the medal to an optional callback function when complete.
 
@@ -329,11 +329,11 @@ Attempts to unlock a medal and returns the medal to an optional callback functio
 * **medalID** _(int)_\
 The id of the medal you are unlocking.  
 
-* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> = null)_\
+* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_\
 A function to run when the medal has unlocked.  
 
 ## PostScore  
-IEnumerator **PostScore**_(int **boardID**, int **value**, string **tag**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> **callback**)_  
+IEnumerator **PostScore**_(int **boardID**, int **value**, string **tag** = null, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> **callback** = null)_  
   
 Posts a score and returns the score and scoreboard to an optional callback function when complete.
 
@@ -344,14 +344,14 @@ The id of the scoreboard you are posting to.
 * **value** _(int)_\
 The integer value of your score.  
 
-* **tag** _(string = null)_\
+* **tag** _(string)_\
 An optional tag to attach to the score (use null for no tag).  
 
-* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> = null)_\
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>)_\
 A function to run when the score has posted.  
 
 ## GetScores  
-IEnumerator **GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> **callback**)_  
+IEnumerator **GetScores**_(int **boardID**, string **period** = "D", string **tag** = null, bool **social** = false, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> **callback** = null)_  
   
 Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
 
@@ -359,15 +359,15 @@ Gets the best scores for a board and returns the board, score list, period, tag 
 * **boardID** _(int)_\
 The id of the scoreboard you loading from.  
 
-* **period** _(string = "D")_\
+* **period** _(string)_\
 The time period to get scores from. Will match one of the PERIOD_XXXX constants.  
 
-* **tag** _(string = null)_\
+* **tag** _(string)_\
 An optional tag to filter results by (use null for no tag).  
 
-* **social** _(bool = false)_\
+* **social** _(bool)_\
 Set to true to only get scores from the user's friends.  
 
-* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> = null)_\
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool>)_\
 A function to run when the scores have been loaded.  
 

@@ -8,12 +8,12 @@ Will always return a value of 'pong'
 # Public Methods  
 
 ## clone  
-NewgroundsIO.results.Gateway.ping **clone**_([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping) **cloneTo**)_  
+NewgroundsIO.results.Gateway.ping **clone**_([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping) = null)_\
+* **cloneTo** _([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping)**  

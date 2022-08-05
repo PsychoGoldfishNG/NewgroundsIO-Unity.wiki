@@ -63,12 +63,12 @@ void **SetResultsList**_(JArray **jArr**)_
 * **jArr** _(JArray)_  
 
 ## clone  
-NewgroundsIO.objects.Response **clone**_([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **cloneTo**)_  
+NewgroundsIO.objects.Response **clone**_([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) = null)_\
+* **cloneTo** _([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)**  

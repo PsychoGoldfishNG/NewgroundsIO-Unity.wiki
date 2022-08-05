@@ -9,12 +9,12 @@ The version number (in "X.Y.Z" format) of the client-side app. (default = "0.0.0
 # Public Methods  
 
 ## clone  
-NewgroundsIO.components.App.getCurrentVersion **clone**_([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion) **cloneTo**)_  
+NewgroundsIO.components.App.getCurrentVersion **clone**_([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion) = null)_\
+* **cloneTo** _([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion)**  

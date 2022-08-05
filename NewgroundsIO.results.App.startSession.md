@@ -7,12 +7,12 @@
 # Public Methods  
 
 ## clone  
-NewgroundsIO.results.App.startSession **clone**_([NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession) **cloneTo**)_  
+NewgroundsIO.results.App.startSession **clone**_([NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession) = null)_\
+* **cloneTo** _([NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession)**  

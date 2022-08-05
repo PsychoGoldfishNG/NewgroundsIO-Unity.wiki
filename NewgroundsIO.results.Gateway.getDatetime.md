@@ -17,12 +17,12 @@ Returns the datetime value as an actual DateTime
 
 **Returns DateTime**  
 ## clone  
-NewgroundsIO.results.Gateway.getDatetime **clone**_([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime) **cloneTo**)_  
+NewgroundsIO.results.Gateway.getDatetime **clone**_([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime) = null)_\
+* **cloneTo** _([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime)**  

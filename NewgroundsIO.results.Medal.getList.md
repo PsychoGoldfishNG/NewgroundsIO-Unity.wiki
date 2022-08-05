@@ -26,12 +26,12 @@ Links a Core instance to every object in our object lists.
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
 ## clone  
-NewgroundsIO.results.Medal.getList **clone**_([NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList) **cloneTo**)_  
+NewgroundsIO.results.Medal.getList **clone**_([NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList) = null)_\
+* **cloneTo** _([NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList)**  

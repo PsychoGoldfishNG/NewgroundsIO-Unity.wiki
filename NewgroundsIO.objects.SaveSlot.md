@@ -36,12 +36,12 @@ Constructor
 
 **Returns constructor**  
 ## clone  
-NewgroundsIO.objects.SaveSlot **clone**_([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) **cloneTo**)_  
+NewgroundsIO.objects.SaveSlot **clone**_([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) = null)_\
+* **cloneTo** _([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)**  
@@ -58,7 +58,7 @@ Loads the save file for this slot then passes its contents to a callback functio
 The callback function  
 
 ## SetData  
-IEnumerator **SetData**_(string **data**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **SetData**_(string **data**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback** = null)_  
   
 Saves string data to a file associated with this slot, and calls a function when complete.
 
@@ -66,6 +66,6 @@ Saves string data to a file associated with this slot, and calls a function when
 * **data** _(string)_\
 The data you want to save (needs to be serialized to a string).  
 
-* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> = null)_\
+* **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
 The callback function  
 

@@ -12,12 +12,12 @@ The slot number.
 # Public Methods  
 
 ## clone  
-NewgroundsIO.components.CloudSave.setData **clone**_([NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData) **cloneTo**)_  
+NewgroundsIO.components.CloudSave.setData **clone**_([NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData) = null)_\
+* **cloneTo** _([NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData)**  

@@ -13,12 +13,12 @@ Constructor
 
 **Returns constructor**  
 ## clone  
-NewgroundsIO.results.App.checkSession **clone**_([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) **cloneTo**)_  
+NewgroundsIO.results.App.checkSession **clone**_([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) **cloneTo** = null)_  
   
 Clones the properties of this object to another (or new) object.
 
 **Parameters:**  
-* **cloneTo** _([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) = null)_\
+* **cloneTo** _([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession))_\
 An object to clone properties to. If null, a new instance will be created.  
 
 **Returns [NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession)**  
