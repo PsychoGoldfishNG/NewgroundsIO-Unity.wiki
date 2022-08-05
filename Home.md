@@ -42,8 +42,8 @@ void Update()
     StartCoroutine(NGIO.GetConnectionStatus(OnConnectionStatusChanged));
 }
 
-public void OnConnectionStatusChanged(string status) {
-
+public void OnConnectionStatusChanged(string status)
+{
     // You blocked the website hosting this game!
     if (!NGIO.legalHost) {
 
