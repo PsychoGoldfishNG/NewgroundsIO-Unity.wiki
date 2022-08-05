@@ -10,8 +10,6 @@ An array of #SaveSlot objects.
 ## loadSlots  
 constructor **loadSlots**_()_  
   
-Constructor
-
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   

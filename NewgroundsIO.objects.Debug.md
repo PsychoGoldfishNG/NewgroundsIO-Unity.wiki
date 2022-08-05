@@ -14,8 +14,6 @@ A copy of the request object that was posted to the server.
 ## Debug  
 constructor **Debug**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.Debug **clone**_([NewgroundsIO.objects.Debug](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug) **cloneTo** = null)_  
   

@@ -13,8 +13,6 @@ The user's new medal score.
 ## unlock  
 constructor **unlock**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.results.Medal.unlock **clone**_([NewgroundsIO.results.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.unlock) **cloneTo** = null)_  
   

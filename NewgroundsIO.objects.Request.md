@@ -29,8 +29,6 @@ An optional login session id.
 ## Request  
 constructor **Request**_()_  
   
-Constructor
-
 ## RequiresSession  
 void **RequiresSession**_(bool **require**)_  
   

@@ -14,8 +14,6 @@ The name of the scoreboard.
 ## ScoreBoard  
 constructor **ScoreBoard**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.ScoreBoard **clone**_([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard) **cloneTo** = null)_  
   

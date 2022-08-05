@@ -6,8 +6,6 @@ Checks a client-side host domain against domains defined in your "Game Protectio
 ## getHostLicense  
 constructor **getHostLicense**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.App.getHostLicense **clone**_([NewgroundsIO.components.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getHostLicense) **cloneTo** = null)_  
   

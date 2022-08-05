@@ -11,8 +11,6 @@ The slot number.
 ## loadSlot  
 constructor **loadSlot**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.CloudSave.loadSlot **clone**_([NewgroundsIO.components.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.loadSlot) **cloneTo** = null)_  
   

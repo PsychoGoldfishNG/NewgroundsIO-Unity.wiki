@@ -25,8 +25,6 @@ The #User the score list is associated with (either as defined in the 'user' par
 ## getScores  
 constructor **getScores**_()_  
   
-Constructor
-
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   

@@ -11,8 +11,6 @@ The numeric ID of the medal to unlock.
 ## unlock  
 constructor **unlock**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Medal.unlock **clone**_([NewgroundsIO.components.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.unlock) **cloneTo** = null)_  
   

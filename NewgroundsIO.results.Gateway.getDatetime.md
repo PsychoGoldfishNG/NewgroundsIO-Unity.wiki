@@ -13,8 +13,6 @@ The current UNIX timestamp on the server.
 ## getDatetime  
 constructor **getDatetime**_()_  
   
-Constructor
-
 ## GetDateTime  
 DateTime **GetDateTime**_()_  
   

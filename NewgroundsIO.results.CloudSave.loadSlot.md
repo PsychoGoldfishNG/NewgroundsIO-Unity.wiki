@@ -10,8 +10,6 @@ A #SaveSlot object.
 ## loadSlot  
 constructor **loadSlot**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.results.CloudSave.loadSlot **clone**_([NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot) **cloneTo** = null)_  
   

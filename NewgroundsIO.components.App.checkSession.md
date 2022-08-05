@@ -6,8 +6,6 @@ Checks the validity of a session id and returns the results in a #Session object
 ## checkSession  
 constructor **checkSession**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.App.checkSession **clone**_([NewgroundsIO.components.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.checkSession) **cloneTo** = null)_  
   

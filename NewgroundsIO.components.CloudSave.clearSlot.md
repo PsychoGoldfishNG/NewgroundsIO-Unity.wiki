@@ -11,8 +11,6 @@ The slot number.
 ## clearSlot  
 constructor **clearSlot**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.CloudSave.clearSlot **clone**_([NewgroundsIO.components.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.clearSlot) **cloneTo** = null)_  
   

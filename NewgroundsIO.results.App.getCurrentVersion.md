@@ -13,8 +13,6 @@ The version number of the app as defined in your "Version Control" settings.
 ## getCurrentVersion  
 constructor **getCurrentVersion**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.results.App.getCurrentVersion **clone**_([NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion) **cloneTo** = null)_  
   

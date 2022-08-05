@@ -37,8 +37,6 @@ If false, there was a problem with your 'request' object. Details will be in the
 ## Response  
 constructor **Response**_()_  
   
-Constructor
-
 ## SetCoreOnLists  
 void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   

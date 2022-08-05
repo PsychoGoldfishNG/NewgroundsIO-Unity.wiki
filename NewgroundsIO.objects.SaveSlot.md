@@ -26,8 +26,6 @@ The URL containing the actual save data for this slot, or null if this slot has 
 ## SaveSlot  
 constructor **SaveSlot**_()_  
   
-Constructor
-
 ## GetDateTime  
 DateTime **GetDateTime**_()_  
   

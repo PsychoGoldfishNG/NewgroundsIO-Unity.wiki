@@ -6,8 +6,6 @@ Loads the user's current medal score.
 ## getMedalScore  
 constructor **getMedalScore**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Medal.getMedalScore **clone**_([NewgroundsIO.components.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getMedalScore) **cloneTo** = null)_  
   

@@ -6,8 +6,6 @@ Loads a list of #Medal objects.
 ## getList  
 constructor **getList**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Medal.getList **clone**_([NewgroundsIO.components.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getList) **cloneTo** = null)_  
   

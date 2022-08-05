@@ -42,8 +42,6 @@ An index of any parameters set in the current URL's query string.
 ## Core  
 constructor **Core**_(string **appID**, string **aesKey**)_  
   
-Constructor
-
 **Parameters:**  
 * **appID** _(string)_\
 The App ID from your Newgrounds project App Settings page.  

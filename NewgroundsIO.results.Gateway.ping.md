@@ -10,8 +10,6 @@ Will always return a value of 'pong'
 ## ping  
 constructor **ping**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.results.Gateway.ping **clone**_([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping) **cloneTo** = null)_  
   

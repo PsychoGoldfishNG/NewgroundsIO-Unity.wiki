@@ -29,8 +29,6 @@ Returns true if the current state is a waiting state.
 ## Session  
 constructor **Session**_()_  
   
-Constructor
-
 ## CancelLogin  
 void **CancelLogin**_(string **newStatus** = [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState))_  
   

@@ -20,8 +20,6 @@ Returns true if the user has a Newgrounds Supporter upgrade.
 ## User  
 constructor **User**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.User **clone**_([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User) **cloneTo** = null)_  
   

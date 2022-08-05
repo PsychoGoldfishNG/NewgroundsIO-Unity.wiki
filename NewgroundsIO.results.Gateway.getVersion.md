@@ -10,8 +10,6 @@ The version number (in X.Y.Z format).
 ## getVersion  
 constructor **getVersion**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.results.Gateway.getVersion **clone**_([NewgroundsIO.results.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getVersion) **cloneTo** = null)_  
   

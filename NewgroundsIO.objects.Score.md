@@ -20,8 +20,6 @@ The integer value of the score.
 ## Score  
 constructor **Score**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.Score **clone**_([NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score) **cloneTo** = null)_  
   

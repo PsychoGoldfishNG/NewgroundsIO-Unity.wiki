@@ -6,8 +6,6 @@ Loads the current date and time from the Newgrounds.io server.
 ## getDatetime  
 constructor **getDatetime**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Gateway.getDatetime **clone**_([NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime) **cloneTo** = null)_  
   

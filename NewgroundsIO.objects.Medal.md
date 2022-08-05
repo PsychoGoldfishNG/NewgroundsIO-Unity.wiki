@@ -31,8 +31,6 @@ The medal's point value.
 ## Medal  
 constructor **Medal**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.Medal **clone**_([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal) **cloneTo** = null)_  
   

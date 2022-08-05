@@ -17,8 +17,6 @@ The URL of the user's small icon
 ## UserIcons  
 constructor **UserIcons**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.UserIcons **clone**_([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons) **cloneTo** = null)_  
   

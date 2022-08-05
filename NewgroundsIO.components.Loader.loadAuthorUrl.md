@@ -13,8 +13,6 @@ Set this to false to get a JSON response containing the URL instead of doing an 
 ## loadAuthorUrl  
 constructor **loadAuthorUrl**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Loader.loadAuthorUrl **clone**_([NewgroundsIO.components.Loader.loadAuthorUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadAuthorUrl) **cloneTo** = null)_  
   

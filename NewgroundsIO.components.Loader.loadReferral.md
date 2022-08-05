@@ -15,8 +15,6 @@ Set this to false to get a JSON response containing the URL instead of doing an 
 ## loadReferral  
 constructor **loadReferral**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Loader.loadReferral **clone**_([NewgroundsIO.components.Loader.loadReferral](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadReferral) **cloneTo** = null)_  
   

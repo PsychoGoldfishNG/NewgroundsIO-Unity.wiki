@@ -14,8 +14,6 @@ The slot number.
 ## setData  
 constructor **setData**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.CloudSave.setData **clone**_([NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData) **cloneTo** = null)_  
   

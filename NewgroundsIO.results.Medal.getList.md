@@ -10,8 +10,6 @@ An array of medal objects.
 ## getList  
 constructor **getList**_()_  
   
-Constructor
-
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   

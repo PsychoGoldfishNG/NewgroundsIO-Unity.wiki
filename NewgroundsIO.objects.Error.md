@@ -13,8 +13,6 @@ Contains details about the error.
 ## Error  
 constructor **Error**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.objects.Error **clone**_([NewgroundsIO.objects.Error](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Error) **cloneTo** = null)_  
   

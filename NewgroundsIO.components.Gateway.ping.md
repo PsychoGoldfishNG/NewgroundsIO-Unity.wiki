@@ -6,8 +6,6 @@ Pings the Newgrounds.io server.
 ## ping  
 constructor **ping**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Gateway.ping **clone**_([NewgroundsIO.components.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.ping) **cloneTo** = null)_  
   

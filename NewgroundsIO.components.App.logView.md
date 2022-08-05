@@ -6,8 +6,6 @@ Increments "Total Views" statistic.
 ## logView  
 constructor **logView**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.App.logView **clone**_([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView) **cloneTo** = null)_  
   

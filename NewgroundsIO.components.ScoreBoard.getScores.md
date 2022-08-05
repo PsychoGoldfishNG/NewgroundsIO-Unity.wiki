@@ -29,8 +29,6 @@ A user's ID or name. If 'social' is true, this user and their friends will be in
 ## getScores  
 constructor **getScores**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.ScoreBoard.getScores **clone**_([NewgroundsIO.components.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getScores) **cloneTo** = null)_  
   

@@ -11,8 +11,6 @@ The version number (in "X.Y.Z" format) of the client-side app. (default = "0.0.0
 ## getCurrentVersion  
 constructor **getCurrentVersion**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.App.getCurrentVersion **clone**_([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion) **cloneTo** = null)_  
   

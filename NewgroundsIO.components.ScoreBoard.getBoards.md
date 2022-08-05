@@ -6,8 +6,6 @@ Returns a list of available scoreboards.
 ## getBoards  
 constructor **getBoards**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.ScoreBoard.getBoards **clone**_([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards) **cloneTo** = null)_  
   

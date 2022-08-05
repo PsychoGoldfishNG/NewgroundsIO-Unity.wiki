@@ -10,8 +10,6 @@ Logs a custom event to your API stats.
 ## logEvent  
 constructor **logEvent**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Event.logEvent **clone**_([NewgroundsIO.components.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent) **cloneTo** = null)_  
   

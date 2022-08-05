@@ -14,8 +14,6 @@ Set this to false to get a JSON response containing the URL instead of doing an 
 ## loadNewgrounds  
 constructor **loadNewgrounds**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.Loader.loadNewgrounds **clone**_([NewgroundsIO.components.Loader.loadNewgrounds](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadNewgrounds) **cloneTo** = null)_  
   

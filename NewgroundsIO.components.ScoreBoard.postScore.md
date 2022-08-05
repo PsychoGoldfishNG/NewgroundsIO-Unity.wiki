@@ -17,8 +17,6 @@ The int value of the score.
 ## postScore  
 constructor **postScore**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.components.ScoreBoard.postScore **clone**_([NewgroundsIO.components.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.postScore) **cloneTo** = null)_  
   

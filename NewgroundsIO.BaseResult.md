@@ -20,5 +20,3 @@ If the component was successful, this will be true. If not, you can check the er
 ## BaseResult  
 constructor **BaseResult**_()_  
   
-Constructor
-

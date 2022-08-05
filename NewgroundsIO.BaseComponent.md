@@ -14,5 +14,3 @@ Many components need to pass the hosting website (or indicator this is a standal
 ## BaseComponent  
 constructor **BaseComponent**_()_  
   
-Constructor
-

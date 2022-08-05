@@ -10,8 +10,6 @@ The user's medal score.
 ## getMedalScore  
 constructor **getMedalScore**_()_  
   
-Constructor
-
 ## clone  
 NewgroundsIO.results.Medal.getMedalScore **clone**_([NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore) **cloneTo** = null)_  
   
