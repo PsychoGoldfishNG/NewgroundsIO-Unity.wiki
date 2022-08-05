@@ -54,6 +54,7 @@ public void OnConnectionStatusChanged(string status)
          return;
     }
 
+    // This copy of the game is out of date
     if (NGIO.isDeprecated) {
 
         /**
@@ -195,16 +196,16 @@ To save your data:
     // Note: the 2nd parameter has to be a string. Try using Unity's JSON Serialization!
     StartCoroutine(NGIO.SetSaveSlotData(slot_number, serialized_data_string, OnSaveDataComplete));
 
-    public void OnSaveDataComplete(NewgroundsIO.objects.SaveSlot slot)
-    {
-        /**
-         * Your data is now saved!
-         * If you need to recall what slot number you used, try:
-         *   slot.id
-         */
-    }
-
 // ...
+
+public void OnSaveDataComplete(NewgroundsIO.objects.SaveSlot slot)
+{
+    /**
+     * Your data is now saved!
+     * If you need to recall what slot number you used, try:
+     *   slot.id
+     */
+}
 ```
 
 If you want to warn the user about overwriting existing data, do something like:
@@ -243,7 +244,7 @@ To only load saved data if it exists:
     // get the preloaded slot instance
     NewgroundsIO.objects.SaveSlot slot = NGIO.GetSaveSlot(slot_number);
 
-    // see if it has ant saved data
+    // see if it has any saved data
     if (slot.hasData) {
         /**
          * It sure does! You can even see when it was last updated via:
@@ -281,8 +282,12 @@ To unlock a medal:
 public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
 {
     /**
-     * Show a medal popup.  You can figure out the ID of the medal that was unlocked via:
+     * Show a medal popup.  You can get medal information like so:
      *   medal.id
+     *   medal.name
+     *   medal.description
+     *   medal.value
+     *   medal.icon  (note, these are usually .webp files, and may not work in Unity)
      */
 }
 ```
@@ -295,11 +300,8 @@ To only unlock a medal if it's not already unlocked:
 ```c#
 // in your game code...
 
-    // Get a preloaded medal instance
-    NewgroundsIO.objects.Medal medal = NGIO.GetMedal(medal_id);
-
     // check if it's unlocked
-    if (!medal.unlocked) {
+    if (!NGIO.GetMedal(medal_id).unlocked) {
         // unlock it!
         StartCoroutine(medal.Unlock(OnMedalUnlocked));
     }
@@ -310,13 +312,20 @@ To only unlock a medal if it's not already unlocked:
 public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
 {
     /**
-     * Show a medal popup.  You can figure out the ID of the medal that was unlocked via:
+     * Show a medal popup.  You can get medal information like so:
      *   medal.id
+     *   medal.name
+     *   medal.description
+     *   medal.value
+     *   medal.icon  (note, these are usually .webp files, and may not work in Unity)
      */
 }
 ```
 
 Want to show the user's overall medal score? Use **NGIO.medalScore**
+
+**Note:** Because Newgrounds uses .webp file, it is recommended that you add any 
+medal icons you want to display directly in your game.
 
 # Using Scoreboards
 
@@ -376,8 +385,13 @@ public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<Newground
          * To get the player's name: 
          *   score.user.name
          *
+         * To get the scorebard's name and id: 
+         *   board.name
+         *   board.id
+         *
          * To get their score:
-         *   score.value -or- score.formatted_value
+         *   score.value (raw int value)
+         *   score.formatted_value (formatted string)
          */
 
         // increment the rank number
@@ -386,4 +400,134 @@ public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<Newground
 }
 ```
 
-# 
+# Advanced Use
+
+Some components have deeper functionality than the NGIO class alone can handle.  If you are familiar with how [Newgrounds.io components](https://www.newgrounds.io/help/components/) work, you can build them yourself, and execute them using the NGIO.core object.
+
+For example, the ScoreBoard.getScores component can actually get any number of scores (within reason), and can skip any number of scores as well.  If you wanted to show 20 scores at a time, and add a button to load more scores, you could do something like:
+
+```c#
+// In your game code...
+
+	// load the scores
+	StartCoroutine(LoadScoresCustom(boardID, period, tag, social, page, resultsPerPage, OnScoresLoaded));
+
+// ...
+
+// custom coroutine
+public IEnumerator LoadScoresCustom(
+    int boardID,
+    string period,
+    string tag,
+    bool social,
+    int page,
+    int resultsPerPage
+) {
+    // build the component
+    var component = new NewgroundsIO.components.ScoreBoard.getScores();
+    component.id = boardID;
+    component.period = period;
+    component.tag = tag;
+    component.social = social;
+    component.skip = (page-1) * resultsPerPage;
+    component.limit = resultsPerPage;
+
+    // execute the component
+    yield return NGIO.core.ExecuteComponent(component);
+
+    // The NGIO class stores the last result set, so we can use it now.
+    callback(NGIO.lastGetScoresResult.board, NGIO.lastGetScoresResult.scores, period, tag, social);
+}
+
+// handler function
+public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<NewgroundsIO.objects.Score> scores, period, tag, social)
+{
+    // if you want to show a rank number in your scoreboard UI
+    short rank = 1;
+
+    // to read through the scores:
+    scores.ForEach(score => {
+
+        /**
+         * You can now fill in a scoreboard UI object!
+         *
+         * To get the player's name: 
+         *   score.user.name
+         *
+         * To get the scorebard's name and id: 
+         *   board.name
+         *   board.id
+         *
+         * To get their score:
+         *   score.value (raw int value)
+         *   score.formatted_value (formatted string)
+         */
+
+        // increment the rank number
+        rank++;
+    });
+}
+```
+
+As well as building custom components, you can also access the raw response objects if you don't want to use the helper variables in the NGIO class.
+
+Here's what unlocking a medal looks like:
+
+```c#
+// In your game code...
+
+    // build the component
+    var component = new NewgroundsIO.components.Medal.unlock();
+    component.id = medal_id;
+
+    // execute it and call OnMedalUlocked when finished
+    StartCoroutine(NGIO.core.ExecuteComponent(component, OnMedalUnlocked));
+
+// ...
+
+// handler function
+public void OnMedalUnlocked(NewgroundsIO.Response response) {
+
+    // response is the entire server response.  
+    // You can get better information here if you need advanced debugging
+
+    // We were able to communicate with the server
+    if (response.success) {
+
+        // This is the actual component result, so we have to cast it to the correct model
+        var result = response.result as NewgroundsIO.results.Medal.unlock;
+
+        // The medal unlocked!
+        if (result.success) {
+
+            /**
+             * You can access the medal details via:
+             *     restult.medal.id
+             *     restult.medal.name
+             *     restult.medal.value
+             *     etc...
+             */
+
+        // The component failed (maybe the medal was already unlocked?)
+        } else {
+
+            // output the error
+            Debug.LogError(result.error.message+" code="+result.error.code);
+        }
+
+    // something failed on the server
+    } else {
+
+        // output the error
+        Debug.LogError(response.error.message+" code="+response.error.code);
+    }
+}
+```
+
+To learn more, check out the API Docs for:
+
+ * [The NGIO Class](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NGIO)
+ * [The Core Class](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core)
+ * [Component Models](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components)
+ * [Result Models](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results)
+ * [Object Models](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects)
