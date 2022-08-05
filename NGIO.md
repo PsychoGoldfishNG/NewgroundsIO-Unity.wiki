@@ -162,23 +162,6 @@ void **CancelLogin**_()_
   
 If the user opened the NG login page, you can call this to cancel the login attempt.
 
-## GetConnectionStatus  
-IEnumerator **GetConnectionStatus**_(Action<string> **handler**)_  
-  
-**Parameters:**  
-* **handler** _(Action<string>)_  
-
-**Returns IEnumerator**  
-## GetDateTime  
-IEnumerator **GetDateTime**_(Action<string, int> **callback**)_  
-  
-Loads the current DateTime from the server and returns it to an optional callback function.
-
-**Parameters:**  
-* **callback** _(Action<string, int>)_\
-A function to run when the medal has unlocked.  
-
-**Returns IEnumerator**  
 ## GetMedal  
 NewgroundsIO.objects.Medal **GetMedal**_(int **medalID**)_  
   
@@ -199,19 +182,6 @@ Gets a preloaded SaveSlot object. (Use GetSaveSlotData to get actual save file)
 The desired slot number  
 
 **Returns [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)**  
-## GetSaveSlotData  
-IEnumerator **GetSaveSlotData**_(int **slotID**, Action<string> **callback**)_  
-  
-Loads the actual save file from a save slot, and passes the string result to a callback function.
-
-**Parameters:**  
-* **slotID** _(int)_\
-The slot number to load from  
-
-* **callback** _(Action<string>)_\
-A function to run when the file has been loaded  
-
-**Returns IEnumerator**  
 ## GetScoreBoard  
 NewgroundsIO.objects.ScoreBoard **GetScoreBoard**_(int **boardID**)_  
   
@@ -222,28 +192,6 @@ Gets a preloaded ScoreBoard object.
 The ID of the score board  
 
 **Returns [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)**  
-## GetScores  
-IEnumerator **GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> **callback**)_  
-  
-Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
-
-**Parameters:**  
-* **boardID** _(int)_\
-The id of the scoreboard you loading from.  
-
-* **period** _(string)_\
-The time period to get scores from. Will match one of the PERIOD_XXXX constants.  
-
-* **tag** _(string)_\
-An optional tag to filter results by (use null for no tag).  
-
-* **social** _(bool)_\
-Set to true to only get scores from the user's friends.  
-
-* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool>)_\
-A function to run when the scores have been loaded.  
-
-**Returns IEnumerator**  
 ## GetTotalSaveSlots  
 short **GetTotalSaveSlots**_()_  
   
@@ -272,10 +220,6 @@ A dictionary of option names and values. Options are:
   * "preloadeSaveSlots"  - Set to true to preload Save Slot information.
   * "autoLogNewView"    - Set to true to automatcally log a new view to your stats.  
 
-## KeepSessionAlive  
-IEnumerator **KeepSessionAlive**_()_  
-  
-**Returns IEnumerator**  
 ## LoadAuthorUrl  
 void **LoadAuthorUrl**_()_  
   
@@ -302,6 +246,59 @@ void **LoadReferral**_(string **referralName**)_
 **Parameters:**  
 * **referralName** _(string)_  
 
+## OpenLoginPage  
+void **OpenLoginPage**_()_  
+  
+Opens the Newgrounds login page in a new browser tab.
+
+## SkipLogin  
+void **SkipLogin**_()_  
+  
+Call this if you want to skip logging the user in.
+
+# Public Static Coroutines  
+
+## GetConnectionStatus  
+IEnumerator **GetConnectionStatus**_(Action<string> **handler**)_  
+  
+**Parameters:**  
+* **handler** _(Action<string>)_  
+
+## LogOut  
+IEnumerator **LogOut**_()_  
+  
+Logs the current use out of the game (locally and on the server) and resets the connection status.
+
+## KeepSessionAlive  
+IEnumerator **KeepSessionAlive**_()_  
+  
+## GetSaveSlotData  
+IEnumerator **GetSaveSlotData**_(int **slotID**, Action<string> **callback**)_  
+  
+Loads the actual save file from a save slot, and passes the string result to a callback function.
+
+**Parameters:**  
+* **slotID** _(int)_\
+The slot number to load from  
+
+* **callback** _(Action<string>)_\
+A function to run when the file has been loaded  
+
+## SetSaveSlotData  
+IEnumerator **SetSaveSlotData**_(int **slotID**, string **data**, Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> **callback**)_  
+  
+Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
+
+**Parameters:**  
+* **slotID** _(int)_\
+The slot number to save to.  
+
+* **data** _(string)_\
+The (serialized) data you want to save.  
+
+* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
+A function to run when the file finished saving.  
+
 ## LogEvent  
 IEnumerator **LogEvent**_(string **eventName**, Action<string> **callback**)_  
   
@@ -314,17 +311,26 @@ The name of the event to log.
 * **callback** _(Action<string>)_\
 A function to run when the event has logged.  
 
-**Returns IEnumerator**  
-## LogOut  
-IEnumerator **LogOut**_()_  
+## GetDateTime  
+IEnumerator **GetDateTime**_(Action<string, int> **callback**)_  
   
-Logs the current use out of the game (locally and on the server) and resets the connection status.
+Loads the current DateTime from the server and returns it to an optional callback function.
 
-**Returns IEnumerator**  
-## OpenLoginPage  
-void **OpenLoginPage**_()_  
+**Parameters:**  
+* **callback** _(Action<string, int>)_\
+A function to run when the medal has unlocked.  
+
+## UnlockMedal  
+IEnumerator **UnlockMedal**_(int **medalID**, Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> **callback**)_  
   
-Opens the Newgrounds login page in a new browser tab.
+Attempts to unlock a medal and returns the medal to an optional callback function when complete.
+
+**Parameters:**  
+* **medalID** _(int)_\
+The id of the medal you are unlocking.  
+
+* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_\
+A function to run when the medal has unlocked.  
 
 ## PostScore  
 IEnumerator **PostScore**_(int **boardID**, int **value**, string **tag**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> **callback**)_  
@@ -344,38 +350,24 @@ An optional tag to attach to the score (use null for no tag).
 * **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>)_\
 A function to run when the score has posted.  
 
-**Returns IEnumerator**  
-## SetSaveSlotData  
-IEnumerator **SetSaveSlotData**_(int **slotID**, string **data**, Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> **callback**)_  
+## GetScores  
+IEnumerator **GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> **callback**)_  
   
-Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
+Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
 
 **Parameters:**  
-* **slotID** _(int)_\
-The slot number to save to.  
+* **boardID** _(int)_\
+The id of the scoreboard you loading from.  
 
-* **data** _(string)_\
-The (serialized) data you want to save.  
+* **period** _(string)_\
+The time period to get scores from. Will match one of the PERIOD_XXXX constants.  
 
-* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
-A function to run when the file finished saving.  
+* **tag** _(string)_\
+An optional tag to filter results by (use null for no tag).  
 
-**Returns IEnumerator**  
-## SkipLogin  
-void **SkipLogin**_()_  
-  
-Call this if you want to skip logging the user in.
+* **social** _(bool)_\
+Set to true to only get scores from the user's friends.  
 
-## UnlockMedal  
-IEnumerator **UnlockMedal**_(int **medalID**, Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> **callback**)_  
-  
-Attempts to unlock a medal and returns the medal to an optional callback function when complete.
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool>)_\
+A function to run when the scores have been loaded.  
 
-**Parameters:**  
-* **medalID** _(int)_\
-The id of the medal you are unlocking.  
-
-* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_\
-A function to run when the medal has unlocked.  
-
-**Returns IEnumerator**  
