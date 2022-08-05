@@ -527,7 +527,7 @@ public void OnMedalUnlocked(NewgroundsIO.Response response) {
 To learn more, check out the API Docs for:
 
  * [The NGIO Class](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NGIO)
- * [The CoreClass](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core)
+ * [The Core Class](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core)
  * [Component Models](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components)
  * [Result Models](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results)
  * [Object Models](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects)
