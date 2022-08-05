@@ -342,7 +342,8 @@ Loads the actual save file from a save slot and returns the save slot to an opti
 * **slotID** _(int)_\
 The slot number to save to.  
 
-* **data** _(string)_  
+* **data** _(string)_\
+The (serialized) data you want to save.  
 
 * **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
 A function to run when the file finished saving.  
