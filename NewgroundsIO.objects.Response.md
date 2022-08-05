@@ -39,7 +39,7 @@ constructor **Response**_()_
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## SetCoreOnLists  
 void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
@@ -48,14 +48,12 @@ This override will link a Core instance to every result in the resultList.
 **Parameters:**  
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
-**Returns voidvoid**  
 ## SetResults  
 void **SetResults**_(JObject **jObj**)_  
   
 **Parameters:**  
 * **jObj** _(JObject)_  
 
-**Returns voidvoid**  
 ## SetResultsList  
 void **SetResultsList**_(JArray **jArr**)_  
   
@@ -64,7 +62,6 @@ void **SetResultsList**_(JArray **jArr**)_
 **Parameters:**  
 * **jArr** _(JArray)_  
 
-**Returns voidvoid**  
 ## clone  
 NewgroundsIO.objects.Response **clone**_([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **cloneTo**)_  
   
@@ -74,5 +71,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.objects.Responsevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)**  
+**Returns [NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)**  
 The object that was cloned to.  

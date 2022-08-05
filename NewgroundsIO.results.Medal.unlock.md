@@ -19,11 +19,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.unlock))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.results.Medal.unlockvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.unlock)**  
+**Returns [NewgroundsIO.results.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.unlock)**  
 The object that was cloned to.  
 ## unlock  
 constructor **unlock**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

@@ -12,11 +12,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.components.App.logViewvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView)**  
+**Returns [NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView)**  
 The object that was cloned to.  
 ## logView  
 constructor **logView**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

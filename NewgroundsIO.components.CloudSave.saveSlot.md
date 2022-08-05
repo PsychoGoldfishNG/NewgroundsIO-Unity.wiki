@@ -14,8 +14,8 @@ NewgroundsIO.components.CloudSave.saveSlot **clone**_([NewgroundsIO.components.C
 **Parameters:**  
 * **cloneTo** _([NewgroundsIO.components.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.saveSlot))_  
 
-**Returns [NewgroundsIO.components.CloudSave.saveSlotvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.saveSlot)**  
+**Returns [NewgroundsIO.components.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.saveSlot)**  
 ## saveSlot  
 constructor **saveSlot**_()_  
   
-**Returns constructorvoid**  
+**Returns constructor**  

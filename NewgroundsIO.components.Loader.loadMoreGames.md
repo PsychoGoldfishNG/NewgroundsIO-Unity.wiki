@@ -20,11 +20,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadMoreGames))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.components.Loader.loadMoreGamesvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadMoreGames)**  
+**Returns [NewgroundsIO.components.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadMoreGames)**  
 The object that was cloned to.  
 ## loadMoreGames  
 constructor **loadMoreGames**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

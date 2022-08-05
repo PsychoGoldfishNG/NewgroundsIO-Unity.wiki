@@ -12,11 +12,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.components.ScoreBoard.getBoardsvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards)**  
+**Returns [NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards)**  
 The object that was cloned to.  
 ## getBoards  
 constructor **getBoards**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

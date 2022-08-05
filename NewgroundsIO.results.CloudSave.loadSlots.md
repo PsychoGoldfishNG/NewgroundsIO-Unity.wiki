@@ -17,7 +17,6 @@ Adds objects to their associated lists and casts them to their appropriate class
 
 * **obj** _([NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject))_  
 
-**Returns voidvoid**  
 ## SetCoreOnLists  
 void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
@@ -26,7 +25,6 @@ Links a Core instance to every object in our object lists.
 **Parameters:**  
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
-**Returns voidvoid**  
 ## clone  
 NewgroundsIO.results.CloudSave.loadSlots **clone**_([NewgroundsIO.results.CloudSave.loadSlots](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlots) **cloneTo**)_  
   
@@ -36,11 +34,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.CloudSave.loadSlots](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlots))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.results.CloudSave.loadSlotsvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlots)**  
+**Returns [NewgroundsIO.results.CloudSave.loadSlots](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlots)**  
 The object that was cloned to.  
 ## loadSlots  
 constructor **loadSlots**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

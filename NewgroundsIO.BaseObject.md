@@ -14,7 +14,7 @@ The object you are extracting from.
 * **prop** _(string)_\
 The name of the property to extract.  
 
-**Returns objectvoid**  
+**Returns object**  
 # Public Variables  
 
 ## **type**  
@@ -34,7 +34,6 @@ The name of the property.
 * **obj** _([NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject))_\
 The object to be added to a list.  
 
-**Returns voidvoid**  
 ## FromJSON  
 void **FromJSON**_(object **json**)_  
   
@@ -43,13 +42,12 @@ Processes deserialized JSON object to fill this object's properties
 **Parameters:**  
 * **json** _(object)_  
 
-**Returns voidvoid**  
 ## IsValid  
 bool **IsValid**_()_  
   
 Returns true if all required properties are set.
 
-**Returns boolvoid**  
+**Returns bool**  
 ## SetCore  
 void **SetCore**_(Core **ngio**)_  
   
@@ -59,7 +57,6 @@ Recursively links a core instance.
 * **ngio** _(Core)_\
 The core instance to link to this object.  
 
-**Returns voidvoid**  
 ## SetCoreOnLists  
 void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
@@ -68,7 +65,6 @@ Override this to handle linking the core to objects contained in lists or dictio
 **Parameters:**  
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
-**Returns voidvoid**  
 ## SetPropertyCustom  
 bool **SetPropertyCustom**_(string **propName**, JObject **jsonObj**)_  
   
@@ -81,10 +77,10 @@ The name of the property.
 * **jsonObj** _(JObject)_\
 A JObject waiting to be deserialized.  
 
-**Returns boolvoid**  
+**Returns bool**  
 ## ToJSON  
 string **ToJSON**_()_  
   
 Serializes this object to a JSON string
 
-**Returns stringvoid**  
+**Returns string**  

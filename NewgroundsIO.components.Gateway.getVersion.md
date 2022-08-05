@@ -12,11 +12,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.components.Gateway.getVersionvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion)**  
+**Returns [NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion)**  
 The object that was cloned to.  
 ## getVersion  
 constructor **getVersion**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

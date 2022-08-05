@@ -19,7 +19,7 @@ constructor **UserIcons**_()_
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.UserIcons **clone**_([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons) **cloneTo**)_  
   
@@ -29,5 +29,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.objects.UserIconsvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons)**  
+**Returns [NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons)**  
 The object that was cloned to.  

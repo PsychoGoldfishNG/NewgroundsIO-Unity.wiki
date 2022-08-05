@@ -35,17 +35,16 @@ Cancels a pending login attempt.
 * **newStatus** _(string)_\
 An optional status code to use if LOGIN_CANCELLED is insufficient.  
 
-**Returns voidvoid**  
 ## CheckSession  
 IEnumerator **CheckSession**_()_  
   
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## EndSession  
 IEnumerator **EndSession**_()_  
   
 This will end the current session on the server
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## LogOut  
 IEnumerator **LogOut**_(Action<[NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)> **callback**)_  
   
@@ -55,32 +54,30 @@ Logs the user out of their current session, locally and on the server, then call
 * **callback** _(Action<[NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)>)_\
 The callback function.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## OnCheckSession  
 void **OnCheckSession**_([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **response**)_  
   
 **Parameters:**  
 * **response** _([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response))_  
 
-**Returns voidvoid**  
 ## OpenLoginPage  
 void **OpenLoginPage**_()_  
   
 Opens the Newgrounds Passport login page in a new browser tab
 
-**Returns voidvoid**  
 ## Session  
 constructor **Session**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## StartSession  
 IEnumerator **StartSession**_()_  
   
 This will reset our current session object, then make the API call to get a new session.
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## Update  
 IEnumerator **Update**_(Action<[NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)> **callback**)_  
   
@@ -90,7 +87,7 @@ Call this to update the session process and call a function if there are any cha
 * **callback** _(Action<[NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)>)_\
 The callback function.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## clone  
 NewgroundsIO.objects.Session **clone**_([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session) **cloneTo**)_  
   
@@ -100,7 +97,7 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.objects.Sessionvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)**  
+**Returns [NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)**  
 The object that was cloned to.  
 ## statusChanged { get { return  
 bool **statusChanged { get { return**_(this._lastStatus **!**)_  
@@ -110,4 +107,4 @@ This will return true if the status has changed since the last time Update() was
 **Parameters:**  
 * **!** _(this._lastStatus)_  
 
-**Returns boolvoid**  
+**Returns bool**  

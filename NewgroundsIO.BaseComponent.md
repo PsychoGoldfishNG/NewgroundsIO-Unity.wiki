@@ -16,4 +16,4 @@ constructor **BaseComponent**_()_
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

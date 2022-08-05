@@ -19,11 +19,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.results.ScoreBoard.postScorevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore)**  
+**Returns [NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore)**  
 The object that was cloned to.  
 ## postScore  
 constructor **postScore**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

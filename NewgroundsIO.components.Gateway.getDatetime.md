@@ -12,11 +12,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.components.Gateway.getDatetimevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime)**  
+**Returns [NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime)**  
 The object that was cloned to.  
 ## getDatetime  
 constructor **getDatetime**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

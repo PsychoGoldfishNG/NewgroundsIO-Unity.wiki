@@ -12,7 +12,7 @@ constructor **clearSlot**_()_
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.CloudSave.clearSlot **clone**_([NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot) **cloneTo**)_  
   
@@ -22,5 +22,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.results.CloudSave.clearSlotvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot)**  
+**Returns [NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot)**  
 The object that was cloned to.  

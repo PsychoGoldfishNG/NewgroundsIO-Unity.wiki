@@ -16,11 +16,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.components.Event.logEventvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent)**  
+**Returns [NewgroundsIO.components.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent)**  
 The object that was cloned to.  
 ## logEvent  
 constructor **logEvent**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  

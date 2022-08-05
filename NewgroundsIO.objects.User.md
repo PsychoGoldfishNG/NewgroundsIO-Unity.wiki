@@ -22,7 +22,7 @@ constructor **User**_()_
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.User **clone**_([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User) **cloneTo**)_  
   
@@ -32,5 +32,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.objects.Uservoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User)**  
+**Returns [NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User)**  
 The object that was cloned to.  

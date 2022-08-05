@@ -35,7 +35,7 @@ The total number of scores to load.
 * **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
 A function to call once the scores have loaded.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## PostScore  
 IEnumerator **PostScore**_(int **value**, string **tag**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
@@ -51,13 +51,13 @@ An optional tag to filter on. Use null to skip filtering.
 * **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
 A function to call once the score has posted.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## ScoreBoard  
 constructor **ScoreBoard**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.ScoreBoard **clone**_([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard) **cloneTo**)_  
   
@@ -67,5 +67,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.objects.ScoreBoardvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)**  
+**Returns [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)**  
 The object that was cloned to.  

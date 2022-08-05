@@ -162,14 +162,13 @@ void **CancelLogin**_()_
   
 If the user opened the NG login page, you can call this to cancel the login attempt.
 
-**Returns voidvoid**  
 ## GetConnectionStatus  
 IEnumerator **GetConnectionStatus**_(Action<string> **handler**)_  
   
 **Parameters:**  
 * **handler** _(Action<string>)_  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## GetDateTime  
 IEnumerator **GetDateTime**_(Action<string, int> **callback**)_  
   
@@ -179,7 +178,7 @@ Loads the current DateTime from the server and returns it to an optional callbac
 * **callback** _(Action<string, int>)_\
 A function to run when the medal has unlocked.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## GetMedal  
 NewgroundsIO.objects.Medal **GetMedal**_(int **medalID**)_  
   
@@ -189,7 +188,7 @@ Gets a preloaded Medal object.
 * **medalID** _(int)_\
 The ID of the medal  
 
-**Returns [NewgroundsIO.objects.Medalvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)**  
+**Returns [NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)**  
 ## GetSaveSlot  
 NewgroundsIO.objects.SaveSlot **GetSaveSlot**_(int **slotID**)_  
   
@@ -199,7 +198,7 @@ Gets a preloaded SaveSlot object. (Use GetSaveSlotData to get actual save file)
 * **slotID** _(int)_\
 The desired slot number  
 
-**Returns [NewgroundsIO.objects.SaveSlotvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)**  
+**Returns [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)**  
 ## GetSaveSlotData  
 IEnumerator **GetSaveSlotData**_(int **slotID**, Action<string> **callback**)_  
   
@@ -212,7 +211,7 @@ The slot number to load from
 * **callback** _(Action<string>)_\
 A function to run when the file has been loaded  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## GetScoreBoard  
 NewgroundsIO.objects.ScoreBoard **GetScoreBoard**_(int **boardID**)_  
   
@@ -222,7 +221,7 @@ Gets a preloaded ScoreBoard object.
 * **boardID** _(int)_\
 The ID of the score board  
 
-**Returns [NewgroundsIO.objects.ScoreBoardvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)**  
+**Returns [NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard)**  
 ## GetScores  
 IEnumerator **GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> **callback**)_  
   
@@ -244,13 +243,13 @@ Set to true to only get scores from the user's friends.
 * **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool>)_\
 A function to run when the scores have been loaded.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## GetTotalSaveSlots  
 short **GetTotalSaveSlots**_()_  
   
 Gets the number of non-empty save slots.
 
-**Returns shortvoid**  
+**Returns short**  
 ## Init  
 void **Init**_(string **appID**, string **aesKey**, Dictionary<string, object> **options**)_  
   
@@ -273,42 +272,36 @@ A dictionary of option names and values. Options are:
   * "preloadeSaveSlots"  - Set to true to preload Save Slot information.
   * "autoLogNewView"    - Set to true to automatcally log a new view to your stats.  
 
-**Returns voidvoid**  
 ## KeepSessionAlive  
 IEnumerator **KeepSessionAlive**_()_  
   
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## LoadAuthorUrl  
 void **LoadAuthorUrl**_()_  
   
 Loads "Your Website URL", as defined on your App Settings page, in a new browser tab.
 
-**Returns voidvoid**  
 ## LoadMoreGames  
 void **LoadMoreGames**_()_  
   
 Loads the Games page on Newgrounds in a new browser tab.
 
-**Returns voidvoid**  
 ## LoadNewgrounds  
 void **LoadNewgrounds**_()_  
   
 Loads the Newgrounds frontpage in a new browser tab.
 
-**Returns voidvoid**  
 ## LoadOfficialUrl  
 void **LoadOfficialUrl**_()_  
   
 Loads our "Official Version URL", as defined on your App Settings page, in a new browser tab.
 
-**Returns voidvoid**  
 ## LoadReferral  
 void **LoadReferral**_(string **referralName**)_  
   
 **Parameters:**  
 * **referralName** _(string)_  
 
-**Returns voidvoid**  
 ## LogEvent  
 IEnumerator **LogEvent**_(string **eventName**, Action<string> **callback**)_  
   
@@ -321,19 +314,18 @@ The name of the event to log.
 * **callback** _(Action<string>)_\
 A function to run when the event has logged.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## LogOut  
 IEnumerator **LogOut**_()_  
   
 Logs the current use out of the game (locally and on the server) and resets the connection status.
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## OpenLoginPage  
 void **OpenLoginPage**_()_  
   
 Opens the Newgrounds login page in a new browser tab.
 
-**Returns voidvoid**  
 ## PostScore  
 IEnumerator **PostScore**_(int **boardID**, int **value**, string **tag**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> **callback**)_  
   
@@ -352,7 +344,7 @@ An optional tag to attach to the score (use null for no tag).
 * **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>)_\
 A function to run when the score has posted.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## SetSaveSlotData  
 IEnumerator **SetSaveSlotData**_(int **slotID**, string **data**, Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> **callback**)_  
   
@@ -368,13 +360,12 @@ The (serialized) data you want to save.
 * **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
 A function to run when the file finished saving.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## SkipLogin  
 void **SkipLogin**_()_  
   
 Call this if you want to skip logging the user in.
 
-**Returns voidvoid**  
 ## UnlockMedal  
 IEnumerator **UnlockMedal**_(int **medalID**, Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> **callback**)_  
   
@@ -387,4 +378,4 @@ The id of the medal you are unlocking.
 * **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_\
 A function to run when the medal has unlocked.  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  

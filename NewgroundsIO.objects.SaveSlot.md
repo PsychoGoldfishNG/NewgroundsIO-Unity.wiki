@@ -32,19 +32,19 @@ Loads the save file for this slot then passes its contents to a callback functio
 * **callback** _(Action<string>)_\
 The callback function  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## GetDateTime  
 DateTime **GetDateTime**_()_  
   
 Returns the datetime value as an actual DateTime
 
-**Returns DateTimevoid**  
+**Returns DateTime**  
 ## SaveSlot  
 constructor **SaveSlot**_()_  
   
 Constructor
 
-**Returns constructorvoid**  
+**Returns constructor**  
 ## SetData  
 IEnumerator **SetData**_(string **data**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
@@ -57,7 +57,7 @@ The data you want to save (needs to be serialized to a string).
 * **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_\
 The callback function  
 
-**Returns IEnumeratorvoid**  
+**Returns IEnumerator**  
 ## clone  
 NewgroundsIO.objects.SaveSlot **clone**_([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) **cloneTo**)_  
   
@@ -67,5 +67,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot))_\
 An object to clone properties to. If null, a new instance will be created.  
 
-**Returns [NewgroundsIO.objects.SaveSlotvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)**  
+**Returns [NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)**  
 The object that was cloned to.  
