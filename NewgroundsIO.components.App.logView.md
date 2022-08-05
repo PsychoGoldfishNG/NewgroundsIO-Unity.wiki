@@ -1,4 +1,4 @@
-**File:** _[components\App\logView.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\App\logView.cs)_  
+**File:** _[components\App\logView.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\App\logView.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Increments "Total Views" statistic.  
 # Public Methods  

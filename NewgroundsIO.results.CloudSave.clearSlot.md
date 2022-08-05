@@ -1,4 +1,4 @@
-**File:** _[results\CloudSave\clearSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/results\CloudSave\clearSlot.cs)_  
+**File:** _[results\CloudSave\clearSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/results\CloudSave\clearSlot.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

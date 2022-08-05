@@ -1,4 +1,4 @@
-**File:** _[components\Loader\loadNewgrounds.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\Loader\loadNewgrounds.cs)_  
+**File:** _[components\Loader\loadNewgrounds.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Loader\loadNewgrounds.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads Newgrounds, and logs the referral to your API stats.  
 # Public Properties  

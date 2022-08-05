@@ -1,4 +1,4 @@
-**File:** _[components\App\endSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\App\endSession.cs)_  
+**File:** _[components\App\endSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\App\endSession.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Ends the current session, if any.  
 # Public Methods  

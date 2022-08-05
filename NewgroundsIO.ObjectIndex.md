@@ -1,4 +1,4 @@
-**File:** _[objects\ObjectIndex.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/objects\ObjectIndex.cs)_  
+**File:** _[objects\ObjectIndex.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects\ObjectIndex.cs)_  
 A class used to get object/component/result instances from a string name and deserialized JSON properties.  
 # Public Static Methods  
 

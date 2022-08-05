@@ -1,4 +1,4 @@
-**File:** _[components\Loader\loadOfficialUrl.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\Loader\loadOfficialUrl.cs)_  
+**File:** _[components\Loader\loadOfficialUrl.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Loader\loadOfficialUrl.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads the official URL where the latest version of your app can be found (as defined in your "Official URLs" settings), and logs a referral to your API stats.  
 # Public Properties  

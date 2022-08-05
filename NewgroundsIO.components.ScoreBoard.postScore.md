@@ -1,4 +1,4 @@
-**File:** _[components\ScoreBoard\postScore.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\ScoreBoard\postScore.cs)_  
+**File:** _[components\ScoreBoard\postScore.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\ScoreBoard\postScore.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Posts a score to the specified scoreboard.  
 # Public Properties  

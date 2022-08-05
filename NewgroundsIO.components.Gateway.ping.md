@@ -1,4 +1,4 @@
-**File:** _[components\Gateway\ping.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\Gateway\ping.cs)_  
+**File:** _[components\Gateway\ping.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Gateway\ping.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Pings the Newgrounds.io server.  
 # Public Methods  

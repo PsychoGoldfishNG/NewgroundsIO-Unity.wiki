@@ -1,4 +1,4 @@
-**File:** _[components\CloudSave\loadSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\CloudSave\loadSlot.cs)_  
+**File:** _[components\CloudSave\loadSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\CloudSave\loadSlot.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Returns a specific #saveslot object.  
 # Public Properties  
