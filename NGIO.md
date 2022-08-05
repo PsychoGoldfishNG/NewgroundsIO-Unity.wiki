@@ -68,9 +68,6 @@ _string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/Newgroun
 
 # Public Static Properties  
 
-## **connectionIsReady**  
-**Type:** _(bool)_  
-Will be true if we've finished logging in and preloading data.  
 ## **gatewayVersion**  
 **Type:** _(string)_  
 The current version of the Newgrounds.io gateway.  
@@ -86,6 +83,9 @@ Will be set to true if this is an out-of-date copy of the game.
 ## **isInitialized**  
 **Type:** _(bool)_  
 Will be true if we've called Init().  
+## **isReady**  
+**Type:** _(bool)_  
+Will be true if we've finished logging in and preloading data.  
 ## **lastBoardPosted**  
 **Type:** _([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard))_  
 Stores the last scoreboard that was posted to.  
