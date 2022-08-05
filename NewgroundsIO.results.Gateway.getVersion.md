@@ -7,6 +7,12 @@
 The version number (in X.Y.Z format).  
 # Public Methods  
 
+## getVersion  
+constructor **getVersion**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.Gateway.getVersion **clone**_([NewgroundsIO.results.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getVersion) **cloneTo** = null)_  
   
@@ -18,9 +24,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getVersion)**  
 The object that was cloned to.  
-## getVersion  
-constructor **getVersion**_()_  
-  
-Constructor
-
-**Returns constructor**  

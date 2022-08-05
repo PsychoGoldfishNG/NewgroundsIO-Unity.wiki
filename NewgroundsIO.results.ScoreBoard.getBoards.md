@@ -7,6 +7,12 @@
 An array of #ScoreBoard objects.  
 # Public Methods  
 
+## getBoards  
+constructor **getBoards**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   
@@ -36,9 +42,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.getBoards)**  
 The object that was cloned to.  
-## getBoards  
-constructor **getBoards**_()_  
-  
-Constructor
-
-**Returns constructor**  

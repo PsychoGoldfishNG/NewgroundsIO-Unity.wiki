@@ -8,6 +8,10 @@
 **Type:** _(int)_  
 # Public Methods  
 
+## saveSlot  
+constructor **saveSlot**_()_  
+  
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.CloudSave.saveSlot **clone**_([NewgroundsIO.components.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.saveSlot) **cloneTo** = null)_  
   
@@ -15,7 +19,3 @@ NewgroundsIO.components.CloudSave.saveSlot **clone**_([NewgroundsIO.components.C
 * **cloneTo** _([NewgroundsIO.components.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.saveSlot))_  
 
 **Returns [NewgroundsIO.components.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.saveSlot)**  
-## saveSlot  
-constructor **saveSlot**_()_  
-  
-**Returns constructor**  

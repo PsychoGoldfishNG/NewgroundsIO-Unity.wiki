@@ -7,6 +7,12 @@ Starts a new session for the application.
 **Type:** _(bool)_  
 # Public Methods  
 
+## startSession  
+constructor **startSession**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.startSession **clone**_([NewgroundsIO.components.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.startSession) **cloneTo** = null)_  
   
@@ -18,9 +24,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.startSession)**  
 The object that was cloned to.  
-## startSession  
-constructor **startSession**_()_  
-  
-Constructor
-
-**Returns constructor**  

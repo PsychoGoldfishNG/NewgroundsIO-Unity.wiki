@@ -23,18 +23,18 @@ A unix timestamp representing when this slot was last saved.
 The URL containing the actual save data for this slot, or null if this slot has no data.  
 # Public Methods  
 
-## GetDateTime  
-DateTime **GetDateTime**_()_  
-  
-Returns the datetime value as an actual DateTime
-
-**Returns DateTime**  
 ## SaveSlot  
 constructor **SaveSlot**_()_  
   
 Constructor
 
 **Returns constructor**  
+## GetDateTime  
+DateTime **GetDateTime**_()_  
+  
+Returns the datetime value as an actual DateTime
+
+**Returns DateTime**  
 ## clone  
 NewgroundsIO.objects.SaveSlot **clone**_([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) **cloneTo** = null)_  
   

@@ -26,6 +26,12 @@ A tag to filter results by.
 A user's ID or name. If 'social' is true, this user and their friends will be included. Otherwise, only scores for this user will be loaded. If this param is missing and there is a valid session id, that user will be used by default.  
 # Public Methods  
 
+## getScores  
+constructor **getScores**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.ScoreBoard.getScores **clone**_([NewgroundsIO.components.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getScores) **cloneTo** = null)_  
   
@@ -37,9 +43,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getScores)**  
 The object that was cloned to.  
-## getScores  
-constructor **getScores**_()_  
-  
-Constructor
-
-**Returns constructor**  

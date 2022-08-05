@@ -2,11 +2,11 @@
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 # Public Methods  
 
-## clone  
-NewgroundsIO.components.Loader.getURLs **clone**_()_  
-  
-**Returns [NewgroundsIO.components.Loader.getURLs](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.getURLs)**  
 ## getURLs  
 constructor **getURLs**_()_  
   
 **Returns constructor**  
+## clone  
+NewgroundsIO.components.Loader.getURLs **clone**_()_  
+  
+**Returns [NewgroundsIO.components.Loader.getURLs](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.getURLs)**  

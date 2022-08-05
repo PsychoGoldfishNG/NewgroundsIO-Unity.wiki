@@ -14,6 +14,12 @@ An optional tag that can be used to filter scores via ScoreBoard.getScores
 The int value of the score.  
 # Public Methods  
 
+## postScore  
+constructor **postScore**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.ScoreBoard.postScore **clone**_([NewgroundsIO.components.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.postScore) **cloneTo** = null)_  
   
@@ -25,9 +31,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.postScore)**  
 The object that was cloned to.  
-## postScore  
-constructor **postScore**_()_  
-  
-Constructor
-
-**Returns constructor**  

@@ -3,6 +3,12 @@
 Loads the user's current medal score.  
 # Public Methods  
 
+## getMedalScore  
+constructor **getMedalScore**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Medal.getMedalScore **clone**_([NewgroundsIO.components.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getMedalScore) **cloneTo** = null)_  
   
@@ -14,9 +20,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getMedalScore)**  
 The object that was cloned to.  
-## getMedalScore  
-constructor **getMedalScore**_()_  
-  
-Constructor
-
-**Returns constructor**  

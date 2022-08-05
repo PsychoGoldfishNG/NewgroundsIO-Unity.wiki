@@ -10,6 +10,12 @@ The server's date and time in ISO 8601 format.
 The current UNIX timestamp on the server.  
 # Public Methods  
 
+## getDatetime  
+constructor **getDatetime**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## GetDateTime  
 DateTime **GetDateTime**_()_  
   
@@ -27,9 +33,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime)**  
 The object that was cloned to.  
-## getDatetime  
-constructor **getDatetime**_()_  
-  
-Constructor
-
-**Returns constructor**  

@@ -10,6 +10,12 @@ The #Score that was posted to the board.
 The #ScoreBoard that was posted to.  
 # Public Methods  
 
+## postScore  
+constructor **postScore**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.ScoreBoard.postScore **clone**_([NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore) **cloneTo** = null)_  
   
@@ -21,9 +27,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore)**  
 The object that was cloned to.  
-## postScore  
-constructor **postScore**_()_  
-  
-Constructor
-
-**Returns constructor**  

@@ -22,6 +22,12 @@ Will return true if scores were loaded in social context ('social' set to true a
 The #User the score list is associated with (either as defined in the 'user' param, or extracted from the current session when 'social' is set to true)  
 # Public Methods  
 
+## getScores  
+constructor **getScores**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   
@@ -51,9 +57,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.getScores)**  
 The object that was cloned to.  
-## getScores  
-constructor **getScores**_()_  
-  
-Constructor
-
-**Returns constructor**  

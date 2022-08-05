@@ -6,6 +6,12 @@
 **Type:** _([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session))_  
 # Public Methods  
 
+## startSession  
+constructor **startSession**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.App.startSession **clone**_([NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession) **cloneTo** = null)_  
   
@@ -17,9 +23,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.startSession)**  
 The object that was cloned to.  
-## startSession  
-constructor **startSession**_()_  
-  
-Constructor
-
-**Returns constructor**  

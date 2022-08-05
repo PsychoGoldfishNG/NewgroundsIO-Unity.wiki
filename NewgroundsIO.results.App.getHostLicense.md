@@ -6,6 +6,12 @@
 **Type:** _(bool)_  
 # Public Methods  
 
+## getHostLicense  
+constructor **getHostLicense**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.App.getHostLicense **clone**_([NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense) **cloneTo** = null)_  
   
@@ -17,9 +23,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense)**  
 The object that was cloned to.  
-## getHostLicense  
-constructor **getHostLicense**_()_  
-  
-Constructor
-
-**Returns constructor**  

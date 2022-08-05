@@ -3,6 +3,12 @@
 Pings the Newgrounds.io server.  
 # Public Methods  
 
+## ping  
+constructor **ping**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Gateway.ping **clone**_([NewgroundsIO.components.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.ping) **cloneTo** = null)_  
   
@@ -14,9 +20,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.ping)**  
 The object that was cloned to.  
-## ping  
-constructor **ping**_()_  
-  
-Constructor
-
-**Returns constructor**  

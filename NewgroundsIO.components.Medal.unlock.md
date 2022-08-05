@@ -8,6 +8,12 @@ Unlocks a medal.
 The numeric ID of the medal to unlock.  
 # Public Methods  
 
+## unlock  
+constructor **unlock**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Medal.unlock **clone**_([NewgroundsIO.components.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.unlock) **cloneTo** = null)_  
   
@@ -19,9 +25,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.unlock)**  
 The object that was cloned to.  
-## unlock  
-constructor **unlock**_()_  
-  
-Constructor
-
-**Returns constructor**  

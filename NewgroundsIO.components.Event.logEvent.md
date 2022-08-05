@@ -7,6 +7,12 @@ Logs a custom event to your API stats.
 **Type:** _(string)_  
 # Public Methods  
 
+## logEvent  
+constructor **logEvent**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Event.logEvent **clone**_([NewgroundsIO.components.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent) **cloneTo** = null)_  
   
@@ -18,9 +24,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.Event.logEvent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Event.logEvent)**  
 The object that was cloned to.  
-## logEvent  
-constructor **logEvent**_()_  
-  
-Constructor
-
-**Returns constructor**  

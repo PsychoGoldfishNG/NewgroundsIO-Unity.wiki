@@ -6,6 +6,12 @@
 **Type:** _(string)_  
 # Public Methods  
 
+## loadMoreGames  
+constructor **loadMoreGames**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.Loader.loadMoreGames **clone**_([NewgroundsIO.results.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadMoreGames) **cloneTo** = null)_  
   
@@ -17,9 +23,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.Loader.loadMoreGames](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadMoreGames)**  
 The object that was cloned to.  
-## loadMoreGames  
-constructor **loadMoreGames**_()_  
-  
-Constructor
-
-**Returns constructor**  

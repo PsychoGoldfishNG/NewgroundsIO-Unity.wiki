@@ -26,6 +26,12 @@ If the user has not signed in, or granted access to your app, this will be null
 Returns true if the current state is a waiting state.  
 # Public Methods  
 
+## Session  
+constructor **Session**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## CancelLogin  
 void **CancelLogin**_(string **newStatus** = [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState))_  
   
@@ -46,21 +52,6 @@ void **OpenLoginPage**_()_
   
 Opens the Newgrounds Passport login page in a new browser tab
 
-## statusChanged { get { return  
-bool **statusChanged { get { return**_(this._lastStatus **!** = this.status)_  
-  
-This will return true if the status has changed since the last time Update() was called.
-
-**Parameters:**  
-* **!** _(this._lastStatus)_  
-
-**Returns bool**  
-## Session  
-constructor **Session**_()_  
-  
-Constructor
-
-**Returns constructor**  
 ## clone  
 NewgroundsIO.objects.Session **clone**_([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session) **cloneTo** = null)_  
   
@@ -72,6 +63,15 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)**  
 The object that was cloned to.  
+## statusChanged { get { return  
+bool **statusChanged { get { return**_(this._lastStatus **!** = this.status)_  
+  
+This will return true if the status has changed since the last time Update() was called.
+
+**Parameters:**  
+* **!** _(this._lastStatus)_  
+
+**Returns bool**  
 # Public Coroutines  
 
 ## LogOut  

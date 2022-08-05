@@ -3,6 +3,12 @@
 Checks a client-side host domain against domains defined in your "Game Protection" settings.  
 # Public Methods  
 
+## getHostLicense  
+constructor **getHostLicense**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.getHostLicense **clone**_([NewgroundsIO.components.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getHostLicense) **cloneTo** = null)_  
   
@@ -14,9 +20,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getHostLicense)**  
 The object that was cloned to.  
-## getHostLicense  
-constructor **getHostLicense**_()_  
-  
-Constructor
-
-**Returns constructor**  

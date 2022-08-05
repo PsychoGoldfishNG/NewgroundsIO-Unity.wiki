@@ -7,6 +7,12 @@
 Will always return a value of 'pong'  
 # Public Methods  
 
+## ping  
+constructor **ping**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.Gateway.ping **clone**_([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping) **cloneTo** = null)_  
   
@@ -18,9 +24,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping)**  
 The object that was cloned to.  
-## ping  
-constructor **ping**_()_  
-  
-Constructor
-
-**Returns constructor**  

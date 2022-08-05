@@ -11,6 +11,12 @@ Set this to false to skip logging this as a referral event.
 Set this to false to get a JSON response containing the URL instead of doing an actual redirect.  
 # Public Methods  
 
+## loadNewgrounds  
+constructor **loadNewgrounds**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Loader.loadNewgrounds **clone**_([NewgroundsIO.components.Loader.loadNewgrounds](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadNewgrounds) **cloneTo** = null)_  
   
@@ -22,9 +28,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.Loader.loadNewgrounds](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadNewgrounds)**  
 The object that was cloned to.  
-## loadNewgrounds  
-constructor **loadNewgrounds**_()_  
-  
-Constructor
-
-**Returns constructor**  

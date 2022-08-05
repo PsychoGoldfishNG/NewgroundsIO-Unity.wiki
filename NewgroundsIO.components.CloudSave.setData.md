@@ -11,6 +11,12 @@ The data you want to save.
 The slot number.  
 # Public Methods  
 
+## setData  
+constructor **setData**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.CloudSave.setData **clone**_([NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData) **cloneTo** = null)_  
   
@@ -22,9 +28,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.setData)**  
 The object that was cloned to.  
-## setData  
-constructor **setData**_()_  
-  
-Constructor
-
-**Returns constructor**  

@@ -7,6 +7,12 @@
 An array of medal objects.  
 # Public Methods  
 
+## getList  
+constructor **getList**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## AddToPropertyList  
 void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   
@@ -36,9 +42,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList)**  
 The object that was cloned to.  
-## getList  
-constructor **getList**_()_  
-  
-Constructor
-
-**Returns constructor**  

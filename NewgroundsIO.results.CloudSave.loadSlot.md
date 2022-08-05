@@ -7,6 +7,12 @@
 A #SaveSlot object.  
 # Public Methods  
 
+## loadSlot  
+constructor **loadSlot**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.CloudSave.loadSlot **clone**_([NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot) **cloneTo** = null)_  
   
@@ -18,9 +24,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot)**  
 The object that was cloned to.  
-## loadSlot  
-constructor **loadSlot**_()_  
-  
-Constructor
-
-**Returns constructor**  

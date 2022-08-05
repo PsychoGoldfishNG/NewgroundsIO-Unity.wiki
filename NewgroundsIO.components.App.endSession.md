@@ -3,6 +3,12 @@
 Ends the current session, if any.  
 # Public Methods  
 
+## endSession  
+constructor **endSession**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.App.endSession **clone**_([NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession) **cloneTo** = null)_  
   
@@ -14,9 +20,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession)**  
 The object that was cloned to.  
-## endSession  
-constructor **endSession**_()_  
-  
-Constructor
-
-**Returns constructor**  

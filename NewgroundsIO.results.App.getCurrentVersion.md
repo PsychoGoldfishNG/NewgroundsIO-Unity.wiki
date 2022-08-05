@@ -10,6 +10,12 @@ Notes whether the client-side app is using a lower version number.
 The version number of the app as defined in your "Version Control" settings.  
 # Public Methods  
 
+## getCurrentVersion  
+constructor **getCurrentVersion**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.results.App.getCurrentVersion **clone**_([NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion) **cloneTo** = null)_  
   
@@ -21,9 +27,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion)**  
 The object that was cloned to.  
-## getCurrentVersion  
-constructor **getCurrentVersion**_()_  
-  
-Constructor
-
-**Returns constructor**  

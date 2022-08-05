@@ -3,6 +3,12 @@
 Loads the current date and time from the Newgrounds.io server.  
 # Public Methods  
 
+## getDatetime  
+constructor **getDatetime**_()_  
+  
+Constructor
+
+**Returns constructor**  
 ## clone  
 NewgroundsIO.components.Gateway.getDatetime **clone**_([NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime) **cloneTo** = null)_  
   
@@ -14,9 +20,3 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime)**  
 The object that was cloned to.  
-## getDatetime  
-constructor **getDatetime**_()_  
-  
-Constructor
-
-**Returns constructor**  
