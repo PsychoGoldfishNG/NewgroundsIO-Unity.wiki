@@ -1,5 +1,5 @@
 **File:** _[Core.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/Core.cs)_  
-**Extends:** _[BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/BaseObject)_  
+**Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 This object is a wrapper for serializing components using their string name, and property objects.  
 # Public Properties  
 
