@@ -400,4 +400,126 @@ public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<Newground
 }
 ```
 
-# 
+# Advanced Use
+
+Some components have deeper functionality than the NGIO class alone can handle.  If you are familiar with how [Newgrounds.io components](https://www.newgrounds.io/help/components/) work, you can build them yourself, and execute them using the NGIO.core object.
+
+For example, the ScoreBoard.getScores component can actually get any number of scores (within reason), and can skip any number of scores as well.  If you wanted to show 20 scores at a time, and add a button to load more scores, you could do something like:
+
+```c#
+// In your game code...
+
+	// load the scores
+	StartCoroutine(LoadScoresCustom(boardID, period, tag, social, page, resultsPerPage, OnScoresLoaded));
+
+// ...
+
+// custom coroutine
+public IEnumerator LoadScoresCustom(
+    int boardID,
+    string period,
+    string tag,
+    bool social,
+    int page,
+    int resultsPerPage
+) {
+    // build the component
+    var component = new NewgroundsIO.components.ScoreBoard.getScores();
+    component.id = boardID;
+    component.period = period;
+    component.tag = tag;
+    component.social = social;
+    component.skip = (page-1) * resultsPerPage;
+    component.limit = resultsPerPage;
+
+    // execute the component
+    yield return NGIO.core.ExecuteComponent(component);
+
+    // The NGIO class stores the last result set, so we can use it now.
+    callback(NGIO.lastGetScoresResult.board, NGIO.lastGetScoresResult.scores, period, tag, social);
+}
+
+// handler function
+public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<NewgroundsIO.objects.Score> scores, period, tag, social)
+{
+    // if you want to show a rank number in your scoreboard UI
+    short rank = 1;
+
+    // to read through the scores:
+    scores.ForEach(score => {
+
+        /**
+         * You can now fill in a scoreboard UI object!
+         *
+         * To get the player's name: 
+         *   score.user.name
+         *
+         * To get the scorebard's name and id: 
+         *   board.name
+         *   board.id
+         *
+         * To get their score:
+         *   score.value (raw int value)
+         *   score.formatted_value (formatted string)
+         */
+
+        // increment the rank number
+        rank++;
+    });
+}
+```
+
+As well as building custom components, you can also access the raw response objects if you don't want to use the helper variables in the NGIO class.
+
+Here's what unlocking a medal looks like:
+
+```c#
+// In your game code...
+
+    // build the component
+    var component = new NewgroundsIO.components.Medal.unlock();
+    component.id = medal_id;
+
+    // execute it and call OnMedalUlocked when finished
+    StartCoroutine(NGIO.core.ExecuteComponent(component, OnMedalUnlocked));
+
+// ...
+
+// handler function
+public void OnMedalUnlocked(NewgroundsIO.Response response) {
+
+    // response is the entire server response.  
+    // You can get better information here if you need advanced debugging
+
+    // We were able to communicate with the server
+    if (response.success) {
+
+        // This is the actual component result, so we have to cast it to the correct model
+        var result = response.result as NewgroundsIO.results.Medal.unlock;
+
+        // The medal unlocked!
+        if (result.success) {
+
+            /**
+             * You can access the medal details via:
+             *     restult.medal.id
+             *     restult.medal.name
+             *     restult.medal.value
+             *     etc...
+             */
+
+        // The component failed (maybe the medal was already unlocked?)
+        } else {
+
+            // output the error
+            Debug.LogError(result.error.message+" code="+result.error.code);
+        }
+
+    // something failed on the server
+    } else {
+
+        // output the error
+        Debug.LogError(response.error.message+" code="+response.error.code);
+    }
+}
+```
