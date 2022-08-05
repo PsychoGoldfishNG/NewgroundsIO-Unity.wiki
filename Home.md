@@ -69,6 +69,7 @@ public void OnConnectionStatusChanged(string status) {
          * without actually logging in.
          *
          * Your cancel button should call NGIO.CancelLogin();
+         */
 
     // Here is where we check the actual status of the session.
     } else {
