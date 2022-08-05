@@ -255,7 +255,14 @@ The App ID from your Newgrounds Project's "API Tools" page.
 The AES-128 encryption key from your Newgrounds Project's "API Tools" page.  
 
 * **options** _(Dictionary<string, object>)_\
-A dictionary of option names and values. Options are:* "debugMode"      - Set to true to run in debug mode.* "version"       - A string in "X.X.X" format indicating the current version of this game.* "checkHostLicense"   - Set to true to check if the site hosting your game has been blocked.* "preloadMedals"    - Set to true to preload medals (will show if the player has any unlocked, and get their current medal score).* "preloadeScoreBoards" - Set to true to preload Score Board information.* "preloadeSaveSlots"  - Set to true to preload Save Slot information.* "autoLogNewView"    - Set to true to automatcally log a new view to your stats.  
+A dictionary of option names and values. Options are:
+  * "debugMode"      - Set to true to run in debug mode.
+  * "version"       - A string in "X.X.X" format indicating the current version of this game.
+  * "checkHostLicense"   - Set to true to check if the site hosting your game has been blocked.
+  * "preloadMedals"    - Set to true to preload medals (will show if the player has any unlocked, and get their current medal score).
+  * "preloadeScoreBoards" - Set to true to preload Score Board information.
+  * "preloadeSaveSlots"  - Set to true to preload Save Slot information.
+  * "autoLogNewView"    - Set to true to automatcally log a new view to your stats.  
 
 ## KeepSessionAlive  
 **KeepSessionAlive**_()_  
