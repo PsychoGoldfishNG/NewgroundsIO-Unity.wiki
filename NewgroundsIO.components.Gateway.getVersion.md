@@ -1,4 +1,4 @@
-**File:** _[components\Gateway\getVersion.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Gateway\getVersion.cs)_  
+**File:** _[components/Gateway/getVersion.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components/Gateway/getVersion.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Returns the current version of the Newgrounds.io gateway.  
 # Public Methods  

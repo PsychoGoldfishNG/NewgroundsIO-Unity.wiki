@@ -1,4 +1,4 @@
-**File:** _[components\Medal\getList.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Medal\getList.cs)_  
+**File:** _[components/Medal/getList.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components/Medal/getList.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads a list of #Medal objects.  
 # Public Methods  

@@ -1,4 +1,4 @@
-**File:** _[objects\Session.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects\Session.cs)_  
+**File:** _[objects/Session.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects/Session.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about the current user session.  
 # Public Properties  
@@ -46,6 +46,15 @@ void **OpenLoginPage**_()_
   
 Opens the Newgrounds Passport login page in a new browser tab
 
+## statusChanged { get { return  
+bool **statusChanged { get { return**_(this._lastStatus **!** = this.status)_  
+  
+This will return true if the status has changed since the last time Update() was called.
+
+**Parameters:**  
+* **!** _(this._lastStatus)_  
+
+**Returns bool**  
 ## Session  
 constructor **Session**_()_  
   
@@ -63,15 +72,6 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)**  
 The object that was cloned to.  
-## statusChanged { get { return  
-bool **statusChanged { get { return**_(this._lastStatus **!** = this.status)_  
-  
-This will return true if the status has changed since the last time Update() was called.
-
-**Parameters:**  
-* **!** _(this._lastStatus)_  
-
-**Returns bool**  
 # Public Coroutines  
 
 ## LogOut  

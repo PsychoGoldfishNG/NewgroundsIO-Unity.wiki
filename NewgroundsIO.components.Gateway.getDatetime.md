@@ -1,4 +1,4 @@
-**File:** _[components\Gateway\getDatetime.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Gateway\getDatetime.cs)_  
+**File:** _[components/Gateway/getDatetime.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components/Gateway/getDatetime.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads the current date and time from the Newgrounds.io server.  
 # Public Methods  
