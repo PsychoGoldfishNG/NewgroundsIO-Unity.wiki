@@ -196,16 +196,16 @@ To save your data:
     // Note: the 2nd parameter has to be a string. Try using Unity's JSON Serialization!
     StartCoroutine(NGIO.SetSaveSlotData(slot_number, serialized_data_string, OnSaveDataComplete));
 
-    public void OnSaveDataComplete(NewgroundsIO.objects.SaveSlot slot)
-    {
-        /**
-         * Your data is now saved!
-         * If you need to recall what slot number you used, try:
-         *   slot.id
-         */
-    }
-
 // ...
+
+public void OnSaveDataComplete(NewgroundsIO.objects.SaveSlot slot)
+{
+    /**
+     * Your data is now saved!
+     * If you need to recall what slot number you used, try:
+     *   slot.id
+     */
+}
 ```
 
 If you want to warn the user about overwriting existing data, do something like:
