@@ -41,7 +41,7 @@ void Update()
 
 public void OnConnectionStatusChanged(string status) {
 
-   // You blocked the website hosting this game!
+    // You blocked the website hosting this game!
     if (!NGIO.legalHost) {
 
         /**
@@ -132,5 +132,45 @@ public void OnConnectionStatusChanged(string status) {
                 break;
         }
     }
+}
+```  
+
+**Note:** If the user isn't logged in, and you want to skip any API calls during gameplay, you can simply check if **NGIO.hasUser** is true or false.  
+
+# Using Medals
+
+To unlock a medal:  
+
+```c#
+// in your game code ...
+StartCoroutine(NGIO.UnlockMedal(your_medal_id, OnMedalUnlocked));
+
+// handler function
+public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
+{
+    /**
+     * Show a medal popup.  You can figure out the ID of the medal that was unlocked via:
+     *   medal.id
+     */
+}
+```
+
+To only unlock a medal if it's not already unlocked:  
+
+```c#
+// in your game code...
+var medal = NGIO.GetMedal(your_medal_id);
+
+if (!medal.unlocked) {
+  StartCoroutine(medal.Unlock(OnMedalUnlocked));
+}
+
+// handler function
+public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
+{
+    /**
+     * Show a medal popup.  You can figure out the ID of the medal that was unlocked via:
+     *   medal.id
+     */
 }
 ```
