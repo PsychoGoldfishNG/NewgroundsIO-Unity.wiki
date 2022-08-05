@@ -282,8 +282,12 @@ To unlock a medal:
 public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
 {
     /**
-     * Show a medal popup.  You can figure out the ID of the medal that was unlocked via:
+     * Show a medal popup.  You can get medal information like so:
      *   medal.id
+     *   medal.name
+     *   medal.description
+     *   medal.value
+     *   medal.icon  (note, these are usually .webp files, and may not work in Unity)
      */
 }
 ```
@@ -308,8 +312,12 @@ To only unlock a medal if it's not already unlocked:
 public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
 {
     /**
-     * Show a medal popup.  You can figure out the ID of the medal that was unlocked via:
+     * Show a medal popup.  You can get medal information like so:
      *   medal.id
+     *   medal.name
+     *   medal.description
+     *   medal.value
+     *   medal.icon  (note, these are usually .webp files, and may not work in Unity)
      */
 }
 ```
@@ -374,8 +382,13 @@ public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<Newground
          * To get the player's name: 
          *   score.user.name
          *
+         * To get the scorebard's name and id: 
+         *   board.name
+         *   board.id
+         *
          * To get their score:
-         *   score.value -or- score.formatted_value
+         *   score.value (raw int value)
+         *   score.formatted_value (formatted string)
          */
 
         // increment the rank number
