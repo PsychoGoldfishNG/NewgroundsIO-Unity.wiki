@@ -1,4 +1,4 @@
-**File:** _[\objects\Request.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\objects\Request.cs)_  
+**File:** _[objects\Request.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects\Request.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 A top-level wrapper containing any information needed to authenticate the application/user and any component calls being made.  
 # Public Properties  

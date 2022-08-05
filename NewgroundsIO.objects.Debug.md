@@ -1,4 +1,4 @@
-**File:** _[\objects\Debug.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\objects\Debug.cs)_  
+**File:** _[objects\Debug.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects\Debug.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains extra debugging information.  
 # Public Properties  

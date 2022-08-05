@@ -1,4 +1,4 @@
-**File:** _[\Core.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\Core.cs)_  
+**File:** _[Core.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/Core.cs)_  
 A base for every object, component and response.  
 # Public Static Methods  
 

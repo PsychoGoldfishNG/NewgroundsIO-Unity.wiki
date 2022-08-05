@@ -1,4 +1,4 @@
-**File:** _[\components\Medal\getMedalScore.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\components\Medal\getMedalScore.cs)_  
+**File:** _[components\Medal\getMedalScore.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\Medal\getMedalScore.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads the user's current medal score.  
 # Public Methods  

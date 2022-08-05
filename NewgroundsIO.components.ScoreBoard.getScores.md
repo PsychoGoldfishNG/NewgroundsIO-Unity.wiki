@@ -1,4 +1,4 @@
-**File:** _[\components\ScoreBoard\getScores.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/\components\ScoreBoard\getScores.cs)_  
+**File:** _[components\ScoreBoard\getScores.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components\ScoreBoard\getScores.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads a list of #Score objects from a scoreboard. Use 'skip' and 'limit' for getting different pages.  
 # Public Properties  
