@@ -151,6 +151,39 @@ Sessions will expire if too much time passes without calling the API.  To avoid 
  */
 StartCoroutine(NGIO.KeepSessionAlive());
 ```
+# Events and Referrals
+
+If you set up any events and/or referrals in your project, use them like so:
+
+```c#
+// In your game code...
+
+    // Open Newgrounds.
+    NGIO.LoadNewgrounds();
+
+    // Open the game portal on Newgrounds.
+    NGIO.LoadMoreGames();
+
+    // Load your "Author URL" page.
+    NGIO.LoadAuthorUrl();
+
+    // Load a custom referral.
+    NGIO.LoadReferral(referral_name);
+
+    // Log a custom event.
+    StartCoroutine(NGIO.LogEvent(event_name, OnEventLogged));
+
+// ...
+
+// handler function
+public void OnEventLogged(string event_name)
+{
+    // The event was logged!
+}
+```
+**Note:** If you don't need to verify that an event was successfully logged, you can leave OnEventLogged out of the LogEvent parameters.
+
+**Also Note**: New views are automatically logged if you set autoLogNewView to true in your init options.
 
 # Using Cloud Saves
 
