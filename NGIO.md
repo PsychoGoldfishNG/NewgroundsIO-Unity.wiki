@@ -158,7 +158,7 @@ Contains user information if the user is logged in. Otherwise null.
 # Public Static Methods  
 
 ## CancelLogin  
-**CancelLogin**_()_  
+**CancelLogin**_( ****)_  
   
 If the user opened the NG login page, you can call this to cancel the login attempt.
 
@@ -196,7 +196,7 @@ Gets a preloaded ScoreBoard object.
 Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
 
 ## GetTotalSaveSlots  
-**GetTotalSaveSlots**_()_  
+**GetTotalSaveSlots**_( ****)_  
   
 Gets the number of non-empty save slots.
 
@@ -206,25 +206,25 @@ Gets the number of non-empty save slots.
 Initializes the NGIO wrapper. You must call this BEFORE using any other methods!
 
 ## KeepSessionAlive  
-**KeepSessionAlive**_()_  
+**KeepSessionAlive**_( ****)_  
   
 ## LoadAuthorUrl  
-**LoadAuthorUrl**_()_  
+**LoadAuthorUrl**_( ****)_  
   
 Loads "Your Website URL", as defined on your App Settings page, in a new browser tab.
 
 ## LoadMoreGames  
-**LoadMoreGames**_()_  
+**LoadMoreGames**_( ****)_  
   
 Loads the Games page on Newgrounds in a new browser tab.
 
 ## LoadNewgrounds  
-**LoadNewgrounds**_()_  
+**LoadNewgrounds**_( ****)_  
   
 Loads the Newgrounds frontpage in a new browser tab.
 
 ## LoadOfficialUrl  
-**LoadOfficialUrl**_()_  
+**LoadOfficialUrl**_( ****)_  
   
 Loads our "Official Version URL", as defined on your App Settings page, in a new browser tab.
 
@@ -237,12 +237,12 @@ Loads our "Official Version URL", as defined on your App Settings page, in a new
 Logs a custom event and returns the eventName to an optional callback function when complete.
 
 ## LogOut  
-**LogOut**_()_  
+**LogOut**_( ****)_  
   
 Logs the current use out of the game (locally and on the server) and resets the connection status.
 
 ## OpenLoginPage  
-**OpenLoginPage**_()_  
+**OpenLoginPage**_( ****)_  
   
 Opens the Newgrounds login page in a new browser tab.
 
@@ -257,7 +257,7 @@ Posts a score and returns the score and scoreboard to an optional callback funct
 Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
 
 ## SkipLogin  
-**SkipLogin**_()_  
+**SkipLogin**_( ****)_  
   
 Call this if you want to skip logging the user in.
 
