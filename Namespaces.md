@@ -18,3 +18,4 @@
     * [Loader](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/Loader)
     * [Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/Medal)
     * [ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/ScoreBoard)
+* [_global_](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/_global_)

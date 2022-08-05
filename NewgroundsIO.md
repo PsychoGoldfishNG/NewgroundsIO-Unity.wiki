@@ -16,6 +16,5 @@ _*ServerResponseDelegate*([NewgroundsIO.objects.Response](/PsychoGoldfishNG/Newg
 * **[BaseResult](NewgroundsIO.BaseResult)**
 * **[ExecuteWrapper](NewgroundsIO.ExecuteWrapper)**
 * **[SessionState](NewgroundsIO.SessionState)**
-* **[NGIO](NewgroundsIO.NGIO)**
 * **[ObjectIndex](NewgroundsIO.ObjectIndex)**
 
