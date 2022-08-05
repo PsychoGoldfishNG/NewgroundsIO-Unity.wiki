@@ -148,7 +148,7 @@ To save your data:
 // In your game code...
 
     // Note: the 2nd parameter has to be a string. Try using Unity's JSON Serialization!
-    StartCoroutine(NGIO.SetSaveSlotData(slot_number, your_serialized_data_string, OnSaveDataComplete));
+    StartCoroutine(NGIO.SetSaveSlotData(slot_number, serialized_data_string, OnSaveDataComplete));
 
     public void OnSaveDataComplete(NewgroundsIO.objects.SaveSlot slot)
     {
@@ -158,6 +158,7 @@ To save your data:
          *   slot.id
          */
     }
+
 // ...
 ```
 
@@ -227,7 +228,7 @@ To unlock a medal:
 // in your game code ...
 
     // unlock the medal
-    StartCoroutine(NGIO.UnlockMedal(your_medal_id, OnMedalUnlocked));
+    StartCoroutine(NGIO.UnlockMedal(medal_id, OnMedalUnlocked));
 
 // ...
 
@@ -241,13 +242,16 @@ public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
 }
 ```
 
+**Note:** if you don't need to verify that the medal was unlocked on the server, you can 
+skip adding OnMedalUnlocked to the unlock parameters in both methods.
+
 To only unlock a medal if it's not already unlocked:  
 
 ```c#
 // in your game code...
 
     // Get a preloaded medal instance
-    NewgroundsIO.objects.Medal medal = NGIO.GetMedal(your_medal_id);
+    NewgroundsIO.objects.Medal medal = NGIO.GetMedal(medal_id);
 
     // check if it's unlocked
     if (!medal.unlocked) {
@@ -266,3 +270,74 @@ public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
      */
 }
 ```
+
+Want to show the user's overall medal score? Use **NGIO.medalScore**
+
+# Using Scoreboards
+
+To post a score:
+
+```c#
+// In your game code ...
+
+    /**
+     * Post the score
+     * 
+     * Note: In most cases you don't need a tag.  Just use null
+     */
+    StartCoroutine(NGIO.PostScore(scoreboard_id, score_value, tag, OnScorePosted));
+
+// ...
+
+// handler function
+public void OnScorePosted(NewgroundsIO.objects.ScoreBoard board, NewgroundsIO.objects.Score score)
+{
+    /**
+     * The score is now saved on the server!
+     *
+     * If you need to refer to the board id use:
+     *  board.id
+     *
+     * If you need to refer to the score value, use:
+     *   score.value
+     */
+}
+```
+
+**Note:** if you don't need to verify that the score was posted
+skip adding OnScorePosted to the PostScore parameters.
+
+To load a list of scores:
+
+```c#
+// In your game code ...
+
+    StartCoroutine(NGIO.GetScores(board_id, period, tag, social, OnScoresLoaded));
+
+// ...
+
+// handler function
+public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<NewgroundsIO.objects.Score> scores, period, tag, social)
+{
+    // if you want to show a rank number in your scoreboard UI
+    short rank = 1;
+
+    // to read through the scores:
+    scores.ForEach(score => {
+
+        /**
+         * You can now fill in a scoreboard UI object!
+         *
+         * To get the player's name: 
+         *   score.user.name
+         *
+         * To get their score:
+         *   score.value -or- score.formatted_value
+
+        // increment the rank number
+        rank++;
+    });
+}
+```
+
+# 
