@@ -54,6 +54,7 @@ public void OnConnectionStatusChanged(string status)
          return;
     }
 
+    // This copy of the game is out of date
     if (NGIO.isDeprecated) {
 
         /**
