@@ -296,11 +296,8 @@ To only unlock a medal if it's not already unlocked:
 ```c#
 // in your game code...
 
-    // Get a preloaded medal instance
-    NewgroundsIO.objects.Medal medal = NGIO.GetMedal(medal_id);
-
     // check if it's unlocked
-    if (!medal.unlocked) {
+    if (!NGIO.GetMedal(medal_id).unlocked) {
         // unlock it!
         StartCoroutine(medal.Unlock(OnMedalUnlocked));
     }
