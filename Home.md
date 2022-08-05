@@ -4,10 +4,13 @@ The simplest way to use this library is through the static **[NGIO](/PsychoGoldf
 
 You will need to initialize the **NGIO** class before making any calls to the server.
 ```c#
-// Set up the options for NGIO
+// Set up the options for NGIO.
 var options = new Dictionary<string,object>() 
 {
+    // This should match the version number in your Newgrounds App Settings page
     { "version",            "1.0.0" },
+
+    // If you aren't using any of these features, set them to false, or delete the line
     { "checkHostLicense",   true },
     { "autoLogNewView",     true },
     { "preloadMedals",      true },
@@ -137,13 +140,96 @@ public void OnConnectionStatusChanged(string status) {
 
 **Note:** If the user isn't logged in, and you want to skip any API calls during gameplay, you can simply check if **NGIO.hasUser** is true or false.  
 
+# Using Cloud Saves
+
+To save your data:
+
+```c#
+// In your game code...
+
+    // Note: the 2nd parameter has to be a string. Try using Unity's JSON Serialization!
+    StartCoroutine(NGIO.SetSaveSlotData(slot_number, your_serialized_data_string, OnSaveDataComplete));
+
+    public void OnSaveDataComplete(NewgroundsIO.objects.SaveSlot slot)
+    {
+        /**
+         * Your data is now saved!
+         * If you need to recall what slot number you used, try:
+         *   slot.id
+         */
+    }
+// ...
+```
+
+If you want to warn the user about overwriting existing data, do something like:
+
+```c#
+if (!NGIO.GetSaveSlot(slot_number).hasData) {
+    /**
+     * Warn the player they will lose existing save data!
+     */
+}
+```
+
+To load your saved data:
+
+```c#
+// In your game code...
+
+    StartCoroutine(NGIO.GetSaveSlotData(slot_number, OnSaveDataLoaded));
+
+// ...
+
+// handler function
+public void OnSaveDataLoaded(string data) 
+{
+    /**
+     * Do whatever it is you need to do with the loaded data.
+     */
+}
+```
+
+To only load saved data if it exists:
+
+```c#
+// In your game code...
+
+    // get the preloaded slot instance
+    NewgroundsIO.objects.SaveSlot slot = NGIO.GetSaveSlot(slot_number);
+
+    // see if it has ant saved data
+    if (slot.hasData) {
+        /**
+         * It sure does! You can even see when it was last updated via:
+         *   slot.GetDateTime();
+         */
+
+        // load the data
+        StartCoroutine(slot.getData(OnSaveDataLoaded));
+    }
+
+// ...
+
+// handler function
+public void OnSaveDataLoaded(string data) 
+{
+    /**
+     * Do whatever it is you need to do with the loaded data.
+     */
+}
+```
+
 # Using Medals
 
 To unlock a medal:  
 
 ```c#
 // in your game code ...
-StartCoroutine(NGIO.UnlockMedal(your_medal_id, OnMedalUnlocked));
+
+    // unlock the medal
+    StartCoroutine(NGIO.UnlockMedal(your_medal_id, OnMedalUnlocked));
+
+// ...
 
 // handler function
 public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
@@ -159,11 +245,17 @@ To only unlock a medal if it's not already unlocked:
 
 ```c#
 // in your game code...
-var medal = NGIO.GetMedal(your_medal_id);
 
-if (!medal.unlocked) {
-  StartCoroutine(medal.Unlock(OnMedalUnlocked));
-}
+    // Get a preloaded medal instance
+    NewgroundsIO.objects.Medal medal = NGIO.GetMedal(your_medal_id);
+
+    // check if it's unlocked
+    if (!medal.unlocked) {
+        // unlock it!
+        StartCoroutine(medal.Unlock(OnMedalUnlocked));
+    }
+
+// ...
 
 // handler function
 public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
