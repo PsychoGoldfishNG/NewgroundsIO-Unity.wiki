@@ -217,7 +217,7 @@ Gets a preloaded ScoreBoard object.
 The ID of the score board  
 
 ## GetScores  
-**GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<NewgroundsIO.objects.ScoreBoard, List<NewgroundsIO.objects.Score>, string, string, bool> **callback**)_  
+**GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool> **callback**)_  
   
 Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
 
@@ -234,7 +234,7 @@ An optional tag to filter results by (use null for no tag).
 * **social** _(bool)_\
 Set to true to only get scores from the user's friends.  
 
-* **callback** _(Action<NewgroundsIO.objects.ScoreBoard, List<NewgroundsIO.objects.Score>, string, string, bool>)_\
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), List<[NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>, string, string, bool>)_\
 A function to run when the scores have been loaded.  
 
 ## GetTotalSaveSlots  
@@ -309,7 +309,7 @@ Logs the current use out of the game (locally and on the server) and resets the 
 Opens the Newgrounds login page in a new browser tab.
 
 ## PostScore  
-**PostScore**_(int **boardID**, int **value**, string **tag**, Action<NewgroundsIO.objects.ScoreBoard, NewgroundsIO.objects.Score> **callback**)_  
+**PostScore**_(int **boardID**, int **value**, string **tag**, Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)> **callback**)_  
   
 Posts a score and returns the score and scoreboard to an optional callback function when complete.
 
@@ -323,11 +323,11 @@ The integer value of your score.
 * **tag** _(string)_\
 An optional tag to attach to the score (use null for no tag).  
 
-* **callback** _(Action<NewgroundsIO.objects.ScoreBoard, NewgroundsIO.objects.Score>)_\
+* **callback** _(Action<[NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard), [NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)>)_\
 A function to run when the score has posted.  
 
 ## SetSaveSlotData  
-**SetSaveSlotData**_(int **slotID**, string **data**, Action<NewgroundsIO.objects.SaveSlot> **callback**)_  
+**SetSaveSlotData**_(int **slotID**, string **data**, Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)> **callback**)_  
   
 Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
 
@@ -337,7 +337,7 @@ The slot number to save to.
 
 * **data** _(string)_  
 
-* **callback** _(Action<NewgroundsIO.objects.SaveSlot>)_\
+* **callback** _(Action<[NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot)>)_\
 A function to run when the file finished saving.  
 
 ## SkipLogin  
@@ -346,7 +346,7 @@ A function to run when the file finished saving.
 Call this if you want to skip logging the user in.
 
 ## UnlockMedal  
-**UnlockMedal**_(int **medalID**, Action<NewgroundsIO.objects.Medal> **callback**)_  
+**UnlockMedal**_(int **medalID**, Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)> **callback**)_  
   
 Attempts to unlock a medal and returns the medal to an optional callback function when complete.
 
@@ -354,6 +354,6 @@ Attempts to unlock a medal and returns the medal to an optional callback functio
 * **medalID** _(int)_\
 The id of the medal you are unlocking.  
 
-* **callback** _(Action<NewgroundsIO.objects.Medal>)_\
+* **callback** _(Action<[NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)>)_\
 A function to run when the medal has unlocked.  
 
