@@ -1,4 +1,7 @@
-# Classes
+# Delegates  
+
+# Classes  
+
 * **[loadAuthorUrl](NewgroundsIO.results.Loader.loadAuthorUrl)**
 * **[loadMoreGames](NewgroundsIO.results.Loader.loadMoreGames)**
 * **[loadNewgrounds](NewgroundsIO.results.Loader.loadNewgrounds)**

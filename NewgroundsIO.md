@@ -1,9 +1,15 @@
-# Namespaces
+# Namespaces  
+
 * [components](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components)
 * [objects](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects)
 * [results](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results)
 
-# Classes
+# Delegates  
+
+## ServerResponseDelegate  
+_*ServerResponseDelegate*([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) *response*)  
+# Classes  
+
 * **[Core](NewgroundsIO.Core)**
 * **[BaseObject](NewgroundsIO.BaseObject)**
 * **[BaseComponent](NewgroundsIO.BaseComponent)**

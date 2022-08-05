@@ -1,4 +1,7 @@
-# Classes
+# Delegates  
+
+# Classes  
+
 * **[Debug](NewgroundsIO.objects.Debug)**
 * **[Error](NewgroundsIO.objects.Error)**
 * **[Medal](NewgroundsIO.objects.Medal)**

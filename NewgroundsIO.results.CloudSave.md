@@ -1,4 +1,7 @@
-# Classes
+# Delegates  
+
+# Classes  
+
 * **[clearSlot](NewgroundsIO.results.CloudSave.clearSlot)**
 * **[loadSlot](NewgroundsIO.results.CloudSave.loadSlot)**
 * **[loadSlots](NewgroundsIO.results.CloudSave.loadSlots)**

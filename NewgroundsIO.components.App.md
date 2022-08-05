@@ -1,4 +1,7 @@
-# Classes
+# Delegates  
+
+# Classes  
+
 * **[checkSession](NewgroundsIO.components.App.checkSession)**
 * **[endSession](NewgroundsIO.components.App.endSession)**
 * **[getCurrentVersion](NewgroundsIO.components.App.getCurrentVersion)**

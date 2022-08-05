@@ -155,3 +155,6 @@ Will be null unless there was an error in our session.
 ## **user**  
 **Type:** _([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User))_  
 Contains user information if the user is logged in. Otherwise null.  
+# Public Static Methods  
+
+undefined
