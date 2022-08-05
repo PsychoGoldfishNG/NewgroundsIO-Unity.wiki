@@ -12,7 +12,7 @@ The name of the scoreboard.
 # Public Methods  
 
 ## GetScores  
-**GetScores**_(string **period**, string **tag**, bool **social**, int **skip**, int **limit**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **GetScores**_(string **period**, string **tag**, bool **social**, int **skip**, int **limit**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
 Gets a list of scores from his board.
 
@@ -36,7 +36,7 @@ The total number of scores to load.
 A function to call once the scores have loaded.  
 
 ## PostScore  
-**PostScore**_(int **value**, string **tag**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **PostScore**_(int **value**, string **tag**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
 Posts a score to this board.
 
@@ -51,12 +51,12 @@ An optional tag to filter on. Use null to skip filtering.
 A function to call once the score has posted.  
 
 ## ScoreBoard  
-**ScoreBoard**_()_  
+constructor **ScoreBoard**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard) **cloneTo**)_  
+NewgroundsIO.objects.ScoreBoard **clone**_([NewgroundsIO.objects.ScoreBoard](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.ScoreBoard) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

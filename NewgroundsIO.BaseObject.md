@@ -3,7 +3,7 @@ A base for every object, component and response.
 # Public Static Methods  
 
 ## GetPropValue  
-**GetPropValue**_(object **obj**, string **prop**)_  
+object **GetPropValue**_(object **obj**, string **prop**)_  
   
 Extracts the value of a property from an object by name.
 
@@ -22,7 +22,7 @@ Used to tell serialization that this is an object model.
 # Public Methods  
 
 ## AddToPropertyList  
-**AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
+void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   
 Some objects have list-based properties. Override this to handle those as needed.
 
@@ -34,7 +34,7 @@ The name of the property.
 The object to be added to a list.  
 
 ## FromJSON  
-**FromJSON**_(object **json**)_  
+void **FromJSON**_(object **json**)_  
   
 Processes deserialized JSON object to fill this object's properties
 
@@ -42,12 +42,12 @@ Processes deserialized JSON object to fill this object's properties
 * **json** _(object)_  
 
 ## IsValid  
-**IsValid**_()_  
+bool **IsValid**_()_  
   
 Returns true if all required properties are set.
 
 ## SetCore  
-**SetCore**_(Core **ngio**)_  
+void **SetCore**_(Core **ngio**)_  
   
 Recursively links a core instance.
 
@@ -56,7 +56,7 @@ Recursively links a core instance.
 The core instance to link to this object.  
 
 ## SetCoreOnLists  
-**SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
+void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
 Override this to handle linking the core to objects contained in lists or dictionaries
 
@@ -64,7 +64,7 @@ Override this to handle linking the core to objects contained in lists or dictio
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
 ## SetPropertyCustom  
-**SetPropertyCustom**_(string **propName**, JObject **jsonObj**)_  
+bool **SetPropertyCustom**_(string **propName**, JObject **jsonObj**)_  
   
 Some object properties need custom processing. Override this to handle those as needed.
 
@@ -76,7 +76,7 @@ The name of the property.
 A JObject waiting to be deserialized.  
 
 ## ToJSON  
-**ToJSON**_()_  
+string **ToJSON**_()_  
   
 Serializes this object to a JSON string
 

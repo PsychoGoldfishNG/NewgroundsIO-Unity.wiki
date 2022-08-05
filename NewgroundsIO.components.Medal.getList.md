@@ -4,7 +4,7 @@ Loads a list of #Medal objects.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getList) **cloneTo**)_  
+NewgroundsIO.components.Medal.getList **clone**_([NewgroundsIO.components.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getList) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -13,7 +13,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getList  
-**getList**_()_  
+constructor **getList**_()_  
   
 Constructor
 

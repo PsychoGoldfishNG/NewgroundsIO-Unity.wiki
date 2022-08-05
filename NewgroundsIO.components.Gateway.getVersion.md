@@ -4,7 +4,7 @@ Returns the current version of the Newgrounds.io gateway.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion) **cloneTo**)_  
+NewgroundsIO.components.Gateway.getVersion **clone**_([NewgroundsIO.components.Gateway.getVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getVersion) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -13,7 +13,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getVersion  
-**getVersion**_()_  
+constructor **getVersion**_()_  
   
 Constructor
 

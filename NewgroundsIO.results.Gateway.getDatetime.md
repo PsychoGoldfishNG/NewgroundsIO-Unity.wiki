@@ -11,12 +11,12 @@ The current UNIX timestamp on the server.
 # Public Methods  
 
 ## GetDateTime  
-**GetDateTime**_()_  
+DateTime **GetDateTime**_()_  
   
 Returns the datetime value as an actual DateTime
 
 ## clone  
-**clone**_([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime) **cloneTo**)_  
+NewgroundsIO.results.Gateway.getDatetime **clone**_([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -25,7 +25,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getDatetime  
-**getDatetime**_()_  
+constructor **getDatetime**_()_  
   
 Constructor
 

@@ -7,11 +7,11 @@
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot) **cloneTo**)_  
+NewgroundsIO.results.CloudSave.saveSlot **clone**_([NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot) **cloneTo**)_  
   
 **Parameters:**  
 * **cloneTo** _([NewgroundsIO.results.CloudSave.saveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.saveSlot))_  
 
 ## saveSlot  
-**saveSlot**_()_  
+constructor **saveSlot**_()_  
   

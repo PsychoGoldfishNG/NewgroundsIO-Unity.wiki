@@ -8,7 +8,7 @@ The user's medal score.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore) **cloneTo**)_  
+NewgroundsIO.results.Medal.getMedalScore **clone**_([NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -17,7 +17,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getMedalScore  
-**getMedalScore**_()_  
+constructor **getMedalScore**_()_  
   
 Constructor
 

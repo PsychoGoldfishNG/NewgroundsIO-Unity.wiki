@@ -4,7 +4,7 @@ Pings the Newgrounds.io server.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.ping) **cloneTo**)_  
+NewgroundsIO.components.Gateway.ping **clone**_([NewgroundsIO.components.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.ping) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -13,7 +13,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## ping  
-**ping**_()_  
+constructor **ping**_()_  
   
 Constructor
 

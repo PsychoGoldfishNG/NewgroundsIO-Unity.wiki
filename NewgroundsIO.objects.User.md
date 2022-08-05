@@ -18,12 +18,12 @@ Returns true if the user has a Newgrounds Supporter upgrade.
 # Public Methods  
 
 ## User  
-**User**_()_  
+constructor **User**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User) **cloneTo**)_  
+NewgroundsIO.objects.User **clone**_([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

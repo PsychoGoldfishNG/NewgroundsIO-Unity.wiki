@@ -11,7 +11,7 @@ The user's new medal score.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.results.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.unlock) **cloneTo**)_  
+NewgroundsIO.results.Medal.unlock **clone**_([NewgroundsIO.results.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.unlock) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -20,7 +20,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## unlock  
-**unlock**_()_  
+constructor **unlock**_()_  
   
 Constructor
 

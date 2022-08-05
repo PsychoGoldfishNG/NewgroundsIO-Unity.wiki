@@ -15,12 +15,12 @@ The URL of the user's small icon
 # Public Methods  
 
 ## UserIcons  
-**UserIcons**_()_  
+constructor **UserIcons**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons) **cloneTo**)_  
+NewgroundsIO.objects.UserIcons **clone**_([NewgroundsIO.objects.UserIcons](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.UserIcons) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

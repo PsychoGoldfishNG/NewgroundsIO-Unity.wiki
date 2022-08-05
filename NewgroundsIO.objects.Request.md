@@ -27,12 +27,12 @@ An optional login session id.
 # Public Methods  
 
 ## Request  
-**Request**_()_  
+constructor **Request**_()_  
   
 Constructor
 
 ## RequiresSession  
-**RequiresSession**_(bool **require**)_  
+void **RequiresSession**_(bool **require**)_  
   
 Tells this request if a valid user session is required to execute one or more components.
 
@@ -41,7 +41,7 @@ Tells this request if a valid user session is required to execute one or more co
 Set to true if a component requires a session.  
 
 ## SetCore  
-**SetCore**_(Core **ngio**)_  
+void **SetCore**_(Core **ngio**)_  
   
 Links a Core to this request and extracts it's app ID.
 
@@ -50,7 +50,7 @@ Links a Core to this request and extracts it's app ID.
 The Core instance.  
 
 ## clone  
-**clone**_([NewgroundsIO.objects.Request](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Request) **cloneTo**)_  
+NewgroundsIO.objects.Request **clone**_([NewgroundsIO.objects.Request](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Request) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

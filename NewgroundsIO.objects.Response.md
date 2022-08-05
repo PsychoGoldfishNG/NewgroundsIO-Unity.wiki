@@ -35,12 +35,12 @@ If false, there was a problem with your 'request' object. Details will be in the
 # Public Methods  
 
 ## Response  
-**Response**_()_  
+constructor **Response**_()_  
   
 Constructor
 
 ## SetCoreOnLists  
-**SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
+void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
 This override will link a Core instance to every result in the resultList.
 
@@ -48,13 +48,13 @@ This override will link a Core instance to every result in the resultList.
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
 ## SetResults  
-**SetResults**_(JObject **jObj**)_  
+void **SetResults**_(JObject **jObj**)_  
   
 **Parameters:**  
 * **jObj** _(JObject)_  
 
 ## SetResultsList  
-**SetResultsList**_(JArray **jArr**)_  
+void **SetResultsList**_(JArray **jArr**)_  
   
 [object Object]
 
@@ -62,7 +62,7 @@ This override will link a Core instance to every result in the resultList.
 * **jArr** _(JArray)_  
 
 ## clone  
-**clone**_([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **cloneTo**)_  
+NewgroundsIO.objects.Response **clone**_([NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

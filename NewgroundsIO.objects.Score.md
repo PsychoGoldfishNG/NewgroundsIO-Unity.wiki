@@ -18,12 +18,12 @@ The integer value of the score.
 # Public Methods  
 
 ## Score  
-**Score**_()_  
+constructor **Score**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score) **cloneTo**)_  
+NewgroundsIO.objects.Score **clone**_([NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

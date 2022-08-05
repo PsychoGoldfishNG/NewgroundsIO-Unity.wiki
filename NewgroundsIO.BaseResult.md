@@ -18,7 +18,7 @@ If the component was successful, this will be true. If not, you can check the er
 # Public Methods  
 
 ## BaseResult  
-**BaseResult**_()_  
+constructor **BaseResult**_()_  
   
 Constructor
 

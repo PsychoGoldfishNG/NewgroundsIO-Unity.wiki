@@ -9,12 +9,12 @@ The slot number.
 # Public Methods  
 
 ## clearSlot  
-**clearSlot**_()_  
+constructor **clearSlot**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.components.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.clearSlot) **cloneTo**)_  
+NewgroundsIO.components.CloudSave.clearSlot **clone**_([NewgroundsIO.components.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.clearSlot) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

@@ -23,7 +23,7 @@ The #User the score list is associated with (either as defined in the 'user' par
 # Public Methods  
 
 ## AddToPropertyList  
-**AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
+void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   
 Adds objects to their associated lists and casts them to their appropriate class.
 
@@ -33,7 +33,7 @@ Adds objects to their associated lists and casts them to their appropriate class
 * **obj** _([NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject))_  
 
 ## SetCoreOnLists  
-**SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
+void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
 Links a Core instance to every object in our object lists.
 
@@ -41,7 +41,7 @@ Links a Core instance to every object in our object lists.
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
 ## clone  
-**clone**_([NewgroundsIO.results.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.getScores) **cloneTo**)_  
+NewgroundsIO.results.ScoreBoard.getScores **clone**_([NewgroundsIO.results.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.getScores) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -50,7 +50,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getScores  
-**getScores**_()_  
+constructor **getScores**_()_  
   
 Constructor
 

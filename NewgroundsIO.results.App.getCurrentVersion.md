@@ -11,7 +11,7 @@ The version number of the app as defined in your "Version Control" settings.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion) **cloneTo**)_  
+NewgroundsIO.results.App.getCurrentVersion **clone**_([NewgroundsIO.results.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getCurrentVersion) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -20,7 +20,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getCurrentVersion  
-**getCurrentVersion**_()_  
+constructor **getCurrentVersion**_()_  
   
 Constructor
 

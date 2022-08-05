@@ -3,7 +3,7 @@ A class used to get object/component/result instances from a string name and des
 # Public Static Methods  
 
 ## CreateComponent  
-**CreateComponent**_(string **name**, object **json**)_  
+NewgroundsIO.BaseComponent **CreateComponent**_(string **name**, object **json**)_  
   
 Handles creation of NewgroundsIO.BaseComponent subclasses.
 
@@ -15,7 +15,7 @@ The object's name/type.
 The values to apply to the object.  
 
 ## CreateObject  
-**CreateObject**_(string **name**, object **json**)_  
+NewgroundsIO.BaseObject **CreateObject**_(string **name**, object **json**)_  
   
 Handles creation of NewgroundsIO.BaseObject subclasses.
 
@@ -27,7 +27,7 @@ The object's name/type.
 The values to apply to the object.  
 
 ## CreateResult  
-**CreateResult**_(string **name**, object **json**)_  
+NewgroundsIO.BaseResult **CreateResult**_(string **name**, object **json**)_  
   
 Handles creation of NewgroundsIO.BaseResult subclasses.
 

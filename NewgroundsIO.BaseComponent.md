@@ -12,7 +12,7 @@ Many components need to pass the hosting website (or indicator this is a standal
 # Public Methods  
 
 ## BaseComponent  
-**BaseComponent**_()_  
+constructor **BaseComponent**_()_  
   
 Constructor
 

@@ -4,7 +4,7 @@ Returns a list of #saveslot objects.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.CloudSave.loadSlots](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.loadSlots) **cloneTo**)_  
+NewgroundsIO.components.CloudSave.loadSlots **clone**_([NewgroundsIO.components.CloudSave.loadSlots](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.loadSlots) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -13,7 +13,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## loadSlots  
-**loadSlots**_()_  
+constructor **loadSlots**_()_  
   
 Constructor
 

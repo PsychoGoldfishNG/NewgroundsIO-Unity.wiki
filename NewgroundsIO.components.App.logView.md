@@ -4,7 +4,7 @@ Increments "Total Views" statistic.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView) **cloneTo**)_  
+NewgroundsIO.components.App.logView **clone**_([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -13,7 +13,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## logView  
-**logView**_()_  
+constructor **logView**_()_  
   
 Constructor
 

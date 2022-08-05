@@ -3,8 +3,8 @@
 # Public Methods  
 
 ## clone  
-**clone**_()_  
+NewgroundsIO.components.CloudSave.getSlots **clone**_()_  
   
 ## getSlots  
-**getSlots**_()_  
+constructor **getSlots**_()_  
   

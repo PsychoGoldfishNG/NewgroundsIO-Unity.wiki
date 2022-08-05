@@ -11,7 +11,7 @@ The #ScoreBoard that was posted to.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore) **cloneTo**)_  
+NewgroundsIO.results.ScoreBoard.postScore **clone**_([NewgroundsIO.results.ScoreBoard.postScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.ScoreBoard.postScore) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -20,7 +20,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## postScore  
-**postScore**_()_  
+constructor **postScore**_()_  
   
 Constructor
 

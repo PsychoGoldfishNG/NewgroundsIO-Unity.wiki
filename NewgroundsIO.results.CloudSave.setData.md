@@ -7,7 +7,7 @@
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.results.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.setData) **cloneTo**)_  
+NewgroundsIO.results.CloudSave.setData **clone**_([NewgroundsIO.results.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.setData) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -16,7 +16,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## setData  
-**setData**_()_  
+constructor **setData**_()_  
   
 Constructor
 

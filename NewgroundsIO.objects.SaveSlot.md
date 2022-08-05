@@ -24,7 +24,7 @@ The URL containing the actual save data for this slot, or null if this slot has 
 # Public Methods  
 
 ## GetData  
-**GetData**_(Action<string> **callback**)_  
+IEnumerator **GetData**_(Action<string> **callback**)_  
   
 Loads the save file for this slot then passes its contents to a callback function.
 
@@ -33,17 +33,17 @@ Loads the save file for this slot then passes its contents to a callback functio
 The callback function  
 
 ## GetDateTime  
-**GetDateTime**_()_  
+DateTime **GetDateTime**_()_  
   
 Returns the datetime value as an actual DateTime
 
 ## SaveSlot  
-**SaveSlot**_()_  
+constructor **SaveSlot**_()_  
   
 Constructor
 
 ## SetData  
-**SetData**_(string **data**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **SetData**_(string **data**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
 Saves string data to a file associated with this slot, and calls a function when complete.
 
@@ -55,7 +55,7 @@ The data you want to save (needs to be serialized to a string).
 The callback function  
 
 ## clone  
-**clone**_([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) **cloneTo**)_  
+NewgroundsIO.objects.SaveSlot **clone**_([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

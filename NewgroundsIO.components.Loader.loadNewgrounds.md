@@ -12,7 +12,7 @@ Set this to false to get a JSON response containing the URL instead of doing an 
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.Loader.loadNewgrounds](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadNewgrounds) **cloneTo**)_  
+NewgroundsIO.components.Loader.loadNewgrounds **clone**_([NewgroundsIO.components.Loader.loadNewgrounds](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.loadNewgrounds) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -21,7 +21,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## loadNewgrounds  
-**loadNewgrounds**_()_  
+constructor **loadNewgrounds**_()_  
   
 Constructor
 

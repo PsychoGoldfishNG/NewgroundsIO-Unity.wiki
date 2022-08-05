@@ -4,12 +4,12 @@ Checks the validity of a session id and returns the results in a #Session object
 # Public Methods  
 
 ## checkSession  
-**checkSession**_()_  
+constructor **checkSession**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.components.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.checkSession) **cloneTo**)_  
+NewgroundsIO.components.App.checkSession **clone**_([NewgroundsIO.components.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.checkSession) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

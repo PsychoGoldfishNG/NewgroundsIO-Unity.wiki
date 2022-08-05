@@ -7,12 +7,12 @@
 # Public Methods  
 
 ## checkSession  
-**checkSession**_()_  
+constructor **checkSession**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) **cloneTo**)_  
+NewgroundsIO.results.App.checkSession **clone**_([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

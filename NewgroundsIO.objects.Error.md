@@ -11,12 +11,12 @@ Contains details about the error.
 # Public Methods  
 
 ## Error  
-**Error**_()_  
+constructor **Error**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.objects.Error](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Error) **cloneTo**)_  
+NewgroundsIO.objects.Error **clone**_([NewgroundsIO.objects.Error](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Error) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

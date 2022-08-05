@@ -12,12 +12,12 @@ A copy of the request object that was posted to the server.
 # Public Methods  
 
 ## Debug  
-**Debug**_()_  
+constructor **Debug**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.objects.Debug](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug) **cloneTo**)_  
+NewgroundsIO.objects.Debug **clone**_([NewgroundsIO.objects.Debug](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

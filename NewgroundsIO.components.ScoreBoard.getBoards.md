@@ -4,7 +4,7 @@ Returns a list of available scoreboards.
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards) **cloneTo**)_  
+NewgroundsIO.components.ScoreBoard.getBoards **clone**_([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -13,7 +13,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getBoards  
-**getBoards**_()_  
+constructor **getBoards**_()_  
   
 Constructor
 

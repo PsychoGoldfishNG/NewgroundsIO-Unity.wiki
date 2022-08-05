@@ -3,8 +3,8 @@
 # Public Methods  
 
 ## clone  
-**clone**_()_  
+NewgroundsIO.components.Loader.getURLs **clone**_()_  
   
 ## getURLs  
-**getURLs**_()_  
+constructor **getURLs**_()_  
   

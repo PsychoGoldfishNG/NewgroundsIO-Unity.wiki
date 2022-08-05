@@ -27,7 +27,7 @@ A user's ID or name. If 'social' is true, this user and their friends will be in
 # Public Methods  
 
 ## clone  
-**clone**_([NewgroundsIO.components.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getScores) **cloneTo**)_  
+NewgroundsIO.components.ScoreBoard.getScores **clone**_([NewgroundsIO.components.ScoreBoard.getScores](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getScores) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -36,7 +36,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getScores  
-**getScores**_()_  
+constructor **getScores**_()_  
   
 Constructor
 

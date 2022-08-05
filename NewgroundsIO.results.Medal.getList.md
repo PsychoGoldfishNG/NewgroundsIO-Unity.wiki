@@ -8,7 +8,7 @@ An array of medal objects.
 # Public Methods  
 
 ## AddToPropertyList  
-**AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
+void **AddToPropertyList**_(string **propName**, [NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject) **obj**)_  
   
 Adds objects to their associated lists and casts them to their appropriate class.
 
@@ -18,7 +18,7 @@ Adds objects to their associated lists and casts them to their appropriate class
 * **obj** _([NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject))_  
 
 ## SetCoreOnLists  
-**SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
+void **SetCoreOnLists**_([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core) **ngio**)_  
   
 Links a Core instance to every object in our object lists.
 
@@ -26,7 +26,7 @@ Links a Core instance to every object in our object lists.
 * **ngio** _([NewgroundsIO.Core](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.Core))_  
 
 ## clone  
-**clone**_([NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList) **cloneTo**)_  
+NewgroundsIO.results.Medal.getList **clone**_([NewgroundsIO.results.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getList) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 
@@ -35,7 +35,7 @@ Clones the properties of this object to another (or new) object.
 An object to clone properties to. If null, a new instance will be created.  
 
 ## getList  
-**getList**_()_  
+constructor **getList**_()_  
   
 Constructor
 

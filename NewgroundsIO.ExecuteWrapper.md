@@ -9,5 +9,5 @@ The component object we're wrapping
 # Public Methods  
 
 ## ExecuteWrapper  
-**ExecuteWrapper**_()_  
+constructor **ExecuteWrapper**_()_  
   

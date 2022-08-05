@@ -29,12 +29,12 @@ The medal's point value.
 # Public Methods  
 
 ## Medal  
-**Medal**_()_  
+constructor **Medal**_()_  
   
 Constructor
 
 ## Unlock  
-**Unlock**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **Unlock**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
 Unlocks this medal, then fires a callback.
 
@@ -42,7 +42,7 @@ Unlocks this medal, then fires a callback.
 * **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_  
 
 ## clone  
-**clone**_([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal) **cloneTo**)_  
+NewgroundsIO.objects.Medal **clone**_([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

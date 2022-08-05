@@ -8,12 +8,12 @@ A #SaveSlot object.
 # Public Methods  
 
 ## clearSlot  
-**clearSlot**_()_  
+constructor **clearSlot**_()_  
   
 Constructor
 
 ## clone  
-**clone**_([NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot) **cloneTo**)_  
+NewgroundsIO.results.CloudSave.clearSlot **clone**_([NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot) **cloneTo**)_  
   
 Clones the properties of this object to another (or new) object.
 

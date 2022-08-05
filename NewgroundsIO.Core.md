@@ -40,7 +40,7 @@ An index of any parameters set in the current URL's query string.
 # Public Methods  
 
 ## Core  
-**Core**_(string **appID**, string **aesKey**)_  
+constructor **Core**_(string **appID**, string **aesKey**)_  
   
 Constructor
 
@@ -52,7 +52,7 @@ The App ID from your Newgrounds project App Settings page.
 The AES-128 encryption key from your Newgrounds project App Settings page.  
 
 ## Encrypt  
-**Encrypt**_(string **jsonString**)_  
+string **Encrypt**_(string **jsonString**)_  
   
 Encrypts a JSON-encoded string and encodes it to a base64 string.
 
@@ -61,7 +61,7 @@ Encrypts a JSON-encoded string and encodes it to a base64 string.
 The encoded JSON string to encrypt.  
 
 ## ExecuteComponent  
-**ExecuteComponent**_([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent) **component**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **ExecuteComponent**_([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent) **component**, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
 Executes a component on the server, then passes the response to a callback function.
 
@@ -73,7 +73,7 @@ The component object you want to execute.
 The function to call when the server responds.  
 
 ## ExecuteQueue  
-**ExecuteQueue**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
+IEnumerator **ExecuteQueue**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
 Executes a list of queued component objects, then passes the response to a callback function.
 
@@ -82,7 +82,7 @@ Executes a list of queued component objects, then passes the response to a callb
 The function to call when the server responds.  
 
 ## GetUriParam  
-**GetUriParam**_(string **param**)_  
+string **GetUriParam**_(string **param**)_  
   
 Gets a query parameter value from the URI hosting this game.
 
@@ -91,7 +91,7 @@ Gets a query parameter value from the URI hosting this game.
 The parameter you want to get a value for.  
 
 ## LoadComponent  
-**LoadComponent**_([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent) **component**)_  
+void **LoadComponent**_([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent) **component**)_  
   
 Executes a component in a new browser tab. Typically used for Loader components.
 
@@ -100,7 +100,7 @@ Executes a component in a new browser tab. Typically used for Loader components.
 The component you want to load.  
 
 ## QueueComponent  
-**QueueComponent**_([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent) **component**)_  
+void **QueueComponent**_([NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent) **component**)_  
   
 Adds a component to the execution queue (use ExecuteQueue to complete).
 
@@ -109,7 +109,7 @@ Adds a component to the execution queue (use ExecuteQueue to complete).
 The component object to queue  
 
 ## SetEcho  
-**SetEcho**_(string **echo**)_  
+void **SetEcho**_(string **echo**)_  
   
 Used to attach a string that will be echo'd back in the Response object from the next component or queue execution.
 
