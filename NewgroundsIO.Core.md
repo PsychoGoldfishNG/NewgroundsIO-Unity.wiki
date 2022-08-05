@@ -46,9 +46,10 @@ Constructor
 
 **Parameters:**  
 * **appID** _(string)_\
-The AES-128 encryption key from your Newgrounds project App Settings page.  
+The App ID from your Newgrounds project App Settings page.  
 
-* **aesKey** _(string)_  
+* **aesKey** _(string)_\
+The AES-128 encryption key from your Newgrounds project App Settings page.  
 
 ## Encrypt  
 **Encrypt**_(string **jsonString**)_  
