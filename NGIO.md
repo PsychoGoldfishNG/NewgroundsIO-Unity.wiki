@@ -166,7 +166,7 @@ If the user opened the NG login page, you can call this to cancel the login atte
 **GetConnectionStatus**_(Action<string> **handler**)_  
   
 **Parameters:**  
-* *handler* _(Action<string>)_  
+* **handler** _(Action<string>)_  
 
 ## GetDateTime  
 **GetDateTime**_(Action<string, int> **callback**)_  
@@ -174,8 +174,8 @@ If the user opened the NG login page, you can call this to cancel the login atte
 Loads the current DateTime from the server and returns it to an optional callback function.
 
 **Parameters:**  
-* *callback* _(Action<string, int>)_\
-_A function to run when the medal has unlocked.  
+* **callback** _(Action<string, int>)_\
+A function to run when the medal has unlocked.  
 
 ## GetMedal  
 **GetMedal**_(int **medalID**)_  
@@ -183,8 +183,8 @@ _A function to run when the medal has unlocked.
 Gets a preloaded Medal object.
 
 **Parameters:**  
-* *medalID* _(int)_\
-_The ID of the medal  
+* **medalID** _(int)_\
+The ID of the medal  
 
 ## GetSaveSlot  
 **GetSaveSlot**_(int **slotID**)_  
@@ -192,8 +192,8 @@ _The ID of the medal
 Gets a preloaded SaveSlot object. (Use GetSaveSlotData to get actual save file)
 
 **Parameters:**  
-* *slotID* _(int)_\
-_The desired slot number  
+* **slotID** _(int)_\
+The desired slot number  
 
 ## GetSaveSlotData  
 **GetSaveSlotData**_(int **slotID**, Action<string> **callback**)_  
@@ -201,11 +201,11 @@ _The desired slot number
 Loads the actual save file from a save slot, and passes the string result to a callback function.
 
 **Parameters:**  
-* *slotID* _(int)_\
-_The slot number to load from  
+* **slotID** _(int)_\
+The slot number to load from  
 
-* *callback* _(Action<string>)_\
-_A function to run when the file has been loaded  
+* **callback** _(Action<string>)_\
+A function to run when the file has been loaded  
 
 ## GetScoreBoard  
 **GetScoreBoard**_(int **boardID**)_  
@@ -213,8 +213,8 @@ _A function to run when the file has been loaded
 Gets a preloaded ScoreBoard object.
 
 **Parameters:**  
-* *boardID* _(int)_\
-_The ID of the score board  
+* **boardID** _(int)_\
+The ID of the score board  
 
 ## GetScores  
 **GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<NewgroundsIO.objects.ScoreBoard, List<NewgroundsIO.objects.Score>, string, string, bool> **callback**)_  
@@ -222,20 +222,20 @@ _The ID of the score board
 Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
 
 **Parameters:**  
-* *boardID* _(int)_\
-_The id of the scoreboard you loading from.  
+* **boardID** _(int)_\
+The id of the scoreboard you loading from.  
 
-* *period* _(string)_\
-_The time period to get scores from. Will match one of the PERIOD_XXXX constants.  
+* **period** _(string)_\
+The time period to get scores from. Will match one of the PERIOD_XXXX constants.  
 
-* *tag* _(string)_\
-_An optional tag to filter results by (use null for no tag).  
+* **tag** _(string)_\
+An optional tag to filter results by (use null for no tag).  
 
-* *social* _(bool)_\
-_Set to true to only get scores from the user's friends.  
+* **social** _(bool)_\
+Set to true to only get scores from the user's friends.  
 
-* *callback* _(Action<NewgroundsIO.objects.ScoreBoard, List<NewgroundsIO.objects.Score>, string, string, bool>)_\
-_A function to run when the scores have been loaded.  
+* **callback** _(Action<NewgroundsIO.objects.ScoreBoard, List<NewgroundsIO.objects.Score>, string, string, bool>)_\
+A function to run when the scores have been loaded.  
 
 ## GetTotalSaveSlots  
 **GetTotalSaveSlots**_()_  
@@ -248,14 +248,14 @@ Gets the number of non-empty save slots.
 Initializes the NGIO wrapper. You must call this BEFORE using any other methods!
 
 **Parameters:**  
-* *appID* _(string)_\
-_The App ID from your Newgrounds Project's "API Tools" page.  
+* **appID** _(string)_\
+The App ID from your Newgrounds Project's "API Tools" page.  
 
-* *aesKey* _(string)_\
-_The AES-128 encryption key from your Newgrounds Project's "API Tools" page.  
+* **aesKey** _(string)_\
+The AES-128 encryption key from your Newgrounds Project's "API Tools" page.  
 
-* *options* _(Dictionary<string, object>)_\
-_A dictionary of option names and values. Options are:* "debugMode"      - Set to true to run in debug mode.* "version"       - A string in "X.X.X" format indicating the current version of this game.* "checkHostLicense"   - Set to true to check if the site hosting your game has been blocked.* "preloadMedals"    - Set to true to preload medals (will show if the player has any unlocked, and get their current medal score).* "preloadeScoreBoards" - Set to true to preload Score Board information.* "preloadeSaveSlots"  - Set to true to preload Save Slot information.* "autoLogNewView"    - Set to true to automatcally log a new view to your stats.  
+* **options** _(Dictionary<string, object>)_\
+A dictionary of option names and values. Options are:* "debugMode"      - Set to true to run in debug mode.* "version"       - A string in "X.X.X" format indicating the current version of this game.* "checkHostLicense"   - Set to true to check if the site hosting your game has been blocked.* "preloadMedals"    - Set to true to preload medals (will show if the player has any unlocked, and get their current medal score).* "preloadeScoreBoards" - Set to true to preload Score Board information.* "preloadeSaveSlots"  - Set to true to preload Save Slot information.* "autoLogNewView"    - Set to true to automatcally log a new view to your stats.  
 
 ## KeepSessionAlive  
 **KeepSessionAlive**_()_  
@@ -284,7 +284,7 @@ Loads our "Official Version URL", as defined on your App Settings page, in a new
 **LoadReferral**_(string **referralName**)_  
   
 **Parameters:**  
-* *referralName* _(string)_  
+* **referralName** _(string)_  
 
 ## LogEvent  
 **LogEvent**_(string **eventName**, Action<string> **callback**)_  
@@ -292,11 +292,11 @@ Loads our "Official Version URL", as defined on your App Settings page, in a new
 Logs a custom event and returns the eventName to an optional callback function when complete.
 
 **Parameters:**  
-* *eventName* _(string)_\
-_The name of the event to log.  
+* **eventName** _(string)_\
+The name of the event to log.  
 
-* *callback* _(Action<string>)_\
-_A function to run when the event has logged.  
+* **callback** _(Action<string>)_\
+A function to run when the event has logged.  
 
 ## LogOut  
 **LogOut**_()_  
@@ -314,17 +314,17 @@ Opens the Newgrounds login page in a new browser tab.
 Posts a score and returns the score and scoreboard to an optional callback function when complete.
 
 **Parameters:**  
-* *boardID* _(int)_\
-_The id of the scoreboard you are posting to.  
+* **boardID** _(int)_\
+The id of the scoreboard you are posting to.  
 
-* *value* _(int)_\
-_The integer value of your score.  
+* **value** _(int)_\
+The integer value of your score.  
 
-* *tag* _(string)_\
-_An optional tag to attach to the score (use null for no tag).  
+* **tag** _(string)_\
+An optional tag to attach to the score (use null for no tag).  
 
-* *callback* _(Action<NewgroundsIO.objects.ScoreBoard, NewgroundsIO.objects.Score>)_\
-_A function to run when the score has posted.  
+* **callback** _(Action<NewgroundsIO.objects.ScoreBoard, NewgroundsIO.objects.Score>)_\
+A function to run when the score has posted.  
 
 ## SetSaveSlotData  
 **SetSaveSlotData**_(int **slotID**, string **data**, Action<NewgroundsIO.objects.SaveSlot> **callback**)_  
@@ -332,13 +332,13 @@ _A function to run when the score has posted.
 Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
 
 **Parameters:**  
-* *slotID* _(int)_\
-_The slot number to save to.  
+* **slotID** _(int)_\
+The slot number to save to.  
 
-* *data* _(string)_  
+* **data** _(string)_  
 
-* *callback* _(Action<NewgroundsIO.objects.SaveSlot>)_\
-_A function to run when the file finished saving.  
+* **callback** _(Action<NewgroundsIO.objects.SaveSlot>)_\
+A function to run when the file finished saving.  
 
 ## SkipLogin  
 **SkipLogin**_()_  
@@ -351,9 +351,9 @@ Call this if you want to skip logging the user in.
 Attempts to unlock a medal and returns the medal to an optional callback function when complete.
 
 **Parameters:**  
-* *medalID* _(int)_\
-_The id of the medal you are unlocking.  
+* **medalID** _(int)_\
+The id of the medal you are unlocking.  
 
-* *callback* _(Action<NewgroundsIO.objects.Medal>)_\
-_A function to run when the medal has unlocked.  
+* **callback** _(Action<NewgroundsIO.objects.Medal>)_\
+A function to run when the medal has unlocked.  
 
