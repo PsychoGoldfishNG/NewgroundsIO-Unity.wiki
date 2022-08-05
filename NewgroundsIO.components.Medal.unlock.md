@@ -1,0 +1,24 @@
+**File:** _[components\Medal\unlock.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\Medal\unlock.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Unlocks a medal.  
+# Public Properties  
+
+## **id**  
+**Type:** _(int)_  
+The numeric ID of the medal to unlock.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.unlock) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.Medal.unlock](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.unlock))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## unlock  
+**unlock**_()_  
+  
+Constructor
+

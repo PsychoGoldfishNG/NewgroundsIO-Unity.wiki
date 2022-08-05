@@ -1,0 +1,22 @@
+**File:** _[results\Loader\loadOfficialUrl.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/results\Loader\loadOfficialUrl.cs)_  
+**Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
+# Public Properties  
+
+## **url**  
+**Type:** _(string)_  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.results.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadOfficialUrl) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.results.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadOfficialUrl))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## loadOfficialUrl  
+**loadOfficialUrl**_()_  
+  
+Constructor
+

@@ -1,0 +1,19 @@
+**File:** _[components\App\logView.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\App\logView.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Increments "Total Views" statistic.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.App.logView](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.logView))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## logView  
+**logView**_()_  
+  
+Constructor
+

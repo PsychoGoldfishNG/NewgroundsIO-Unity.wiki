@@ -1,0 +1,19 @@
+**File:** _[components\Gateway\getDatetime.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\Gateway\getDatetime.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Loads the current date and time from the Newgrounds.io server.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Gateway.getDatetime))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## getDatetime  
+**getDatetime**_()_  
+  
+Constructor
+

@@ -1,0 +1,19 @@
+**File:** _[components\ScoreBoard\getBoards.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\ScoreBoard\getBoards.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Returns a list of available scoreboards.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.ScoreBoard.getBoards](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.ScoreBoard.getBoards))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## getBoards  
+**getBoards**_()_  
+  
+Constructor
+

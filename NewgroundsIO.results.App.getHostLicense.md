@@ -1,0 +1,22 @@
+**File:** _[results\App\getHostLicense.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/results\App\getHostLicense.cs)_  
+**Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
+# Public Properties  
+
+## **host_approved**  
+**Type:** _(bool)_  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## getHostLicense  
+**getHostLicense**_()_  
+  
+Constructor
+

@@ -1,0 +1,18 @@
+**File:** _[Core.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/Core.cs)_  
+**Extends:** _[BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/BaseObject)_  
+A base for every component model.  
+# Public Properties  
+
+## **echo**  
+**Type:** _(string)_  
+All components have an optional echo property that will return the same value in a server response.  
+## **host**  
+**Type:** _(string)_  
+Many components need to pass the hosting website (or indicator this is a standalone app).  
+# Public Methods  
+
+## BaseComponent  
+**BaseComponent**_()_  
+  
+Constructor
+

@@ -1,0 +1,23 @@
+**File:** _[results\CloudSave\clearSlot.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/results\CloudSave\clearSlot.cs)_  
+**Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
+# Public Properties  
+
+## **slot**  
+**Type:** _([NewgroundsIO.objects.SaveSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.SaveSlot))_  
+A #SaveSlot object.  
+# Public Methods  
+
+## clearSlot  
+**clearSlot**_()_  
+  
+Constructor
+
+## clone  
+**clone**_([NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.results.CloudSave.clearSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.clearSlot))_\
+An object to clone properties to. If null, a new instance will be created.  
+

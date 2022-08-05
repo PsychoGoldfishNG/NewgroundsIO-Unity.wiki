@@ -1,0 +1,19 @@
+**File:** _[components\Medal\getList.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\Medal\getList.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Loads a list of #Medal objects.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getList) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.Medal.getList](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Medal.getList))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## getList  
+**getList**_()_  
+  
+Constructor
+

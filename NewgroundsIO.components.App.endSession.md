@@ -1,0 +1,19 @@
+**File:** _[components\App\endSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\App\endSession.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Ends the current session, if any.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.App.endSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.endSession))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## endSession  
+**endSession**_()_  
+  
+Constructor
+

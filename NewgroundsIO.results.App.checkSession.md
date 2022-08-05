@@ -1,0 +1,22 @@
+**File:** _[results\App\checkSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/results\App\checkSession.cs)_  
+**Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
+# Public Properties  
+
+## **session**  
+**Type:** _([NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session))_  
+# Public Methods  
+
+## checkSession  
+**checkSession**_()_  
+  
+Constructor
+
+## clone  
+**clone**_([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.results.App.checkSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.checkSession))_\
+An object to clone properties to. If null, a new instance will be created.  
+

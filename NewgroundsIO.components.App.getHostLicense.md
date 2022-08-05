@@ -1,0 +1,19 @@
+**File:** _[components\App\getHostLicense.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/components\App\getHostLicense.cs)_  
+**Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
+Checks a client-side host domain against domains defined in your "Game Protection" settings.  
+# Public Methods  
+
+## clone  
+**clone**_([NewgroundsIO.components.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getHostLicense) **cloneTo**)_  
+  
+Clones the properties of this object to another (or new) object.
+
+**Parameters:**  
+* **cloneTo** _([NewgroundsIO.components.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getHostLicense))_\
+An object to clone properties to. If null, a new instance will be created.  
+
+## getHostLicense  
+**getHostLicense**_()_  
+  
+Constructor
+
