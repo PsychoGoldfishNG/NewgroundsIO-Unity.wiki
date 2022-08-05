@@ -157,4 +157,117 @@ Will be null unless there was an error in our session.
 Contains user information if the user is logged in. Otherwise null.  
 # Public Static Methods  
 
-undefined
+**File:** _[NGIO.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NGIO.cs)_  
+***Static Class***  
+A static wrapper for the NewgroundsIO library.  
+# Public Constants
+
+## PERIOD_ALL_TIME  
+_string: "A"_  
+
+## PERIOD_CURRENT_MONTH  
+_string: "M"_  
+
+## PERIOD_CURRENT_WEEK  
+_string: "W"_  
+
+## PERIOD_CURRENT_YEAR  
+_string: "Y"_  
+
+## PERIOD_TODAY  
+_string: "D"_  
+
+## STATUS_CHECKING_LOCAL_VERSION  
+_string: "checking-local-version"_  
+
+## STATUS_EXCEEDED_MAX_ATTEMPTS  
+_string: [NewgroundsIO.SessionState.EXCEEDED_MAX_ATTEMPTS](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#exceeded_max_attempts)_  
+
+## STATUS_INITIALIZED  
+_string: "initialized"_  
+
+## STATUS_ITEMS_PRELOADED  
+_string: "items-preloaded"_  
+
+## STATUS_LOCAL_VERSION_CHECKED  
+_string: "local-version-checked"_  
+
+## STATUS_LOGIN_CANCELLED  
+_string: [NewgroundsIO.SessionState.LOGIN_CANCELLED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_cancelled)_  
+
+## STATUS_LOGIN_FAILED  
+_string: [NewgroundsIO.SessionState.LOGIN_FAILED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_failed)_  
+
+## STATUS_LOGIN_REQUIRED  
+_string: [NewgroundsIO.SessionState.LOGIN_REQUIRED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_required)_  
+
+## STATUS_LOGIN_SUCCESSFUL  
+_string: [NewgroundsIO.SessionState.LOGIN_SUCCESSFUL](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#login_successful)_  
+
+## STATUS_PRELOADING_ITEMS  
+_string: "preloading-items"_  
+
+## STATUS_READY  
+_string: "ready"_  
+
+## STATUS_SERVER_UNAVAILABLE  
+_string: [NewgroundsIO.SessionState.SERVER_UNAVAILABLE](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#server_unavailable)_  
+
+## STATUS_SESSION_UNINITIALIZED  
+_string: [NewgroundsIO.SessionState.SESSION_UNINITIALIZED](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#session_uninitialized)_  
+
+## STATUS_USER_LOGGED_OUT  
+_string: [NewgroundsIO.SessionState.USER_LOGGED_OUT](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#user_logged_out)_  
+
+## STATUS_WAITING_FOR_SERVER  
+_string: [NewgroundsIO.SessionState.WAITING_FOR_SERVER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_server)_  
+
+## STATUS_WAITING_FOR_USER  
+_string: [NewgroundsIO.SessionState.WAITING_FOR_USER](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.SessionState#waiting_for_user)_  
+
+## CancelLogin  
+**CancelLogin**_()_  
+## GetConnectionStatus  
+**GetConnectionStatus**_(handler **Action<string>**)_  
+## GetDateTime  
+**GetDateTime**_(callback **int>**)_  
+## GetMedal  
+**GetMedal**_(medalID **int**)_  
+## GetSaveSlot  
+**GetSaveSlot**_(slotID **int**)_  
+## GetSaveSlotData  
+**GetSaveSlotData**_(slotID **int**, Action<string> callback ****)_  
+## GetScoreBoard  
+**GetScoreBoard**_(boardID **int**)_  
+## GetScores  
+**GetScores**_(boardID **int**, string period ****, string tag ****, bool social ****, Action<NewgroundsIO.objects.ScoreBoard ****, List<NewgroundsIO.objects.Score> ****, string ****, string ****, bool> callback ****)_  
+## GetTotalSaveSlots  
+**GetTotalSaveSlots**_()_  
+## Init  
+**Init**_(appID **string**, string aesKey ****, Dictionary<string ****, options **object>**)_  
+## KeepSessionAlive  
+**KeepSessionAlive**_()_  
+## LoadAuthorUrl  
+**LoadAuthorUrl**_()_  
+## LoadMoreGames  
+**LoadMoreGames**_()_  
+## LoadNewgrounds  
+**LoadNewgrounds**_()_  
+## LoadOfficialUrl  
+**LoadOfficialUrl**_()_  
+## LoadReferral  
+**LoadReferral**_(referralName **string**)_  
+## LogEvent  
+**LogEvent**_(eventName **string**, Action<string> callback ****)_  
+## LogOut  
+**LogOut**_()_  
+## OpenLoginPage  
+**OpenLoginPage**_()_  
+## PostScore  
+**PostScore**_(boardID **int**, int value ****, string tag ****, Action<NewgroundsIO.objects.ScoreBoard ****, callback **NewgroundsIO.objects.Score>**)_  
+## SetSaveSlotData  
+**SetSaveSlotData**_(slotID **int**, string data ****, Action<NewgroundsIO.objects.SaveSlot> callback ****)_  
+## SkipLogin  
+**SkipLogin**_()_  
+## UnlockMedal  
+**UnlockMedal**_(medalID **int**, Action<NewgroundsIO.objects.Medal> callback ****)_  
