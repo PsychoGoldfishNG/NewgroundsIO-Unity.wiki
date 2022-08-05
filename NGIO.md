@@ -158,111 +158,111 @@ Contains user information if the user is logged in. Otherwise null.
 # Public Static Methods  
 
 ## CancelLogin  
-**CancelLogin**_( ****)_  
+**CancelLogin**_()_  
   
 If the user opened the NG login page, you can call this to cancel the login attempt.
 
 ## GetConnectionStatus  
-**GetConnectionStatus**_(Action<string> **handler**)_  
+**GetConnectionStatus**_()_  
   
 ## GetDateTime  
-**GetDateTime**_(Action<string, int> **callback**)_  
+**GetDateTime**_()_  
   
 Loads the current DateTime from the server and returns it to an optional callback function.
 
 ## GetMedal  
-**GetMedal**_(int **medalID**)_  
+**GetMedal**_()_  
   
 Gets a preloaded Medal object.
 
 ## GetSaveSlot  
-**GetSaveSlot**_(int **slotID**)_  
+**GetSaveSlot**_()_  
   
 Gets a preloaded SaveSlot object. (Use GetSaveSlotData to get actual save file)
 
 ## GetSaveSlotData  
-**GetSaveSlotData**_(int **slotID**, Action<string> **callback**)_  
+**GetSaveSlotData**_()_  
   
 Loads the actual save file from a save slot, and passes the string result to a callback function.
 
 ## GetScoreBoard  
-**GetScoreBoard**_(int **boardID**)_  
+**GetScoreBoard**_()_  
   
 Gets a preloaded ScoreBoard object.
 
 ## GetScores  
-**GetScores**_(int **boardID**, string **period**, string **tag**, bool **social**, Action<NewgroundsIO.objects.ScoreBoard, List<NewgroundsIO.objects.Score>, string, string, bool> **callback**)_  
+**GetScores**_()_  
   
 Gets the best scores for a board and returns the board, score list, period, tag and social bool to an optional callback.
 
 ## GetTotalSaveSlots  
-**GetTotalSaveSlots**_( ****)_  
+**GetTotalSaveSlots**_()_  
   
 Gets the number of non-empty save slots.
 
 ## Init  
-**Init**_(string **appID**, string **aesKey**, Dictionary<string, object> **options**)_  
+**Init**_()_  
   
 Initializes the NGIO wrapper. You must call this BEFORE using any other methods!
 
 ## KeepSessionAlive  
-**KeepSessionAlive**_( ****)_  
+**KeepSessionAlive**_()_  
   
 ## LoadAuthorUrl  
-**LoadAuthorUrl**_( ****)_  
+**LoadAuthorUrl**_()_  
   
 Loads "Your Website URL", as defined on your App Settings page, in a new browser tab.
 
 ## LoadMoreGames  
-**LoadMoreGames**_( ****)_  
+**LoadMoreGames**_()_  
   
 Loads the Games page on Newgrounds in a new browser tab.
 
 ## LoadNewgrounds  
-**LoadNewgrounds**_( ****)_  
+**LoadNewgrounds**_()_  
   
 Loads the Newgrounds frontpage in a new browser tab.
 
 ## LoadOfficialUrl  
-**LoadOfficialUrl**_( ****)_  
+**LoadOfficialUrl**_()_  
   
 Loads our "Official Version URL", as defined on your App Settings page, in a new browser tab.
 
 ## LoadReferral  
-**LoadReferral**_(string **referralName**)_  
+**LoadReferral**_()_  
   
 ## LogEvent  
-**LogEvent**_(string **eventName**, Action<string> **callback**)_  
+**LogEvent**_()_  
   
 Logs a custom event and returns the eventName to an optional callback function when complete.
 
 ## LogOut  
-**LogOut**_( ****)_  
+**LogOut**_()_  
   
 Logs the current use out of the game (locally and on the server) and resets the connection status.
 
 ## OpenLoginPage  
-**OpenLoginPage**_( ****)_  
+**OpenLoginPage**_()_  
   
 Opens the Newgrounds login page in a new browser tab.
 
 ## PostScore  
-**PostScore**_(int **boardID**, int **value**, string **tag**, Action<NewgroundsIO.objects.ScoreBoard, NewgroundsIO.objects.Score> **callback**)_  
+**PostScore**_()_  
   
 Posts a score and returns the score and scoreboard to an optional callback function when complete.
 
 ## SetSaveSlotData  
-**SetSaveSlotData**_(int **slotID**, string **data**, Action<NewgroundsIO.objects.SaveSlot> **callback**)_  
+**SetSaveSlotData**_()_  
   
 Loads the actual save file from a save slot and returns the save slot to an optional callback function when complete.
 
 ## SkipLogin  
-**SkipLogin**_( ****)_  
+**SkipLogin**_()_  
   
 Call this if you want to skip logging the user in.
 
 ## UnlockMedal  
-**UnlockMedal**_(int **medalID**, Action<NewgroundsIO.objects.Medal> **callback**)_  
+**UnlockMedal**_()_  
   
 Attempts to unlock a medal and returns the medal to an optional callback function when complete.
 
