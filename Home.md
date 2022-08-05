@@ -118,6 +118,8 @@ public void OnConnectionStatusChanged(string status) {
                 if (NGIO.hasUser) {
                     /**
                      * The user is signed in!
+                     * If they selected the 'remember me' option, their session id will be saved automatically!
+                     * 
                      * Show a friendly welcome message! You can get their user name via:
                      *   NGIO.user.name
                      */
@@ -139,6 +141,16 @@ public void OnConnectionStatusChanged(string status) {
 ```  
 
 **Note:** If the user isn't logged in, and you want to skip any API calls during gameplay, you can simply check if **NGIO.hasUser** is true or false.  
+
+Sessions will expire if too much time passes without calling the API.  To avoid this, put the following call in your game loop:
+
+```c#
+/**
+ * This will ping the server if there has been no activity for 30 seconds
+ * and renew the session's expire time.
+ */
+StartCoroutine(NGIO.KeepSessionAlive());
+```
 
 # Using Cloud Saves
 
@@ -333,6 +345,7 @@ public void OnScoresLoaded(NewgroundsIO.objects.ScoreBoard board, List<Newground
          *
          * To get their score:
          *   score.value -or- score.formatted_value
+         */
 
         // increment the rank number
         rank++;
