@@ -83,7 +83,7 @@ Returns true if we currently have a valid session ID.
 ## **isDeprecated**  
 **Type:** _(bool)_  
 Will be set to true if this is an out-of-date copy of the game.  
-## **isReady**  
+## **isInitialized**  
 **Type:** _(bool)_  
 Will be true if we've called Init().  
 ## **lastBoardPosted**  
