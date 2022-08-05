@@ -1,6 +1,20 @@
-We're still working on this, bit you can expect some code examples and such in a few days.
+The simplest way to use this library is through the static NGIO class.  This class acts as a wrapper for all the major features of Newgrounds.io.
 
-In the meantime, most of what you need is in the [NGIO](https://github.com/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NGIO) class.
+# Initializing
 
-# Installation
-Simply [Download the Repo](https://github.com/PsychoGoldfishNG/NewgroundsIO-Unity/archive/refs/heads/main.zip) and copy the contents of the _NewgroundsIO-Unity-main/src_ folder into your Unity Project's scripts folder.
+You will need to initialize the NGIO class before making any calls to the server.
+```c#
+// Set up the options for NGIO
+var options = new Dictionary<string,object>() 
+{
+    { "version",            "1.0.0" },
+    { "checkHostLicense",   true },
+    { "autoLogNewView",     true },
+    { "preloadMedals",      true },
+    { "preloadScoreBoards", true },
+    { "preloadSaveSlots",   true }
+};
+
+// initialize the API, using the App ID and AES key from your Newgrounds project
+NGIO.Init(AppID, AesKey, options);
+```
