@@ -16,8 +16,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.CloudSave.loadSlot](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.CloudSave.loadSlotvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.loadSlot)**  
+The object that was cloned to.  
 ## loadSlot  
 constructor **loadSlot**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

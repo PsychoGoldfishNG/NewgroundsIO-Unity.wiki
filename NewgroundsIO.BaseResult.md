@@ -22,3 +22,4 @@ constructor **BaseResult**_()_
   
 Constructor
 
+**Returns constructorvoid**  

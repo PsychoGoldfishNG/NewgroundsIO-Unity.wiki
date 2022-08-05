@@ -16,8 +16,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.App.startSession](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.startSession))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.components.App.startSessionvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.startSession)**  
+The object that was cloned to.  
 ## startSession  
 constructor **startSession**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

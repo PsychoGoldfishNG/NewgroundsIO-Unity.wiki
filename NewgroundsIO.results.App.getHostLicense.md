@@ -15,8 +15,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.App.getHostLicense](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.App.getHostLicensevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.App.getHostLicense)**  
+The object that was cloned to.  
 ## getHostLicense  
 constructor **getHostLicense**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

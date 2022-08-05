@@ -5,6 +5,8 @@
 ## clone  
 NewgroundsIO.components.Loader.getURLs **clone**_()_  
   
+**Returns [NewgroundsIO.components.Loader.getURLsvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.Loader.getURLs)**  
 ## getURLs  
 constructor **getURLs**_()_  
   
+**Returns constructorvoid**  

@@ -17,8 +17,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.components.App.getCurrentVersion](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.components.App.getCurrentVersionvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.App.getCurrentVersion)**  
+The object that was cloned to.  
 ## getCurrentVersion  
 constructor **getCurrentVersion**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

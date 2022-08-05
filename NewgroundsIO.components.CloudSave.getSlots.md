@@ -5,6 +5,8 @@
 ## clone  
 NewgroundsIO.components.CloudSave.getSlots **clone**_()_  
   
+**Returns [NewgroundsIO.components.CloudSave.getSlotsvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.components.CloudSave.getSlots)**  
 ## getSlots  
 constructor **getSlots**_()_  
   
+**Returns constructorvoid**  

@@ -14,6 +14,8 @@ The object's name/type.
 * **json** _(object)_\
 The values to apply to the object.  
 
+**Returns [NewgroundsIO.BaseComponentvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)**  
+A subclass instance, cast back to NewgroundsIO.BaseComponent  
 ## CreateObject  
 NewgroundsIO.BaseObject **CreateObject**_(string **name**, object **json**)_  
   
@@ -26,6 +28,8 @@ The object's name/type.
 * **json** _(object)_\
 The values to apply to the object.  
 
+**Returns [NewgroundsIO.BaseObjectvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)**  
+A subclass instance, cast back to NewgroundsIO.BaseObject  
 ## CreateResult  
 NewgroundsIO.BaseResult **CreateResult**_(string **name**, object **json**)_  
   
@@ -38,3 +42,5 @@ The object's name/type.
 * **json** _(object)_\
 The values to apply to the object.  
 
+**Returns [NewgroundsIO.BaseResultvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)**  
+A subclass instance, cast back to NewgroundsIO.BaseResult  

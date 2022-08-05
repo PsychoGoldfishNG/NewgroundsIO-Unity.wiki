@@ -15,6 +15,7 @@ DateTime **GetDateTime**_()_
   
 Returns the datetime value as an actual DateTime
 
+**Returns DateTimevoid**  
 ## clone  
 NewgroundsIO.results.Gateway.getDatetime **clone**_([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime) **cloneTo**)_  
   
@@ -24,8 +25,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.Gateway.getDatetime](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.Gateway.getDatetimevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.getDatetime)**  
+The object that was cloned to.  
 ## getDatetime  
 constructor **getDatetime**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

@@ -15,8 +15,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.CloudSave.setData](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.setData))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.CloudSave.setDatavoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.CloudSave.setData)**  
+The object that was cloned to.  
 ## setData  
 constructor **setData**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

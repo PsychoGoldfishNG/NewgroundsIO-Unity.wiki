@@ -22,6 +22,7 @@ constructor **Score**_()_
   
 Constructor
 
+**Returns constructorvoid**  
 ## clone  
 NewgroundsIO.objects.Score **clone**_([NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score) **cloneTo**)_  
   
@@ -31,3 +32,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.Score](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.objects.Scorevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Score)**  
+The object that was cloned to.  

@@ -16,8 +16,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.Gateway.ping](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.Gateway.pingvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Gateway.ping)**  
+The object that was cloned to.  
 ## ping  
 constructor **ping**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

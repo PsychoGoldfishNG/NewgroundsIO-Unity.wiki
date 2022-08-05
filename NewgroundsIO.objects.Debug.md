@@ -16,6 +16,7 @@ constructor **Debug**_()_
   
 Constructor
 
+**Returns constructorvoid**  
 ## clone  
 NewgroundsIO.objects.Debug **clone**_([NewgroundsIO.objects.Debug](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug) **cloneTo**)_  
   
@@ -25,3 +26,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.Debug](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.objects.Debugvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Debug)**  
+The object that was cloned to.  

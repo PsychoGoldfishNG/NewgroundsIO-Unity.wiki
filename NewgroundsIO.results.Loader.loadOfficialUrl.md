@@ -15,8 +15,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.Loader.loadOfficialUrl](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadOfficialUrl))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.Loader.loadOfficialUrlvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Loader.loadOfficialUrl)**  
+The object that was cloned to.  
 ## loadOfficialUrl  
 constructor **loadOfficialUrl**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

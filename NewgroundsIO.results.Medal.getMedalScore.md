@@ -16,8 +16,11 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.results.Medal.getMedalScore](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.results.Medal.getMedalScorevoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.results.Medal.getMedalScore)**  
+The object that was cloned to.  
 ## getMedalScore  
 constructor **getMedalScore**_()_  
   
 Constructor
 
+**Returns constructorvoid**  

@@ -33,6 +33,7 @@ constructor **Medal**_()_
   
 Constructor
 
+**Returns constructorvoid**  
 ## Unlock  
 IEnumerator **Unlock**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback**)_  
   
@@ -41,6 +42,7 @@ Unlocks this medal, then fires a callback.
 **Parameters:**  
 * **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_  
 
+**Returns IEnumeratorvoid**  
 ## clone  
 NewgroundsIO.objects.Medal **clone**_([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal) **cloneTo**)_  
   
@@ -50,3 +52,5 @@ Clones the properties of this object to another (or new) object.
 * **cloneTo** _([NewgroundsIO.objects.Medal](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal))_\
 An object to clone properties to. If null, a new instance will be created.  
 
+**Returns [NewgroundsIO.objects.Medalvoid](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Medal)**  
+The object that was cloned to.  
