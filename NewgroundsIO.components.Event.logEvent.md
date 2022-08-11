@@ -1,4 +1,4 @@
-**File:** _[components/Event/logEvent.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components/Event/logEvent.cs)_  
+**File:** _[components/Event/logEvent.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/Event/logEvent.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Logs a custom event to your API stats.  
 # Public Properties  

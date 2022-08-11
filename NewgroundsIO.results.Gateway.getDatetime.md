@@ -1,4 +1,4 @@
-**File:** _[results/Gateway/getDatetime.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/results/Gateway/getDatetime.cs)_  
+**File:** _[results/Gateway/getDatetime.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/results/Gateway/getDatetime.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

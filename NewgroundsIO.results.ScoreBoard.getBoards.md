@@ -1,4 +1,4 @@
-**File:** _[results/ScoreBoard/getBoards.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/results/ScoreBoard/getBoards.cs)_  
+**File:** _[results/ScoreBoard/getBoards.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/results/ScoreBoard/getBoards.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

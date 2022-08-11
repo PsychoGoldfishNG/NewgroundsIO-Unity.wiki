@@ -1,4 +1,4 @@
-**File:** _[objects/Session.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/objects/Session.cs)_  
+**File:** _[objects/Session.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/objects/Session.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about the current user session.  
 # Public Properties  

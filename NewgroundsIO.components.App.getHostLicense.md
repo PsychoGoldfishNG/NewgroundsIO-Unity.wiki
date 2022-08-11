@@ -1,4 +1,4 @@
-**File:** _[components/App/getHostLicense.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components/App/getHostLicense.cs)_  
+**File:** _[components/App/getHostLicense.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/App/getHostLicense.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Checks a client-side host domain against domains defined in your "Game Protection" settings.  
 # Public Methods  

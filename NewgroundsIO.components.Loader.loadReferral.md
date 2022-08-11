@@ -1,4 +1,4 @@
-**File:** _[components/Loader/loadReferral.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/src/NewgroundsIO/components/Loader/loadReferral.cs)_  
+**File:** _[components/Loader/loadReferral.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/Loader/loadReferral.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 # Public Properties  
 
