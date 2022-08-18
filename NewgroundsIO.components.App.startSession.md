@@ -1,4 +1,4 @@
-**File:** _[/components/App/startSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//components/App/startSession.cs)_  
+**File:** _[/components/App/startSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/App/startSession.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Starts a new session for the application.  
 # Public Properties  

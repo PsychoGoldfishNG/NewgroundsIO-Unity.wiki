@@ -1,4 +1,4 @@
-**File:** _[/objects/Response.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//objects/Response.cs)_  
+**File:** _[/objects/Response.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/objects/Response.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains all return output from an API request.  
 # Public Properties  

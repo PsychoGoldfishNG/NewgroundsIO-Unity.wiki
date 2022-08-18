@@ -1,4 +1,4 @@
-**File:** _[/components/ScoreBoard/getBoards.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//components/ScoreBoard/getBoards.cs)_  
+**File:** _[/components/ScoreBoard/getBoards.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/ScoreBoard/getBoards.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Returns a list of available scoreboards.  
 # Public Methods  
