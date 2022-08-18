@@ -1,4 +1,4 @@
-**File:** _[results/Event/logEvent.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/results/Event/logEvent.cs)_  
+**File:** _[/results/Event/logEvent.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//results/Event/logEvent.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

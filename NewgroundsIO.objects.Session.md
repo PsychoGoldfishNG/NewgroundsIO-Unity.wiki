@@ -1,4 +1,4 @@
-**File:** _[objects/Session.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/objects/Session.cs)_  
+**File:** _[/objects/Session.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//objects/Session.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about the current user session.  
 # Public Properties  
@@ -18,6 +18,9 @@ If true, the user would like you to remember their session id.
 ## **status**  
 **Type:** _(string)_  
 The current state of this session.  
+## **statusChanged**  
+**Type:** _(bool)_  
+This will return true if the status has changed since the last time Update() was called.  
 ## **user**  
 **Type:** _([NewgroundsIO.objects.User](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.User))_  
 If the user has not signed in, or granted access to your app, this will be null  
@@ -60,15 +63,6 @@ An object to clone properties to. If null, a new instance will be created.
 
 **Returns [NewgroundsIO.objects.Session](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Session)**  
 The object that was cloned to.  
-## statusChanged { get { return  
-bool **statusChanged { get { return**_(this._lastStatus **!** = this.status)_  
-  
-This will return true if the status has changed since the last time Update() was called.
-
-**Parameters:**  
-* **!** _(this._lastStatus)_  
-
-**Returns bool**  
 # Public Coroutines  
 
 ## LogOut  
@@ -97,6 +91,8 @@ This will reset our current session object, then make the API call to get a new 
 ## CheckSession  
 IEnumerator **CheckSession**_()_  
   
+This will call the API to see what the status of our current session is
+
 ## EndSession  
 IEnumerator **EndSession**_()_  
   

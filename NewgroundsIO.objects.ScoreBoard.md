@@ -1,4 +1,4 @@
-**File:** _[objects/ScoreBoard.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/objects/ScoreBoard.cs)_  
+**File:** _[/objects/ScoreBoard.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//objects/ScoreBoard.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about a scoreboard.  
 # Public Properties  
@@ -30,7 +30,7 @@ The object that was cloned to.
 ## GetScores  
 IEnumerator **GetScores**_(string **period** = "D", string **tag** = null, bool **social** = false, int **skip** = 0, int **limit** = 10, Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback** = null)_  
   
-Gets a list of scores from his board.
+Gets a list of scores from this board.
 
 **Parameters:**  
 * **period** _(string)_\

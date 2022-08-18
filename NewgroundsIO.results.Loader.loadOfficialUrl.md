@@ -1,4 +1,4 @@
-**File:** _[results/Loader/loadOfficialUrl.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/results/Loader/loadOfficialUrl.cs)_  
+**File:** _[/results/Loader/loadOfficialUrl.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//results/Loader/loadOfficialUrl.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

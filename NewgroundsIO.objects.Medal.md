@@ -1,4 +1,4 @@
-**File:** _[objects/Medal.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/objects/Medal.cs)_  
+**File:** _[/objects/Medal.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//objects/Medal.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about a medal.  
 # Public Properties  
@@ -47,8 +47,6 @@ The object that was cloned to.
 ## Unlock  
 IEnumerator **Unlock**_(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)> **callback** = null)_  
   
-Unlocks this medal, then fires a callback.
-
 **Parameters:**  
 * **callback** _(Action<[NewgroundsIO.objects.Response](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.objects.Response)>)_  
 

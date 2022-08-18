@@ -1,4 +1,4 @@
-**File:** _[components/App/checkSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/App/checkSession.cs)_  
+**File:** _[/components/App/checkSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//components/App/checkSession.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Checks the validity of a session id and returns the results in a #Session object.  
 # Public Methods  

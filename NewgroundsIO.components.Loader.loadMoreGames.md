@@ -1,4 +1,4 @@
-**File:** _[components/Loader/loadMoreGames.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/Loader/loadMoreGames.cs)_  
+**File:** _[/components/Loader/loadMoreGames.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO//components/Loader/loadMoreGames.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Loads the Newgrounds game portal, and logs the referral to your API stats.  
 # Public Properties  
