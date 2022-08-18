@@ -1,4 +1,4 @@
-**File:** _[/objects/Score.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/objects/Score.cs)_  
+**File:** _[/objects/Score.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Runtime/Scripts/NewgroundsIO/objects/Score.cs)_  
 **Extends:** _[NewgroundsIO.BaseObject](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseObject)_  
 Contains information about a score posted to a scoreboard.  
 # Public Properties  

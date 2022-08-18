@@ -1,4 +1,4 @@
-**File:** _[/results/App/checkSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/results/App/checkSession.cs)_  
+**File:** _[/results/App/checkSession.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Runtime/Scripts/NewgroundsIO/results/App/checkSession.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

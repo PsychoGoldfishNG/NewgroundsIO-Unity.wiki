@@ -1,4 +1,4 @@
-**File:** _[/results/CloudSave/loadSlots.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/results/CloudSave/loadSlots.cs)_  
+**File:** _[/results/CloudSave/loadSlots.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Runtime/Scripts/NewgroundsIO/results/CloudSave/loadSlots.cs)_  
 **Extends:** _[NewgroundsIO.BaseResult](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseResult)_  
 # Public Properties  
 

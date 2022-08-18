@@ -1,4 +1,4 @@
-**File:** _[/components/Medal/unlock.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Assets/Scripts/NewgroundsIO/components/Medal/unlock.cs)_  
+**File:** _[/components/Medal/unlock.cs](/PsychoGoldfishNG/NewgroundsIO-Unity/tree/main/Runtime/Scripts/NewgroundsIO/components/Medal/unlock.cs)_  
 **Extends:** _[NewgroundsIO.BaseComponent](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NewgroundsIO.BaseComponent)_  
 Unlocks a medal.  
 # Public Properties  
