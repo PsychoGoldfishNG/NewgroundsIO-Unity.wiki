@@ -29,7 +29,11 @@ In all other cases you will have to pull a session ID from the Newgrounds.io API
 
 The **NGIO** class has built-in methods for acquiring and verifying session ids, but you will need to check the status of any sessions to know what to do with them.
 
-The simplest way is to use the **GetConnectionStatus** coroutine, like so:
+The simplest way is to use the **GetConnectionStatus** coroutine.  
+
+This coroutine can also preload any information (medals, scoreboards and cloud save info), as well as check to see if the current copy of the game is out-of date, or if a hosting site is blocked from hosting your game.  
+
+Here's an example:
 
 ```c#
 // Runs once per frame
