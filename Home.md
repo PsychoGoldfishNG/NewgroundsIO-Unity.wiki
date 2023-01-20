@@ -283,7 +283,7 @@ To unlock a medal:
 // ...
 
 // handler function
-public void OnmedalUnlocked(NewgroundsIO.objects.Medal medal)
+public void OnMedalUnlocked(NewgroundsIO.objects.Medal medal)
 {
     /**
      * Show a medal popup.  You can get medal information like so:
