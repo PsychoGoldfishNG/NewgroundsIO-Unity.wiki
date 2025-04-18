@@ -1,4 +1,16 @@
+# Introduction
+
 The simplest way to use this library is through the static **[NGIO](/PsychoGoldfishNG/NewgroundsIO-Unity/wiki/NGIO)** class.  This class acts as a wrapper for all the major features of [Newgrounds.io](https://www.newgrounds.io).
+
+## Prerequisites
+
+The library is available from **Unity 2021.3** (the oldest, still supported LTS version). Earlier versions won't work due to the C# 8.0 syntax and other dependencies.
+
+> [!IMPORTANT]
+> It is necessary to enable at least basic [exception support](https://docs.unity3d.com/Manual/class-PlayerSettingsWebGL.html#Publishing) in **Project Settings / Player**.  
+The recommended level is *Explicitly Thrown Exceptions Only* (default). When exceptions are disabled, your WebGL build won't work.
+
+
 
 # Initializing
 
@@ -21,6 +33,18 @@ var options = new Dictionary<string,object>()
 // initialize the API, using the App ID and AES key from your Newgrounds project
 NGIO.Init(AppID, AesKey, options);
 ```
+
+## Debug mode
+
+Your options may also include enabling the debug mode.
+```c#
+{ "debugMode",   true }
+```
+This mode is intended for testing and will provide you with verbose logs and the content of the JSON responses.  
+However, requests done in debug mode will be logged but not applied – this is a way to test (for example) if your medals can be unlocked, without really unlocking them.
+
+> [!WARNING]
+> Don't forget to disable *debug mode* prior to publishing, otherwise the calls from the library won't take effect.
 
 # User sessions
 Any feature that loads or posts to a user account will require a valid user session.  
